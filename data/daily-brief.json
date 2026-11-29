@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T21:54:20.891857Z",
+  "generated_at": "2026-11-29T23:03:04.539535Z",
   "window_hours": 24,
-  "total_items": 5,
+  "total_items": 7,
   "items": [
     {
       "story_id": "story_a845477a0abb",
@@ -77,15 +77,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6858,
-      "importance": 0.6858,
-      "importance_score": 0.6858,
+      "score": 0.683,
+      "importance": 0.683,
+      "importance_score": 0.683,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.6264,
         "source_tier": 0.58,
         "ai_relevance": 0.87,
-        "recency": 0.9516,
+        "recency": 0.936,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -111,7 +111,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T21:57:23.211519Z"
+        "scored_at": "2026-11-29T23:09:17.684637Z"
       }
     },
     {
@@ -217,15 +217,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6627,
-      "importance": 0.6627,
-      "importance_score": 0.6627,
+      "score": 0.6601,
+      "importance": 0.6601,
+      "importance_score": 0.6601,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5616,
         "source_tier": 0.58,
         "ai_relevance": 0.78,
-        "recency": 0.8924,
+        "recency": 0.8777,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -250,7 +250,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T21:57:23.211519Z"
+        "scored_at": "2026-11-29T23:09:17.684637Z"
+      }
+    },
+    {
+      "story_id": "story_51a6b0e3a12f",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "primary_url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "Hacker News front page",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "16c3db78fba4fb48f90720a2d2580682ec4e16bb",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-11-29T21:46:02Z"
+        },
+        {
+          "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50692564",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T21:46:02Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News front page",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "16c3db78fba4fb48f90720a2d2580682ec4e16bb",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-11-29T21:46:02Z"
+        },
+        {
+          "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
+          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_zh": null,
+          "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50692564",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T21:46:02Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6538,
+      "importance": 0.6538,
+      "importance_score": 0.6538,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5616,
+        "source_tier": 0.58,
+        "ai_relevance": 0.78,
+        "recency": 0.9816,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-29T21:46:02Z",
+      "latest_at": "2026-11-29T21:46:02Z",
+      "primary_item": {
+        "id": "16c3db78fba4fb48f90720a2d2580682ec4e16bb",
+        "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "title_zh": null,
+        "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+        "source": "Hacker News front page",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-29T23:09:17.684637Z"
       }
     },
     {
@@ -327,15 +437,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6433,
-      "importance": 0.6433,
-      "importance_score": 0.6433,
+      "score": 0.6406,
+      "importance": 0.6406,
+      "importance_score": 0.6406,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5616,
         "source_tier": 0.58,
         "ai_relevance": 0.78,
-        "recency": 0.9237,
+        "recency": 0.9085,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -360,7 +470,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T21:57:23.211519Z"
+        "scored_at": "2026-11-29T23:09:17.684637Z"
+      }
+    },
+    {
+      "story_id": "story_831d8ce2b1e6",
+      "title": "您尝试过使用您的代理吗？ / Have You Tried Using Your Agent?",
+      "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent",
+      "primary_url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "dd5c389670d802cf8153d51420392aff77d200c1",
+          "title": "您尝试过使用您的代理吗？ / Have You Tried Using Your Agent?",
+          "title_zh": "您尝试过使用您的代理吗？",
+          "title_en": "Have You Tried Using Your Agent?",
+          "title_original": "Have You Tried Using Your Agent?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-29T18:04:50Z"
+        },
+        {
+          "id": "4e2625eceb8bd86a8c0e428c40e6f0cc884eb020",
+          "title": "您尝试过使用您的代理吗？ / Have You Tried Using Your Agent?",
+          "title_zh": "您尝试过使用您的代理吗？",
+          "title_en": "Have You Tried Using Your Agent?",
+          "title_original": "Have You Tried Using Your Agent?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50690417",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T18:04:50Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "dd5c389670d802cf8153d51420392aff77d200c1",
+          "title": "您尝试过使用您的代理吗？ / Have You Tried Using Your Agent?",
+          "title_zh": "您尝试过使用您的代理吗？",
+          "title_en": "Have You Tried Using Your Agent?",
+          "title_original": "Have You Tried Using Your Agent?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-29T18:04:50Z"
+        },
+        {
+          "id": "4e2625eceb8bd86a8c0e428c40e6f0cc884eb020",
+          "title": "您尝试过使用您的代理吗？ / Have You Tried Using Your Agent?",
+          "title_zh": "您尝试过使用您的代理吗？",
+          "title_en": "Have You Tried Using Your Agent?",
+          "title_original": "Have You Tried Using Your Agent?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50690417",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-29T18:04:50Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5219,
+      "importance": 0.5219,
+      "importance_score": 0.5219,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.45,
+        "source_tier": 0.32,
+        "ai_relevance": 0.62,
+        "recency": 0.9307,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-29T18:04:50Z",
+      "latest_at": "2026-11-29T18:04:50Z",
+      "primary_item": {
+        "id": "dd5c389670d802cf8153d51420392aff77d200c1",
+        "title": "您尝试过使用您的代理吗？ / Have You Tried Using Your Agent?",
+        "title_zh": "您尝试过使用您的代理吗？",
+        "title_en": "Have You Tried Using Your Agent?",
+        "title_original": "Have You Tried Using Your Agent?",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-29T23:09:17.684637Z"
       }
     },
     {
@@ -437,15 +657,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.637,
-      "importance": 0.637,
-      "importance_score": 0.637,
+      "score": 0.6344,
+      "importance": 0.6344,
+      "importance_score": 0.6344,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5616,
         "source_tier": 0.58,
         "ai_relevance": 0.78,
-        "recency": 0.8885,
+        "recency": 0.8739,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -470,7 +690,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T21:57:23.211519Z"
+        "scored_at": "2026-11-29T23:09:17.684637Z"
       }
     },
     {
@@ -547,15 +767,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6179,
-      "importance": 0.6179,
-      "importance_score": 0.6179,
+      "score": 0.6154,
+      "importance": 0.6154,
+      "importance_score": 0.6154,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.8515,
+        "recency": 0.8376,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -580,7 +800,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-29T21:57:23.211519Z"
+        "scored_at": "2026-11-29T23:09:17.684637Z"
       }
     }
   ]

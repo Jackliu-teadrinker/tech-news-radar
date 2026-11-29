@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-11-29T21:54:20.891857Z",
+  "generated_at": "2026-11-29T23:03:04.539535Z",
   "window_hours": 24,
-  "total_items": 135,
-  "total_items_ai_raw": 149,
-  "total_items_raw": 697,
-  "total_items_all_mode": 255,
+  "total_items": 140,
+  "total_items_ai_raw": 156,
+  "total_items_raw": 701,
+  "total_items_all_mode": 260,
   "topic_filter": "tech_broad_scoring_v1_0",
   "ai_relevance_threshold": 0.65,
   "tech_relevance_mode": "broad",
-  "archive_total": 30037,
+  "archive_total": 29954,
   "site_count": 17,
-  "source_count": 31,
+  "source_count": 30,
   "site_stats": [
     {
       "site_id": "curated_media",
       "site_name": "Curated Media",
-      "count": 65,
-      "raw_count": 146
+      "count": 68,
+      "raw_count": 149
     },
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
-      "count": 21,
+      "count": 22,
       "raw_count": 237
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "count": 15,
-      "raw_count": 81
+      "count": 17,
+      "raw_count": 82
     },
     {
       "site_id": "sector_sources",
       "site_name": "Sector Sources",
       "count": 8,
-      "raw_count": 132
-    },
-    {
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "count": 7,
-      "raw_count": 11
+      "raw_count": 135
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "count": 7,
-      "raw_count": 67
+      "raw_count": 65
+    },
+    {
+      "site_id": "followbuilders",
+      "site_name": "Follow Builders",
+      "count": 6,
+      "raw_count": 10
     },
     {
       "site_id": "waytoagi",
@@ -121,6 +121,273 @@
   "creator_items_all": [],
   "items": [
     {
+      "id": "863f5c30d5406d7a2ec7dc611aba62b03b9b289e",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "Why does the iPhone Duo have two battery health values in Settings?",
+      "url": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason",
+      "published_at": "2026-11-29T22:30:00Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.78,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "iphone"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.78,
+      "tech_label": "consumer_hw",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.75,
+          "matched_keywords": [
+            "iphone",
+            "iphone"
+          ],
+          "companies": [
+            "iphone"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone"
+      ],
+      "title_original": "Why does the iPhone Duo have two battery health values in Settings?",
+      "title_en": "Why does the iPhone Duo have two battery health values in Settings?",
+      "title_zh": null,
+      "title_bilingual": "Why does the iPhone Duo have two battery health values in Settings?"
+    },
+    {
+      "id": "edf4c40b879e529398bd4aeae2d6461b73c42725",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Tom's Hardware",
+      "title": "Best Cyber Monday gaming chair deals 2026",
+      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
+      "published_at": "2026-11-29T22:28:05Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "tech_general",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "security_governance",
+      "direction_hits": [
+        {
+          "direction_id": "security_governance",
+          "score": 1.44,
+          "matched_keywords": [
+            "ai",
+            "cyber"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "Best Cyber Monday gaming chair deals 2026",
+      "title_en": "Best Cyber Monday gaming chair deals 2026",
+      "title_zh": null,
+      "title_bilingual": "Best Cyber Monday gaming chair deals 2026"
+    },
+    {
+      "id": "93fe97d77bfc59d4279b97bc10c375c1fef627c7",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "Can you play GTA 6 on your Xbox One?",
+      "url": "https://www.engadget.com/2326790/xbox-one-owners-play-gta-6",
+      "published_at": "2026-11-29T22:15:00Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "xbox"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "consumer_hw",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Can you play GTA 6 on your Xbox One?",
+      "title_en": "Can you play GTA 6 on your Xbox One?",
+      "title_zh": null,
+      "title_bilingual": "Can you play GTA 6 on your Xbox One?"
+    },
+    {
+      "id": "0dce2f88a2f6fc8178290dfbde2fbf01e62de138",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Bloomberg Tech",
+      "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+      "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+      "published_at": "2026-11-29T22:00:05Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.84,
+      "ai_label": "chip_semi",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "chip",
+        "nvidia"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.84,
+      "tech_label": "chip_semi",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "compute_dc",
+      "direction_hits": [
+        {
+          "direction_id": "compute_dc",
+          "score": 0.75,
+          "matched_keywords": [
+            "nvidia",
+            "nvidia"
+          ],
+          "companies": [
+            "nvidia"
+          ]
+        },
+        {
+          "direction_id": "semiconductor",
+          "score": 0.75,
+          "matched_keywords": [
+            "co",
+            "nvidia"
+          ],
+          "companies": [
+            "nvidia"
+          ]
+        },
+        {
+          "direction_id": "autonomous_hardware",
+          "score": 0.75,
+          "matched_keywords": [
+            "nvidia"
+          ],
+          "companies": [
+            "nvidia"
+          ]
+        }
+      ],
+      "companies": [
+        "nvidia"
+      ],
+      "title_original": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+      "title_en": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+      "title_zh": null,
+      "title_bilingual": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia"
+    },
+    {
+      "id": "3e8d5aa836754bff18f587741e5c9825a3483f3b",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "This important Apple Mail security setting makes you harder to track",
+      "url": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track",
+      "published_at": "2026-11-29T22:00:00Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.75,
+          "matched_keywords": [
+            "ar",
+            "apple"
+          ],
+          "companies": [
+            "apple"
+          ]
+        }
+      ],
+      "companies": [
+        "apple"
+      ],
+      "title_original": "This important Apple Mail security setting makes you harder to track",
+      "title_en": "This important Apple Mail security setting makes you harder to track",
+      "title_zh": null,
+      "title_bilingual": "This important Apple Mail security setting makes you harder to track"
+    },
+    {
+      "id": "01244ddf63a047a8314c779c19fbd6ac99e88f56",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "TechCrunch AI",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "published_at": "2026-11-29T21:54:57Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "tech_general",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "title_en": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "title_zh": null,
+      "title_bilingual": "From smart contact lenses to smart bandages, tech is getting closer to the human body"
+    },
+    {
       "id": "ec178c26061fb0d9143299e1308717eb51465bd8",
       "site_id": "waytoagi",
       "site_name": "WaytoAGI",
@@ -129,7 +396,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/NCxYwnCYhiM4WHkbol2c9xfznHg?from=from_copylink",
       "published_at": "2026-11-29T21:54:20.891857Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "summary": "让 AI 帮你打 Kaggle，跑了几十个实验，分数反而掉了，电脑里堆着一堆 final_v7，说不清哪版能用？这本 保姆级手册帮你梳理了一个清晰的路径。",
       "ai_is_related": true,
       "ai_score": 0.7,
@@ -162,7 +429,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/WoB1wnw8giByvPkV6jIcMvHvnTg?from=from_copylink",
       "published_at": "2026-11-29T21:54:20.891857Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "summary": "Xcode 的无线调试通常只有在 Mac 与设备处于同一网络时才能工作。借助 RoamRun 和 Tailscale，你可以把 Mac 留在家里，随身带走设备，并像往常一样继续从 Xcode 构建、运行和调试。它支持 iPhone、iPad、Apple Vision Pro 和 Apple TV。快来试试！",
       "ai_is_related": true,
       "ai_score": 0.7,
@@ -209,7 +476,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/KnFSw0yAui3mAfk9kd2c5y9Cnhc?from=from_copylink",
       "published_at": "2026-11-29T21:54:20.891857Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "summary": "智能体团队常见的毛病就是：同样的错误每周重演，在对话里修好了，一结束又犯。这篇文章给了三层改法，适合在跑多智能体、结果却越跑越飘的人仔细研究下。",
       "ai_is_related": true,
       "ai_score": 0.73,
@@ -250,6 +517,85 @@
       "title_bilingual": "如何用 Gemini 4 Neon 构建最强大的自我改进智能体团队（Harness、图、循环）"
     },
     {
+      "id": "fa9021428e8208bf57ee94617c18ecda14a0eec3",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Hacker News front page",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "published_at": "2026-11-29T21:48:10Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "robotics",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "robot"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "robotics",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "The End of Robot Learning and the Last Research Agenda",
+      "title_en": "The End of Robot Learning and the Last Research Agenda",
+      "title_zh": null,
+      "title_bilingual": "The End of Robot Learning and the Last Research Agenda"
+    },
+    {
+      "id": "16c3db78fba4fb48f90720a2d2580682ec4e16bb",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Hacker News front page",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "published_at": "2026-11-29T21:46:02Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.78,
+      "ai_label": "dev_tool",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "anthropic"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.78,
+      "tech_label": "dev_tool",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 1.93,
+          "matched_keywords": [
+            "anthropic",
+            "github",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "title_zh": null,
+      "title_bilingual": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
+    },
+    {
       "id": "0154afc67239150b5f46d05b0e3f389f147d13da",
       "site_id": "curated_media",
       "site_name": "Curated Media",
@@ -258,7 +604,7 @@
       "url": "https://www.engadget.com/2326748/ios-27-miniplayer-carplay-game-changer",
       "published_at": "2026-11-29T21:45:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -300,7 +646,7 @@
       "url": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026",
       "published_at": "2026-11-29T21:44:34Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "consumer_hw",
@@ -332,7 +678,7 @@
       "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
       "published_at": "2026-11-29T21:29:31Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -364,7 +710,7 @@
       "url": "https://www.tomshardware.com/desktops/gaming-pcs/top-spec-corsair-rtx-5090-gaming-desktop-drops-by-usd2-400-and-includes-free-msi-monitor-get-the-ultimate-gaming-pc-with-ryzen-9-9950x3d-64gb-ddr5-and-4tb-of-storage-for-less",
       "published_at": "2026-11-29T21:25:02Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -424,7 +770,7 @@
       "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work",
       "published_at": "2026-11-29T21:00:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -456,7 +802,7 @@
       "url": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay",
       "published_at": "2026-11-29T20:45:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -514,7 +860,7 @@
       "url": "https://www.engadget.com/2326685/give-old-ipad-new-purpose-home-video-call-station",
       "published_at": "2026-11-29T20:30:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "consumer_hw",
@@ -546,7 +892,7 @@
       "url": "https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity",
       "published_at": "2026-11-29T20:15:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "consumer_hw",
@@ -655,7 +1001,7 @@
       "url": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
       "published_at": "2026-11-29T19:00:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "chip_semi",
@@ -721,7 +1067,7 @@
       "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox",
       "published_at": "2026-11-29T18:35:02Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -753,7 +1099,7 @@
       "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
       "published_at": "2026-11-29T18:28:11Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.87,
       "ai_label": "chip_semi",
@@ -823,7 +1169,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
       "published_at": "2026-11-29T18:00:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "chip_semi",
@@ -890,7 +1236,7 @@
       "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
       "published_at": "2026-11-29T17:26:09Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -922,7 +1268,7 @@
       "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
       "published_at": "2026-11-29T17:17:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "chip_semi",
@@ -1001,7 +1347,7 @@
       "url": "https://bencane.com/posts/2026-11-25-failover-often",
       "published_at": "2026-11-29T17:02:54Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1033,7 +1379,7 @@
       "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege",
       "published_at": "2026-11-29T16:24:27Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "chip_semi",
@@ -1444,7 +1790,7 @@
       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
       "published_at": "2026-11-29T15:36:00Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1564,7 +1910,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits",
       "published_at": "2026-11-29T14:20:29Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "dev_tool",
@@ -1750,7 +2096,7 @@
       "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous",
       "published_at": "2026-11-29T14:00:22Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1947,7 +2293,7 @@
       "url": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26",
       "published_at": "2026-11-29T13:15:04Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.83,
       "ai_label": "consumer_hw",
@@ -2121,7 +2467,7 @@
       "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
       "published_at": "2026-11-29T12:37:38Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.86,
       "ai_label": "ai_model",
@@ -2245,7 +2591,7 @@
       "url": "https://danilafe.com/blog/verifiable_language",
       "published_at": "2026-11-29T11:37:24Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -2328,7 +2674,7 @@
       "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
       "published_at": "2026-11-29T11:12:57Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -2487,7 +2833,7 @@
       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
       "published_at": "2026-11-29T10:46:31Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "ai_model",
@@ -2533,7 +2879,7 @@
       "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived",
       "published_at": "2026-11-29T10:14:12Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -2565,7 +2911,7 @@
       "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data",
       "published_at": "2026-11-29T09:35:23Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.84,
       "ai_label": "dev_tool",
@@ -2656,7 +3002,7 @@
       "url": "http://telecom.csail.mit.edu/judy-sammel.html",
       "published_at": "2026-11-29T08:37:49Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -2688,7 +3034,7 @@
       "url": "https://x.com/swyx/status/2126922536336425038",
       "published_at": "2026-11-29T06:13:43Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.88,
       "ai_label": "ai_model",
@@ -2721,7 +3067,7 @@
       "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser",
       "published_at": "2026-11-29T05:22:39Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -2763,7 +3109,7 @@
       "url": "https://x.com/swyx/status/2126892227586863557",
       "published_at": "2026-11-29T04:13:17Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.85,
       "ai_label": "ai_model",
@@ -2859,7 +3205,7 @@
       "url": "https://x.com/amasad/status/2126858681723887988",
       "published_at": "2026-11-29T01:59:59Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.85,
       "ai_label": "ai_product",
@@ -2905,7 +3251,7 @@
       "url": "https://x.com/thenanyu/status/2126838891537944830",
       "published_at": "2026-11-29T00:41:21Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "tech_general",
@@ -3102,7 +3448,7 @@
       "url": "https://x.com/swyx/status/2126821295296036897",
       "published_at": "2026-11-28T23:31:25Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "tech_general",
@@ -3181,7 +3527,7 @@
       "url": "https://x.com/thenanyu/status/2126814733441589457",
       "published_at": "2026-11-28T23:05:21Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "dev_tool",
@@ -3205,234 +3551,6 @@
       "title_bilingual": "为此投入一万亿美元的资本 https://t.co/cTltUn4bh4 https://t.co/TPkUY5MjRD / A trillion dollars of capital investment for this https://t.co/cTltUn4bh4 https://t.co/TPkUY5MjRD"
     },
     {
-      "id": "d080f1490b7e6075d181a111787e92cdf80c93cc",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Engadget",
-      "title": "Common reasons your Apple AirTag will randomly beep",
-      "url": "https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons",
-      "published_at": "2026-11-28T23:00:00Z",
-      "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T03:11:43.308751Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "software_saas",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 0.75,
-          "matched_keywords": [
-            "apple"
-          ],
-          "companies": [
-            "apple"
-          ]
-        }
-      ],
-      "companies": [
-        "apple"
-      ],
-      "title_original": "Common reasons your Apple AirTag will randomly beep",
-      "title_en": "Common reasons your Apple AirTag will randomly beep",
-      "title_zh": "Apple AirTag 随机发出蜂鸣声的常见原因",
-      "title_bilingual": "Apple AirTag 随机发出蜂鸣声的常见原因 / Common reasons your Apple AirTag will randomly beep"
-    },
-    {
-      "id": "0ca49a83ead60a9a9d17659a0ac6e7bd2a8fd617",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Hacker News front page",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "url": "https://github.com/Zabaca/peat",
-      "published_at": "2026-11-28T22:39:20Z",
-      "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T03:11:43.308751Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "ai_label": "dev_tool",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "postgres",
-        "serverless"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.59,
-      "tech_label": "dev_tool",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "title_en": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "title_zh": "显示 HN：Peat，Neon 无服务器 Postgres 的一个分支，在 Postgres 18 和 19 上",
-      "title_bilingual": "显示 HN：Peat，Neon 无服务器 Postgres 的一个分支，在 Postgres 18 和 19 上 / Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19"
-    },
-    {
-      "id": "6b9635d0f48d19d17b90dcbb3c53b1e3f58c77d3",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Engadget",
-      "title": "How to get warnings about speed cameras in Android Auto",
-      "url": "https://www.engadget.com/2326059/how-get-warnings-speed-cameras-android-auto",
-      "published_at": "2026-11-28T22:30:00Z",
-      "first_seen_at": "2026-11-28T22:43:20.617554Z",
-      "last_seen_at": "2026-11-29T03:11:43.308751Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "android"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "software_saas",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.44,
-          "matched_keywords": [
-            "ar",
-            "camera",
-            "android"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "How to get warnings about speed cameras in Android Auto",
-      "title_en": "How to get warnings about speed cameras in Android Auto",
-      "title_zh": "如何在 Android Auto 中获取有关超速摄像头的警告",
-      "title_bilingual": "如何在 Android Auto 中获取有关超速摄像头的警告 / How to get warnings about speed cameras in Android Auto"
-    },
-    {
-      "id": "d830b22223feb8f13dd82abe00a84960328b8d86",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Engadget",
-      "title": "iOS 27 has automatic subtitles, but you can simply turn them off",
-      "url": "https://www.engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off",
-      "published_at": "2026-11-28T22:15:00Z",
-      "first_seen_at": "2026-11-28T22:43:20.617554Z",
-      "last_seen_at": "2026-11-28T22:43:20.617554Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ios"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "software_saas",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "iOS 27 has automatic subtitles, but you can simply turn them off",
-      "title_en": "iOS 27 has automatic subtitles, but you can simply turn them off",
-      "title_zh": "iOS 27 有自动字幕，但你可以简单地将其关闭",
-      "title_bilingual": "iOS 27 有自动字幕，但你可以简单地将其关闭 / iOS 27 has automatic subtitles, but you can simply turn them off"
-    },
-    {
-      "id": "7cefb2f5db8e1fc1ddd8b85c15a5c8a102ff31ed",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · X · Aaron Levie",
-      "title": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating...",
-      "url": "https://x.com/levie/status/2126799282208710821",
-      "published_at": "2026-11-28T22:03:57Z",
-      "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
-      "ai_is_related": true,
-      "ai_score": 0.66,
-      "ai_label": "chip_semi",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai",
-        "npu"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.66,
-      "tech_label": "chip_semi",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 1.31,
-          "matched_keywords": [
-            "npu",
-            "ar"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating...",
-      "title_en": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating...",
-      "title_zh": null,
-      "title_bilingual": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating..."
-    },
-    {
-      "id": "c65b3775b30068e096ee0c938c3d76dd3abedb90",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Engadget",
-      "title": "The important iCloud security settings you should be using",
-      "url": "https://www.engadget.com/2326056/icloud-security-settings-most-important-use",
-      "published_at": "2026-11-28T22:00:00Z",
-      "first_seen_at": "2026-11-28T22:43:20.617554Z",
-      "last_seen_at": "2026-11-28T22:43:20.617554Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "cloud"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "software_saas",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "The important iCloud security settings you should be using",
-      "title_en": "The important iCloud security settings you should be using",
-      "title_zh": "您应该使用的重要 iCloud 安全设置",
-      "title_bilingual": "您应该使用的重要 iCloud 安全设置 / The important iCloud security settings you should be using"
-    },
-    {
       "id": "8e452bce00d3ed8099851910b1a086cf7baaf6cd",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -3441,7 +3559,7 @@
       "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ",
       "published_at": "2026-11-29T21:52:37Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.8,
       "ai_label": "robotics",
@@ -3488,7 +3606,7 @@
       "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
       "published_at": "2026-11-29T10:00:00Z",
       "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -3531,7 +3649,7 @@
       "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
       "published_at": "2026-11-29T10:00:00Z",
       "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "ai_model",
@@ -3573,7 +3691,7 @@
       "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
       "published_at": "2026-11-29T08:00:00Z",
       "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "ai_model",
@@ -3599,6 +3717,159 @@
       "title_bilingual": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端"
     },
     {
+      "id": "fb5502cd249c19224a3075b67b2b9d1562a687cf",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Techmeme",
+      "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+      "url": "https://www.techmeme.com/261129/p15",
+      "published_at": "2026-11-29T22:25:00Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.73,
+      "ai_label": "ai_product",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "anthropic"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.73,
+      "tech_label": "ai_product",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "security_governance",
+      "direction_hits": [
+        {
+          "direction_id": "security_governance",
+          "score": 1.44,
+          "matched_keywords": [
+            "ai",
+            "cyber"
+          ],
+          "companies": []
+        },
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.75,
+          "matched_keywords": [
+            "anthropic",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+      "title_en": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+      "title_zh": null,
+      "title_bilingual": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)"
+    },
+    {
+      "id": "87db13fe81f065697bb87223aaa7a9b5847b2453",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Android Police",
+      "title": "Galaxy S24 Ultra S Pen vs iPhone Duo Apple Pencil: 6 differences",
+      "url": "https://www.androidpolice.com/galaxy-s24-ultras-s-pen-vs-iphone-duos-apple-pencil",
+      "published_at": "2026-11-29T22:09:10Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.78,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "android",
+        "galaxy",
+        "iphone"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.78,
+      "tech_label": "software_saas",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 3.02,
+          "matched_keywords": [
+            "iphone",
+            "galaxy",
+            "android",
+            "iphone",
+            "apple"
+          ],
+          "companies": [
+            "iphone",
+            "apple"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone",
+        "apple"
+      ],
+      "title_original": "Galaxy S24 Ultra S Pen vs iPhone Duo Apple Pencil: 6 differences",
+      "title_en": "Galaxy S24 Ultra S Pen vs iPhone Duo Apple Pencil: 6 differences",
+      "title_zh": null,
+      "title_bilingual": "Galaxy S24 Ultra S Pen vs iPhone Duo Apple Pencil: 6 differences"
+    },
+    {
+      "id": "8e81f40d01a05b8acc5074076e1fa0d8436053d7",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Android Police",
+      "title": "How Local Lens offers better search capability than Pixel Search on Android",
+      "url": "https://www.androidpolice.com/i-swapped-my-pixel-launcher-for-a-5-screen-dashboard-and-never-looked-back",
+      "published_at": "2026-11-29T22:03:10Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.73,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "android",
+        "pixel"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.73,
+      "tech_label": "software_saas",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 2.38,
+          "matched_keywords": [
+            "pixel",
+            "ar",
+            "android"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "How Local Lens offers better search capability than Pixel Search on Android",
+      "title_en": "How Local Lens offers better search capability than Pixel Search on Android",
+      "title_zh": null,
+      "title_bilingual": "How Local Lens offers better search capability than Pixel Search on Android"
+    },
+    {
       "id": "9199c66d1fda272e1d3d98b7a3c552d627074106",
       "site_id": "newsnow",
       "site_name": "NewsNow",
@@ -3607,7 +3878,7 @@
       "url": "https://sspai.com/post/116773",
       "published_at": "2026-11-29T21:56:59.797000Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.74,
       "ai_label": "ai_model",
@@ -3642,7 +3913,7 @@
       "url": "https://sspai.com/post/119563",
       "published_at": "2026-11-29T21:56:59.797000Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_model",
@@ -3667,6 +3938,52 @@
       "title_bilingual": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图"
     },
     {
+      "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "hackernews",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://news.ycombinator.com/item?id=50692564",
+      "published_at": "2026-11-29T21:46:02Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "ai_label": "ai_product",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "anthropic"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.65,
+      "tech_label": "ai_product",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.75,
+          "matched_keywords": [
+            "anthropic",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "title_zh": null,
+      "title_bilingual": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
+    },
+    {
       "id": "b8dd73f30c980c443859aa6e5c9508aea91141ec",
       "site_id": "techurls",
       "site_name": "TechURLs",
@@ -3675,7 +3992,7 @@
       "url": "https://www.techradar.com/seasonal-sales/black-friday-laptop-deals-2026-the-huge-savings-on-macbooks-chromebooks-and-windows-11-laptops-still-available-from-apple-dell-hp-and-many-more",
       "published_at": "2026-11-29T21:12:23Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.79,
       "ai_label": "software_saas",
@@ -3727,7 +4044,7 @@
       "url": "https://www.androidpolice.com/i-swapped-my-pixels-dull-screensaver-for-a-customizable-app-and-never-looked-back",
       "published_at": "2026-11-29T21:04:10Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "software_saas",
@@ -3770,7 +4087,7 @@
       "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
       "published_at": "2026-11-29T19:54:02Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_product",
@@ -3816,7 +4133,7 @@
       "url": "https://mashable.com/tech/claude-users-claim-ai-chatbot-sabotaging-their-work-anthropic-denies",
       "published_at": "2026-11-29T19:45:03Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -3864,7 +4181,7 @@
       "url": "https://www.androidpolice.com/pixel-10-gemini-features-to-set-up",
       "published_at": "2026-11-29T19:29:10Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -3922,7 +4239,7 @@
       "url": "https://twitter.com/edandersen/status/2127012038471987306",
       "published_at": "2026-11-29T19:27:42Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_model",
@@ -3981,7 +4298,7 @@
       "url": "https://www.techradar.com/pro/security/insanely-dangerous-flaw-in-electric-trailer-braking-system-found-after-claude-reverse-engineers-software",
       "published_at": "2026-11-29T19:05:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -4014,7 +4331,7 @@
       "url": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent",
       "published_at": "2026-11-29T19:00:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "consumer_hw",
@@ -4061,7 +4378,7 @@
       "url": "https://www.techmeme.com/261129/p12",
       "published_at": "2026-11-29T18:50:01Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -4110,7 +4427,7 @@
       "url": "https://news.ycombinator.com/item?id=50690625",
       "published_at": "2026-11-29T18:28:11Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.71,
       "ai_label": "chip_semi",
@@ -4179,7 +4496,7 @@
       "url": "https://www.androidpolice.com/built-feature-rich-google-tasks-rival-using-gemini-results-surprised-me",
       "published_at": "2026-11-29T18:24:10Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -4230,7 +4547,7 @@
       "url": "https://www.techmeme.com/261129/p11",
       "published_at": "2026-11-29T18:10:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.79,
       "ai_label": "chip_semi",
@@ -4301,7 +4618,37 @@
       "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent",
       "published_at": "2026-11-29T18:04:50Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.62,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.62,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Have You Tried Using Your Agent?",
+      "title_en": "Have You Tried Using Your Agent?",
+      "title_zh": "您尝试过使用您的代理吗？",
+      "title_bilingual": "您尝试过使用您的代理吗？ / Have You Tried Using Your Agent?"
+    },
+    {
+      "id": "4e2625eceb8bd86a8c0e428c40e6f0cc884eb020",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "hackernews",
+      "title": "Have You Tried Using Your Agent?",
+      "url": "https://news.ycombinator.com/item?id=50690417",
+      "published_at": "2026-11-29T18:04:50Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -4331,7 +4678,7 @@
       "url": "https://www.techradar.com/phones/samsung-phones/missed-out-on-black-friday-samsungs-galaxy-s26-ultra-and-z-fold-8-ultra-deals-are-even-better-now-get-up-to-usd720-off-our-favorite-devices",
       "published_at": "2026-11-29T17:53:50Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "consumer_hw",
@@ -4380,7 +4727,7 @@
       "url": "https://featureloom.com/en/blog/claude-code-in-a-team",
       "published_at": "2026-11-29T16:28:43Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -4424,7 +4771,7 @@
       "url": "https://news.ycombinator.com/item?id=50689389",
       "published_at": "2026-11-29T16:24:27Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "chip_semi",
@@ -4491,7 +4838,7 @@
       "url": "https://www.androidpolice.com/i-replaced-my-entire-productivity-system-with-a-single-widget-on-my-pixel-11-pro",
       "published_at": "2026-11-29T14:06:10Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "software_saas",
@@ -4583,7 +4930,7 @@
       "url": "https://twitter.com/complex_maths/status/2126864616538165581",
       "published_at": "2026-11-29T14:01:07Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -4632,7 +4979,7 @@
       "url": "https://juejin.cn/post/7712786049819377664",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -4672,7 +5019,7 @@
       "url": "https://juejin.cn/post/7712334617722765355",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -4715,7 +5062,7 @@
       "url": "https://www.producthunt.com/products/contentin",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -4745,7 +5092,7 @@
       "url": "https://www.producthunt.com/products/t-scriptor",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "consumer_hw",
@@ -4793,7 +5140,7 @@
       "url": "https://juejin.cn/post/7713045907343818778",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -4839,7 +5186,7 @@
       "url": "https://juejin.cn/post/7713184448233160744",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -5037,7 +5384,7 @@
       "url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias",
       "published_at": "2026-11-29T11:09:56Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "chip_semi",
@@ -5169,7 +5516,7 @@
       "url": "https://news.ycombinator.com/item?id=50686688",
       "published_at": "2026-11-29T10:46:31Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -5214,7 +5561,7 @@
       "url": "https://twitter.com/nixonist/status/2126542374914650114",
       "published_at": "2026-11-29T08:00:29Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -5246,7 +5593,7 @@
       "url": "https://twitter.com/Ar_Douillard/status/2126801364357349833",
       "published_at": "2026-11-29T07:03:21Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -5293,7 +5640,7 @@
       "url": "https://www.techmeme.com/261129/p5",
       "published_at": "2026-11-29T06:30:00Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -5340,7 +5687,7 @@
       "url": "https://www.techmeme.com/261129/p2",
       "published_at": "2026-11-29T05:55:15Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -5402,7 +5749,7 @@
       "url": "https://www.techmeme.com/261129/p1",
       "published_at": "2026-11-29T05:50:01Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "robotics",
@@ -5460,7 +5807,7 @@
       "url": "https://twitter.com/WinterCharmVT/status/2126820958627664204",
       "published_at": "2026-11-29T03:00:42Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -5538,7 +5885,7 @@
       "url": "https://juejin.cn/post/7712807993284640803",
       "published_at": "2026-11-29T03:00:37.105000Z",
       "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -5580,7 +5927,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "published_at": "2026-11-29T02:52:45Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -5673,7 +6020,7 @@
       "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen",
       "published_at": "2026-11-28T23:50:03Z",
       "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "software_saas",
@@ -5716,140 +6063,6 @@
       "title_bilingual": "苹果现在的目标是修复而不是更换屏幕破裂的 iPhone Duo / Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens"
     },
     {
-      "id": "dad8f07498c02b7d14b6d2e96ad929ea25f7a598",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Android Police",
-      "title": "I let Gemini manage my Google Calendar, but I wouldn’t trust it with everything",
-      "url": "https://www.androidpolice.com/gemini-manage-my-google-calendar",
-      "published_at": "2026-11-28T22:24:10Z",
-      "first_seen_at": "2026-11-28T22:43:20.617554Z",
-      "last_seen_at": "2026-11-29T16:09:32.266505Z",
-      "ai_is_related": true,
-      "ai_score": 0.73,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "android",
-        "gemini"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.73,
-      "tech_label": "ai_model",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 1.0,
-          "matched_keywords": [
-            "ar",
-            "android"
-          ],
-          "companies": []
-        },
-        {
-          "direction_id": "ai_models_apps",
-          "score": 0.9,
-          "matched_keywords": [
-            "gemini",
-            "google",
-            "gemini"
-          ],
-          "companies": [
-            "google",
-            "gemini"
-          ]
-        }
-      ],
-      "companies": [
-        "google",
-        "gemini"
-      ],
-      "title_original": "I let Gemini manage my Google Calendar, but I wouldn’t trust it with everything",
-      "title_en": "I let Gemini manage my Google Calendar, but I wouldn’t trust it with everything",
-      "title_zh": "我让 Gemini 管理我的 Google 日历，但我不会把所有事情都交给它",
-      "title_bilingual": "我让 Gemini 管理我的 Google 日历，但我不会把所有事情都交给它 / I let Gemini manage my Google Calendar, but I wouldn’t trust it with everything"
-    },
-    {
-      "id": "97a9b6745ff5c327f18cba0558c85e6d3d6c588c",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "TechRadar",
-      "title": "The wildest PC deal we've seen for some time serves up an 18-core Intel Xeon CPU and 32GB of RAM for under $500",
-      "url": "https://www.techradar.com/pro/the-wildest-pc-deal-weve-seen-for-some-time-serves-up-an-18-core-intel-xeon-cpu-and-32gb-of-ram-and-all-for-under-usd500-ahead-of-cyber-monday",
-      "published_at": "2026-11-28T22:00:00Z",
-      "first_seen_at": "2026-11-28T22:43:20.617554Z",
-      "last_seen_at": "2026-11-29T03:11:43.308751Z",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "chip_semi",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "intel"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.7,
-      "tech_label": "chip_semi",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "semiconductor",
-      "direction_hits": [
-        {
-          "direction_id": "semiconductor",
-          "score": 2.06,
-          "matched_keywords": [
-            "cpu",
-            "co",
-            "intel"
-          ],
-          "companies": [
-            "intel"
-          ]
-        },
-        {
-          "direction_id": "ai_terminal",
-          "score": 0.88,
-          "matched_keywords": [
-            "pc",
-            "ar"
-          ],
-          "companies": []
-        },
-        {
-          "direction_id": "compute_dc",
-          "score": 0.75,
-          "matched_keywords": [
-            "intel"
-          ],
-          "companies": [
-            "intel"
-          ]
-        },
-        {
-          "direction_id": "autonomous_vehicle",
-          "score": 0.41,
-          "matched_keywords": [
-            "ad",
-            "cyber"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [
-        "intel"
-      ],
-      "title_original": "The wildest PC deal we've seen for some time serves up an 18-core Intel Xeon CPU and 32GB of RAM for under $500",
-      "title_en": "The wildest PC deal we've seen for some time serves up an 18-core Intel Xeon CPU and 32GB of RAM for under $500",
-      "title_zh": null,
-      "title_bilingual": "The wildest PC deal we've seen for some time serves up an 18-core Intel Xeon CPU and 32GB of RAM for under $500"
-    },
-    {
       "id": "3e94366327f5b35bba19ca92bbc366086dc8b15b",
       "site_id": "sector_sources",
       "site_name": "Sector Sources",
@@ -5858,7 +6071,7 @@
       "url": "https://www.ithome.com/1/034/243.htm",
       "published_at": "2026-11-29T15:03:27Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "ai_product",
@@ -6234,6 +6447,273 @@
   ],
   "items_ai": [
     {
+      "id": "863f5c30d5406d7a2ec7dc611aba62b03b9b289e",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "Why does the iPhone Duo have two battery health values in Settings?",
+      "url": "https://www.engadget.com/2326880/iphone-settings-two-battery-health-values-reason",
+      "published_at": "2026-11-29T22:30:00Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.78,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "iphone"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.78,
+      "tech_label": "consumer_hw",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.75,
+          "matched_keywords": [
+            "iphone",
+            "iphone"
+          ],
+          "companies": [
+            "iphone"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone"
+      ],
+      "title_original": "Why does the iPhone Duo have two battery health values in Settings?",
+      "title_en": "Why does the iPhone Duo have two battery health values in Settings?",
+      "title_zh": null,
+      "title_bilingual": "Why does the iPhone Duo have two battery health values in Settings?"
+    },
+    {
+      "id": "edf4c40b879e529398bd4aeae2d6461b73c42725",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Tom's Hardware",
+      "title": "Best Cyber Monday gaming chair deals 2026",
+      "url": "https://www.tomshardware.com/peripherals/gaming-chairs/best-gaming-chair-deals-2026-discounts",
+      "published_at": "2026-11-29T22:28:05Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "tech_general",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "security_governance",
+      "direction_hits": [
+        {
+          "direction_id": "security_governance",
+          "score": 1.44,
+          "matched_keywords": [
+            "ai",
+            "cyber"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "Best Cyber Monday gaming chair deals 2026",
+      "title_en": "Best Cyber Monday gaming chair deals 2026",
+      "title_zh": null,
+      "title_bilingual": "Best Cyber Monday gaming chair deals 2026"
+    },
+    {
+      "id": "93fe97d77bfc59d4279b97bc10c375c1fef627c7",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "Can you play GTA 6 on your Xbox One?",
+      "url": "https://www.engadget.com/2326790/xbox-one-owners-play-gta-6",
+      "published_at": "2026-11-29T22:15:00Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "xbox"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "consumer_hw",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Can you play GTA 6 on your Xbox One?",
+      "title_en": "Can you play GTA 6 on your Xbox One?",
+      "title_zh": null,
+      "title_bilingual": "Can you play GTA 6 on your Xbox One?"
+    },
+    {
+      "id": "0dce2f88a2f6fc8178290dfbde2fbf01e62de138",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Bloomberg Tech",
+      "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+      "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+      "published_at": "2026-11-29T22:00:05Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.84,
+      "ai_label": "chip_semi",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "chip",
+        "nvidia"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.84,
+      "tech_label": "chip_semi",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "compute_dc",
+      "direction_hits": [
+        {
+          "direction_id": "compute_dc",
+          "score": 0.75,
+          "matched_keywords": [
+            "nvidia",
+            "nvidia"
+          ],
+          "companies": [
+            "nvidia"
+          ]
+        },
+        {
+          "direction_id": "semiconductor",
+          "score": 0.75,
+          "matched_keywords": [
+            "co",
+            "nvidia"
+          ],
+          "companies": [
+            "nvidia"
+          ]
+        },
+        {
+          "direction_id": "autonomous_hardware",
+          "score": 0.75,
+          "matched_keywords": [
+            "nvidia"
+          ],
+          "companies": [
+            "nvidia"
+          ]
+        }
+      ],
+      "companies": [
+        "nvidia"
+      ],
+      "title_original": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+      "title_en": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+      "title_zh": null,
+      "title_bilingual": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia"
+    },
+    {
+      "id": "3e8d5aa836754bff18f587741e5c9825a3483f3b",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "This important Apple Mail security setting makes you harder to track",
+      "url": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track",
+      "published_at": "2026-11-29T22:00:00Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.75,
+          "matched_keywords": [
+            "ar",
+            "apple"
+          ],
+          "companies": [
+            "apple"
+          ]
+        }
+      ],
+      "companies": [
+        "apple"
+      ],
+      "title_original": "This important Apple Mail security setting makes you harder to track",
+      "title_en": "This important Apple Mail security setting makes you harder to track",
+      "title_zh": null,
+      "title_bilingual": "This important Apple Mail security setting makes you harder to track"
+    },
+    {
+      "id": "01244ddf63a047a8314c779c19fbd6ac99e88f56",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "TechCrunch AI",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "published_at": "2026-11-29T21:54:57Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "tech_general",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "title_en": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "title_zh": null,
+      "title_bilingual": "From smart contact lenses to smart bandages, tech is getting closer to the human body"
+    },
+    {
       "id": "ec178c26061fb0d9143299e1308717eb51465bd8",
       "site_id": "waytoagi",
       "site_name": "WaytoAGI",
@@ -6242,7 +6722,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/NCxYwnCYhiM4WHkbol2c9xfznHg?from=from_copylink",
       "published_at": "2026-11-29T21:54:20.891857Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "summary": "让 AI 帮你打 Kaggle，跑了几十个实验，分数反而掉了，电脑里堆着一堆 final_v7，说不清哪版能用？这本 保姆级手册帮你梳理了一个清晰的路径。",
       "ai_is_related": true,
       "ai_score": 0.7,
@@ -6275,7 +6755,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/WoB1wnw8giByvPkV6jIcMvHvnTg?from=from_copylink",
       "published_at": "2026-11-29T21:54:20.891857Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "summary": "Xcode 的无线调试通常只有在 Mac 与设备处于同一网络时才能工作。借助 RoamRun 和 Tailscale，你可以把 Mac 留在家里，随身带走设备，并像往常一样继续从 Xcode 构建、运行和调试。它支持 iPhone、iPad、Apple Vision Pro 和 Apple TV。快来试试！",
       "ai_is_related": true,
       "ai_score": 0.7,
@@ -6322,7 +6802,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/KnFSw0yAui3mAfk9kd2c5y9Cnhc?from=from_copylink",
       "published_at": "2026-11-29T21:54:20.891857Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "summary": "智能体团队常见的毛病就是：同样的错误每周重演，在对话里修好了，一结束又犯。这篇文章给了三层改法，适合在跑多智能体、结果却越跑越飘的人仔细研究下。",
       "ai_is_related": true,
       "ai_score": 0.73,
@@ -6363,6 +6843,85 @@
       "title_bilingual": "如何用 Gemini 4 Neon 构建最强大的自我改进智能体团队（Harness、图、循环）"
     },
     {
+      "id": "fa9021428e8208bf57ee94617c18ecda14a0eec3",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Hacker News front page",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "published_at": "2026-11-29T21:48:10Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "robotics",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "robot"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "robotics",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "The End of Robot Learning and the Last Research Agenda",
+      "title_en": "The End of Robot Learning and the Last Research Agenda",
+      "title_zh": null,
+      "title_bilingual": "The End of Robot Learning and the Last Research Agenda"
+    },
+    {
+      "id": "16c3db78fba4fb48f90720a2d2580682ec4e16bb",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Hacker News front page",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "published_at": "2026-11-29T21:46:02Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.78,
+      "ai_label": "dev_tool",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "anthropic"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.78,
+      "tech_label": "dev_tool",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 1.93,
+          "matched_keywords": [
+            "anthropic",
+            "github",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "title_zh": null,
+      "title_bilingual": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
+    },
+    {
       "id": "0154afc67239150b5f46d05b0e3f389f147d13da",
       "site_id": "curated_media",
       "site_name": "Curated Media",
@@ -6371,7 +6930,7 @@
       "url": "https://www.engadget.com/2326748/ios-27-miniplayer-carplay-game-changer",
       "published_at": "2026-11-29T21:45:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -6413,7 +6972,7 @@
       "url": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026",
       "published_at": "2026-11-29T21:44:34Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "consumer_hw",
@@ -6445,7 +7004,7 @@
       "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
       "published_at": "2026-11-29T21:29:31Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -6477,7 +7036,7 @@
       "url": "https://www.tomshardware.com/desktops/gaming-pcs/top-spec-corsair-rtx-5090-gaming-desktop-drops-by-usd2-400-and-includes-free-msi-monitor-get-the-ultimate-gaming-pc-with-ryzen-9-9950x3d-64gb-ddr5-and-4tb-of-storage-for-less",
       "published_at": "2026-11-29T21:25:02Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -6537,7 +7096,7 @@
       "url": "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work",
       "published_at": "2026-11-29T21:00:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -6569,7 +7128,7 @@
       "url": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay",
       "published_at": "2026-11-29T20:45:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -6627,7 +7186,7 @@
       "url": "https://www.engadget.com/2326685/give-old-ipad-new-purpose-home-video-call-station",
       "published_at": "2026-11-29T20:30:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "consumer_hw",
@@ -6659,7 +7218,7 @@
       "url": "https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity",
       "published_at": "2026-11-29T20:15:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "consumer_hw",
@@ -6768,7 +7327,7 @@
       "url": "https://www.tomshardware.com/pc-components/cpus/intels-flagship-core-i9-14900k-drops-to-all-time-low-price-of-usd359-99-deal-on-raptor-lake-refresh-cpu-beats-previous-best-by-usd40",
       "published_at": "2026-11-29T19:00:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "chip_semi",
@@ -6834,7 +7393,7 @@
       "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox",
       "published_at": "2026-11-29T18:35:02Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -6866,7 +7425,7 @@
       "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
       "published_at": "2026-11-29T18:28:11Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.87,
       "ai_label": "chip_semi",
@@ -6936,7 +7495,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
       "published_at": "2026-11-29T18:00:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "chip_semi",
@@ -7003,7 +7562,7 @@
       "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
       "published_at": "2026-11-29T17:26:09Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -7035,7 +7594,7 @@
       "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
       "published_at": "2026-11-29T17:17:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "chip_semi",
@@ -7114,7 +7673,7 @@
       "url": "https://bencane.com/posts/2026-11-25-failover-often",
       "published_at": "2026-11-29T17:02:54Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -7146,7 +7705,7 @@
       "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege",
       "published_at": "2026-11-29T16:24:27Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "chip_semi",
@@ -7557,7 +8116,7 @@
       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
       "published_at": "2026-11-29T15:36:00Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -7677,7 +8236,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits",
       "published_at": "2026-11-29T14:20:29Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "dev_tool",
@@ -7863,7 +8422,7 @@
       "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous",
       "published_at": "2026-11-29T14:00:22Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8060,7 +8619,7 @@
       "url": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26",
       "published_at": "2026-11-29T13:15:04Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.83,
       "ai_label": "consumer_hw",
@@ -8234,7 +8793,7 @@
       "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
       "published_at": "2026-11-29T12:37:38Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.86,
       "ai_label": "ai_model",
@@ -8358,7 +8917,7 @@
       "url": "https://danilafe.com/blog/verifiable_language",
       "published_at": "2026-11-29T11:37:24Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8441,7 +9000,7 @@
       "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
       "published_at": "2026-11-29T11:12:57Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -8600,7 +9159,7 @@
       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
       "published_at": "2026-11-29T10:46:31Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "ai_model",
@@ -8646,7 +9205,7 @@
       "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived",
       "published_at": "2026-11-29T10:14:12Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8678,7 +9237,7 @@
       "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data",
       "published_at": "2026-11-29T09:35:23Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.84,
       "ai_label": "dev_tool",
@@ -8769,7 +9328,7 @@
       "url": "http://telecom.csail.mit.edu/judy-sammel.html",
       "published_at": "2026-11-29T08:37:49Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8801,7 +9360,7 @@
       "url": "https://x.com/swyx/status/2126922536336425038",
       "published_at": "2026-11-29T06:13:43Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.88,
       "ai_label": "ai_model",
@@ -8834,7 +9393,7 @@
       "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser",
       "published_at": "2026-11-29T05:22:39Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -8876,7 +9435,7 @@
       "url": "https://x.com/swyx/status/2126892227586863557",
       "published_at": "2026-11-29T04:13:17Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.85,
       "ai_label": "ai_model",
@@ -8972,7 +9531,7 @@
       "url": "https://x.com/amasad/status/2126858681723887988",
       "published_at": "2026-11-29T01:59:59Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.85,
       "ai_label": "ai_product",
@@ -9018,7 +9577,7 @@
       "url": "https://x.com/thenanyu/status/2126838891537944830",
       "published_at": "2026-11-29T00:41:21Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "tech_general",
@@ -9215,7 +9774,7 @@
       "url": "https://x.com/swyx/status/2126821295296036897",
       "published_at": "2026-11-28T23:31:25Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "tech_general",
@@ -9294,7 +9853,7 @@
       "url": "https://x.com/thenanyu/status/2126814733441589457",
       "published_at": "2026-11-28T23:05:21Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "dev_tool",
@@ -9318,234 +9877,6 @@
       "title_bilingual": "为此投入一万亿美元的资本 https://t.co/cTltUn4bh4 https://t.co/TPkUY5MjRD / A trillion dollars of capital investment for this https://t.co/cTltUn4bh4 https://t.co/TPkUY5MjRD"
     },
     {
-      "id": "d080f1490b7e6075d181a111787e92cdf80c93cc",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Engadget",
-      "title": "Common reasons your Apple AirTag will randomly beep",
-      "url": "https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons",
-      "published_at": "2026-11-28T23:00:00Z",
-      "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T03:11:43.308751Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "software_saas",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 0.75,
-          "matched_keywords": [
-            "apple"
-          ],
-          "companies": [
-            "apple"
-          ]
-        }
-      ],
-      "companies": [
-        "apple"
-      ],
-      "title_original": "Common reasons your Apple AirTag will randomly beep",
-      "title_en": "Common reasons your Apple AirTag will randomly beep",
-      "title_zh": "Apple AirTag 随机发出蜂鸣声的常见原因",
-      "title_bilingual": "Apple AirTag 随机发出蜂鸣声的常见原因 / Common reasons your Apple AirTag will randomly beep"
-    },
-    {
-      "id": "0ca49a83ead60a9a9d17659a0ac6e7bd2a8fd617",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Hacker News front page",
-      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "url": "https://github.com/Zabaca/peat",
-      "published_at": "2026-11-28T22:39:20Z",
-      "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T03:11:43.308751Z",
-      "ai_is_related": true,
-      "ai_score": 0.59,
-      "ai_label": "dev_tool",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "postgres",
-        "serverless"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.59,
-      "tech_label": "dev_tool",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "title_en": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-      "title_zh": "显示 HN：Peat，Neon 无服务器 Postgres 的一个分支，在 Postgres 18 和 19 上",
-      "title_bilingual": "显示 HN：Peat，Neon 无服务器 Postgres 的一个分支，在 Postgres 18 和 19 上 / Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19"
-    },
-    {
-      "id": "6b9635d0f48d19d17b90dcbb3c53b1e3f58c77d3",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Engadget",
-      "title": "How to get warnings about speed cameras in Android Auto",
-      "url": "https://www.engadget.com/2326059/how-get-warnings-speed-cameras-android-auto",
-      "published_at": "2026-11-28T22:30:00Z",
-      "first_seen_at": "2026-11-28T22:43:20.617554Z",
-      "last_seen_at": "2026-11-29T03:11:43.308751Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "android"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "software_saas",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.44,
-          "matched_keywords": [
-            "ar",
-            "camera",
-            "android"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "How to get warnings about speed cameras in Android Auto",
-      "title_en": "How to get warnings about speed cameras in Android Auto",
-      "title_zh": "如何在 Android Auto 中获取有关超速摄像头的警告",
-      "title_bilingual": "如何在 Android Auto 中获取有关超速摄像头的警告 / How to get warnings about speed cameras in Android Auto"
-    },
-    {
-      "id": "d830b22223feb8f13dd82abe00a84960328b8d86",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Engadget",
-      "title": "iOS 27 has automatic subtitles, but you can simply turn them off",
-      "url": "https://www.engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off",
-      "published_at": "2026-11-28T22:15:00Z",
-      "first_seen_at": "2026-11-28T22:43:20.617554Z",
-      "last_seen_at": "2026-11-28T22:43:20.617554Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ios"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "software_saas",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "iOS 27 has automatic subtitles, but you can simply turn them off",
-      "title_en": "iOS 27 has automatic subtitles, but you can simply turn them off",
-      "title_zh": "iOS 27 有自动字幕，但你可以简单地将其关闭",
-      "title_bilingual": "iOS 27 有自动字幕，但你可以简单地将其关闭 / iOS 27 has automatic subtitles, but you can simply turn them off"
-    },
-    {
-      "id": "7cefb2f5db8e1fc1ddd8b85c15a5c8a102ff31ed",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · X · Aaron Levie",
-      "title": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating...",
-      "url": "https://x.com/levie/status/2126799282208710821",
-      "published_at": "2026-11-28T22:03:57Z",
-      "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
-      "ai_is_related": true,
-      "ai_score": 0.66,
-      "ai_label": "chip_semi",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai",
-        "npu"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.66,
-      "tech_label": "chip_semi",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 1.31,
-          "matched_keywords": [
-            "npu",
-            "ar"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating...",
-      "title_en": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating...",
-      "title_zh": null,
-      "title_bilingual": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating..."
-    },
-    {
-      "id": "c65b3775b30068e096ee0c938c3d76dd3abedb90",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Engadget",
-      "title": "The important iCloud security settings you should be using",
-      "url": "https://www.engadget.com/2326056/icloud-security-settings-most-important-use",
-      "published_at": "2026-11-28T22:00:00Z",
-      "first_seen_at": "2026-11-28T22:43:20.617554Z",
-      "last_seen_at": "2026-11-28T22:43:20.617554Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "cloud"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "software_saas",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "The important iCloud security settings you should be using",
-      "title_en": "The important iCloud security settings you should be using",
-      "title_zh": "您应该使用的重要 iCloud 安全设置",
-      "title_bilingual": "您应该使用的重要 iCloud 安全设置 / The important iCloud security settings you should be using"
-    },
-    {
       "id": "8e452bce00d3ed8099851910b1a086cf7baaf6cd",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -9554,7 +9885,7 @@
       "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ",
       "published_at": "2026-11-29T21:52:37Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.8,
       "ai_label": "robotics",
@@ -9601,7 +9932,7 @@
       "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
       "published_at": "2026-11-29T10:00:00Z",
       "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -9644,7 +9975,7 @@
       "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
       "published_at": "2026-11-29T10:00:00Z",
       "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "ai_model",
@@ -9686,7 +10017,7 @@
       "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
       "published_at": "2026-11-29T08:00:00Z",
       "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "ai_model",
@@ -9712,6 +10043,159 @@
       "title_bilingual": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端"
     },
     {
+      "id": "fb5502cd249c19224a3075b67b2b9d1562a687cf",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Techmeme",
+      "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+      "url": "https://www.techmeme.com/261129/p15",
+      "published_at": "2026-11-29T22:25:00Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.73,
+      "ai_label": "ai_product",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "anthropic"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.73,
+      "tech_label": "ai_product",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "security_governance",
+      "direction_hits": [
+        {
+          "direction_id": "security_governance",
+          "score": 1.44,
+          "matched_keywords": [
+            "ai",
+            "cyber"
+          ],
+          "companies": []
+        },
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.75,
+          "matched_keywords": [
+            "anthropic",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+      "title_en": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+      "title_zh": null,
+      "title_bilingual": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)"
+    },
+    {
+      "id": "87db13fe81f065697bb87223aaa7a9b5847b2453",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Android Police",
+      "title": "Galaxy S24 Ultra S Pen vs iPhone Duo Apple Pencil: 6 differences",
+      "url": "https://www.androidpolice.com/galaxy-s24-ultras-s-pen-vs-iphone-duos-apple-pencil",
+      "published_at": "2026-11-29T22:09:10Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.78,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "android",
+        "galaxy",
+        "iphone"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.78,
+      "tech_label": "software_saas",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 3.02,
+          "matched_keywords": [
+            "iphone",
+            "galaxy",
+            "android",
+            "iphone",
+            "apple"
+          ],
+          "companies": [
+            "iphone",
+            "apple"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone",
+        "apple"
+      ],
+      "title_original": "Galaxy S24 Ultra S Pen vs iPhone Duo Apple Pencil: 6 differences",
+      "title_en": "Galaxy S24 Ultra S Pen vs iPhone Duo Apple Pencil: 6 differences",
+      "title_zh": null,
+      "title_bilingual": "Galaxy S24 Ultra S Pen vs iPhone Duo Apple Pencil: 6 differences"
+    },
+    {
+      "id": "8e81f40d01a05b8acc5074076e1fa0d8436053d7",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Android Police",
+      "title": "How Local Lens offers better search capability than Pixel Search on Android",
+      "url": "https://www.androidpolice.com/i-swapped-my-pixel-launcher-for-a-5-screen-dashboard-and-never-looked-back",
+      "published_at": "2026-11-29T22:03:10Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.73,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "android",
+        "pixel"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.73,
+      "tech_label": "software_saas",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 2.38,
+          "matched_keywords": [
+            "pixel",
+            "ar",
+            "android"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "How Local Lens offers better search capability than Pixel Search on Android",
+      "title_en": "How Local Lens offers better search capability than Pixel Search on Android",
+      "title_zh": null,
+      "title_bilingual": "How Local Lens offers better search capability than Pixel Search on Android"
+    },
+    {
       "id": "9199c66d1fda272e1d3d98b7a3c552d627074106",
       "site_id": "newsnow",
       "site_name": "NewsNow",
@@ -9720,7 +10204,7 @@
       "url": "https://sspai.com/post/116773",
       "published_at": "2026-11-29T21:56:59.797000Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.74,
       "ai_label": "ai_model",
@@ -9755,7 +10239,7 @@
       "url": "https://sspai.com/post/119563",
       "published_at": "2026-11-29T21:56:59.797000Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_model",
@@ -9780,6 +10264,52 @@
       "title_bilingual": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图"
     },
     {
+      "id": "f8f030d10199cf6d375395c69d6cd4e52eb79e22",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "hackernews",
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://news.ycombinator.com/item?id=50692564",
+      "published_at": "2026-11-29T21:46:02Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "ai_label": "ai_product",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "anthropic"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.65,
+      "tech_label": "ai_product",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.75,
+          "matched_keywords": [
+            "anthropic",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "title_en": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "title_zh": null,
+      "title_bilingual": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\""
+    },
+    {
       "id": "b8dd73f30c980c443859aa6e5c9508aea91141ec",
       "site_id": "techurls",
       "site_name": "TechURLs",
@@ -9788,7 +10318,7 @@
       "url": "https://www.techradar.com/seasonal-sales/black-friday-laptop-deals-2026-the-huge-savings-on-macbooks-chromebooks-and-windows-11-laptops-still-available-from-apple-dell-hp-and-many-more",
       "published_at": "2026-11-29T21:12:23Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.79,
       "ai_label": "software_saas",
@@ -9840,7 +10370,7 @@
       "url": "https://www.androidpolice.com/i-swapped-my-pixels-dull-screensaver-for-a-customizable-app-and-never-looked-back",
       "published_at": "2026-11-29T21:04:10Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "software_saas",
@@ -9883,7 +10413,7 @@
       "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
       "published_at": "2026-11-29T19:54:02Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_product",
@@ -9929,7 +10459,7 @@
       "url": "https://mashable.com/tech/claude-users-claim-ai-chatbot-sabotaging-their-work-anthropic-denies",
       "published_at": "2026-11-29T19:45:03Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -9977,7 +10507,7 @@
       "url": "https://www.androidpolice.com/pixel-10-gemini-features-to-set-up",
       "published_at": "2026-11-29T19:29:10Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -10035,7 +10565,7 @@
       "url": "https://twitter.com/edandersen/status/2127012038471987306",
       "published_at": "2026-11-29T19:27:42Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_model",
@@ -10094,7 +10624,7 @@
       "url": "https://www.techradar.com/pro/security/insanely-dangerous-flaw-in-electric-trailer-braking-system-found-after-claude-reverse-engineers-software",
       "published_at": "2026-11-29T19:05:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -10127,7 +10657,7 @@
       "url": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent",
       "published_at": "2026-11-29T19:00:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "consumer_hw",
@@ -10174,7 +10704,7 @@
       "url": "https://www.techmeme.com/261129/p12",
       "published_at": "2026-11-29T18:50:01Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -10223,7 +10753,7 @@
       "url": "https://news.ycombinator.com/item?id=50690625",
       "published_at": "2026-11-29T18:28:11Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.71,
       "ai_label": "chip_semi",
@@ -10292,7 +10822,7 @@
       "url": "https://www.androidpolice.com/built-feature-rich-google-tasks-rival-using-gemini-results-surprised-me",
       "published_at": "2026-11-29T18:24:10Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -10343,7 +10873,7 @@
       "url": "https://www.techmeme.com/261129/p11",
       "published_at": "2026-11-29T18:10:00Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.79,
       "ai_label": "chip_semi",
@@ -10414,7 +10944,37 @@
       "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent",
       "published_at": "2026-11-29T18:04:50Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
+      "ai_is_related": true,
+      "ai_score": 0.62,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.62,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Have You Tried Using Your Agent?",
+      "title_en": "Have You Tried Using Your Agent?",
+      "title_zh": "您尝试过使用您的代理吗？",
+      "title_bilingual": "您尝试过使用您的代理吗？ / Have You Tried Using Your Agent?"
+    },
+    {
+      "id": "4e2625eceb8bd86a8c0e428c40e6f0cc884eb020",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "hackernews",
+      "title": "Have You Tried Using Your Agent?",
+      "url": "https://news.ycombinator.com/item?id=50690417",
+      "published_at": "2026-11-29T18:04:50Z",
+      "first_seen_at": "2026-11-29T23:03:04.539535Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -10444,7 +11004,7 @@
       "url": "https://www.techradar.com/phones/samsung-phones/missed-out-on-black-friday-samsungs-galaxy-s26-ultra-and-z-fold-8-ultra-deals-are-even-better-now-get-up-to-usd720-off-our-favorite-devices",
       "published_at": "2026-11-29T17:53:50Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "consumer_hw",
@@ -10493,7 +11053,7 @@
       "url": "https://featureloom.com/en/blog/claude-code-in-a-team",
       "published_at": "2026-11-29T16:28:43Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -10537,7 +11097,7 @@
       "url": "https://news.ycombinator.com/item?id=50689389",
       "published_at": "2026-11-29T16:24:27Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "chip_semi",
@@ -10604,7 +11164,7 @@
       "url": "https://www.androidpolice.com/i-replaced-my-entire-productivity-system-with-a-single-widget-on-my-pixel-11-pro",
       "published_at": "2026-11-29T14:06:10Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "software_saas",
@@ -10696,7 +11256,7 @@
       "url": "https://twitter.com/complex_maths/status/2126864616538165581",
       "published_at": "2026-11-29T14:01:07Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -10745,7 +11305,7 @@
       "url": "https://juejin.cn/post/7712786049819377664",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -10785,7 +11345,7 @@
       "url": "https://juejin.cn/post/7712334617722765355",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -10828,7 +11388,7 @@
       "url": "https://www.producthunt.com/products/contentin",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -10858,7 +11418,7 @@
       "url": "https://www.producthunt.com/products/t-scriptor",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "consumer_hw",
@@ -10906,7 +11466,7 @@
       "url": "https://juejin.cn/post/7713045907343818778",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -10952,7 +11512,7 @@
       "url": "https://juejin.cn/post/7713184448233160744",
       "published_at": "2026-11-29T13:45:31.292000Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -11150,7 +11710,7 @@
       "url": "https://www.popularai.org/p/ai-judges-men-more-harshly-gender-bias",
       "published_at": "2026-11-29T11:09:56Z",
       "first_seen_at": "2026-11-29T21:54:20.891857Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "chip_semi",
@@ -11282,7 +11842,7 @@
       "url": "https://news.ycombinator.com/item?id=50686688",
       "published_at": "2026-11-29T10:46:31Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -11327,7 +11887,7 @@
       "url": "https://twitter.com/nixonist/status/2126542374914650114",
       "published_at": "2026-11-29T08:00:29Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -11359,7 +11919,7 @@
       "url": "https://twitter.com/Ar_Douillard/status/2126801364357349833",
       "published_at": "2026-11-29T07:03:21Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -11406,7 +11966,7 @@
       "url": "https://www.techmeme.com/261129/p5",
       "published_at": "2026-11-29T06:30:00Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -11453,7 +12013,7 @@
       "url": "https://www.techmeme.com/261129/p2",
       "published_at": "2026-11-29T05:55:15Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -11515,7 +12075,7 @@
       "url": "https://www.techmeme.com/261129/p1",
       "published_at": "2026-11-29T05:50:01Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "robotics",
@@ -11573,7 +12133,7 @@
       "url": "https://twitter.com/WinterCharmVT/status/2126820958627664204",
       "published_at": "2026-11-29T03:00:42Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -11651,7 +12211,7 @@
       "url": "https://juejin.cn/post/7712807993284640803",
       "published_at": "2026-11-29T03:00:37.105000Z",
       "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -11693,7 +12253,7 @@
       "url": "https://github.com/webbrain-one/webbrain",
       "published_at": "2026-11-29T02:52:45Z",
       "first_seen_at": "2026-11-29T13:42:34.457896Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -11786,7 +12346,7 @@
       "url": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen",
       "published_at": "2026-11-28T23:50:03Z",
       "first_seen_at": "2026-11-29T03:11:43.308751Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "software_saas",
@@ -11829,140 +12389,6 @@
       "title_bilingual": "苹果现在的目标是修复而不是更换屏幕破裂的 iPhone Duo / Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens"
     },
     {
-      "id": "dad8f07498c02b7d14b6d2e96ad929ea25f7a598",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Android Police",
-      "title": "I let Gemini manage my Google Calendar, but I wouldn’t trust it with everything",
-      "url": "https://www.androidpolice.com/gemini-manage-my-google-calendar",
-      "published_at": "2026-11-28T22:24:10Z",
-      "first_seen_at": "2026-11-28T22:43:20.617554Z",
-      "last_seen_at": "2026-11-29T16:09:32.266505Z",
-      "ai_is_related": true,
-      "ai_score": 0.73,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "android",
-        "gemini"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.73,
-      "tech_label": "ai_model",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 1.0,
-          "matched_keywords": [
-            "ar",
-            "android"
-          ],
-          "companies": []
-        },
-        {
-          "direction_id": "ai_models_apps",
-          "score": 0.9,
-          "matched_keywords": [
-            "gemini",
-            "google",
-            "gemini"
-          ],
-          "companies": [
-            "google",
-            "gemini"
-          ]
-        }
-      ],
-      "companies": [
-        "google",
-        "gemini"
-      ],
-      "title_original": "I let Gemini manage my Google Calendar, but I wouldn’t trust it with everything",
-      "title_en": "I let Gemini manage my Google Calendar, but I wouldn’t trust it with everything",
-      "title_zh": "我让 Gemini 管理我的 Google 日历，但我不会把所有事情都交给它",
-      "title_bilingual": "我让 Gemini 管理我的 Google 日历，但我不会把所有事情都交给它 / I let Gemini manage my Google Calendar, but I wouldn’t trust it with everything"
-    },
-    {
-      "id": "97a9b6745ff5c327f18cba0558c85e6d3d6c588c",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "TechRadar",
-      "title": "The wildest PC deal we've seen for some time serves up an 18-core Intel Xeon CPU and 32GB of RAM for under $500",
-      "url": "https://www.techradar.com/pro/the-wildest-pc-deal-weve-seen-for-some-time-serves-up-an-18-core-intel-xeon-cpu-and-32gb-of-ram-and-all-for-under-usd500-ahead-of-cyber-monday",
-      "published_at": "2026-11-28T22:00:00Z",
-      "first_seen_at": "2026-11-28T22:43:20.617554Z",
-      "last_seen_at": "2026-11-29T03:11:43.308751Z",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "chip_semi",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "intel"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.7,
-      "tech_label": "chip_semi",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "semiconductor",
-      "direction_hits": [
-        {
-          "direction_id": "semiconductor",
-          "score": 2.06,
-          "matched_keywords": [
-            "cpu",
-            "co",
-            "intel"
-          ],
-          "companies": [
-            "intel"
-          ]
-        },
-        {
-          "direction_id": "ai_terminal",
-          "score": 0.88,
-          "matched_keywords": [
-            "pc",
-            "ar"
-          ],
-          "companies": []
-        },
-        {
-          "direction_id": "compute_dc",
-          "score": 0.75,
-          "matched_keywords": [
-            "intel"
-          ],
-          "companies": [
-            "intel"
-          ]
-        },
-        {
-          "direction_id": "autonomous_vehicle",
-          "score": 0.41,
-          "matched_keywords": [
-            "ad",
-            "cyber"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [
-        "intel"
-      ],
-      "title_original": "The wildest PC deal we've seen for some time serves up an 18-core Intel Xeon CPU and 32GB of RAM for under $500",
-      "title_en": "The wildest PC deal we've seen for some time serves up an 18-core Intel Xeon CPU and 32GB of RAM for under $500",
-      "title_zh": null,
-      "title_bilingual": "The wildest PC deal we've seen for some time serves up an 18-core Intel Xeon CPU and 32GB of RAM for under $500"
-    },
-    {
       "id": "3e94366327f5b35bba19ca92bbc366086dc8b15b",
       "site_id": "sector_sources",
       "site_name": "Sector Sources",
@@ -11971,7 +12397,7 @@
       "url": "https://www.ithome.com/1/034/243.htm",
       "published_at": "2026-11-29T15:03:27Z",
       "first_seen_at": "2026-11-29T16:09:32.266505Z",
-      "last_seen_at": "2026-11-29T21:54:20.891857Z",
+      "last_seen_at": "2026-11-29T23:03:04.539535Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "ai_product",
