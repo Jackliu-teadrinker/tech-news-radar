@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T22:43:20.617554Z",
+  "generated_at": "2026-11-29T03:11:43.308751Z",
   "window_hours": 24,
-  "total_items": 4,
+  "total_items": 5,
   "items": [
     {
       "story_id": "story_36099ce1165f",
@@ -105,15 +105,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6532,
-      "importance": 0.6532,
-      "importance_score": 0.6532,
+      "score": 0.6438,
+      "importance": 0.6438,
+      "importance_score": 0.6438,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5616,
         "source_tier": 0.58,
         "ai_relevance": 0.78,
-        "recency": 0.8397,
+        "recency": 0.7872,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -138,7 +138,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-28T22:48:55.890305Z"
+        "scored_at": "2026-11-29T03:14:50.872963Z"
       }
     },
     {
@@ -215,15 +215,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6436,
-      "importance": 0.6436,
-      "importance_score": 0.6436,
+      "score": 0.634,
+      "importance": 0.634,
+      "importance_score": 0.634,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5832,
         "source_tier": 0.58,
         "ai_relevance": 0.81,
-        "recency": 0.8559,
+        "recency": 0.8024,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -249,7 +249,226 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-28T22:48:55.890305Z"
+        "scored_at": "2026-11-29T03:14:50.872963Z"
+      }
+    },
+    {
+      "story_id": "story_dff8d7d60c71",
+      "title": "显示 HN：Pippin – 从任何设备向您的客服人员发送消息 / Show HN: Pippin – Message your agents from any device",
+      "url": "https://pippin.chat",
+      "primary_url": "https://pippin.chat",
+      "source": "Hacker News front page",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "50a3a4c0ac7af79114383e6c6489a89001bc83ad",
+          "title": "显示 HN：Pippin – 从任何设备向您的客服人员发送消息 / Show HN: Pippin – Message your agents from any device",
+          "title_zh": "显示 HN：Pippin – 从任何设备向您的客服人员发送消息",
+          "title_en": "Show HN: Pippin – Message your agents from any device",
+          "title_original": "Show HN: Pippin – Message your agents from any device",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://pippin.chat",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-11-28T18:17:58Z"
+        },
+        {
+          "id": "b147d9a2f1a785be16555891a73903de8bd8b40b",
+          "title": "显示 HN：Pippin – 从任何设备向您的客服人员发送消息 / Show HN: Pippin – Message your agents from any device",
+          "title_zh": "显示 HN：Pippin – 从任何设备向您的客服人员发送消息",
+          "title_en": "Show HN: Pippin – Message your agents from any device",
+          "title_original": "Show HN: Pippin – Message your agents from any device",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50680411",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T18:17:58Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News front page",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "50a3a4c0ac7af79114383e6c6489a89001bc83ad",
+          "title": "显示 HN：Pippin – 从任何设备向您的客服人员发送消息 / Show HN: Pippin – Message your agents from any device",
+          "title_zh": "显示 HN：Pippin – 从任何设备向您的客服人员发送消息",
+          "title_en": "Show HN: Pippin – Message your agents from any device",
+          "title_original": "Show HN: Pippin – Message your agents from any device",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://pippin.chat",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-11-28T18:17:58Z"
+        },
+        {
+          "id": "b147d9a2f1a785be16555891a73903de8bd8b40b",
+          "title": "显示 HN：Pippin – 从任何设备向您的客服人员发送消息 / Show HN: Pippin – Message your agents from any device",
+          "title_zh": "显示 HN：Pippin – 从任何设备向您的客服人员发送消息",
+          "title_en": "Show HN: Pippin – Message your agents from any device",
+          "title_original": "Show HN: Pippin – Message your agents from any device",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50680411",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T18:17:58Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6229,
+      "importance": 0.6229,
+      "importance_score": 0.6229,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.54,
+        "source_tier": 0.58,
+        "ai_relevance": 0.75,
+        "recency": 0.8794,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-28T18:17:58Z",
+      "latest_at": "2026-11-28T18:17:58Z",
+      "primary_item": {
+        "id": "50a3a4c0ac7af79114383e6c6489a89001bc83ad",
+        "title": "显示 HN：Pippin – 从任何设备向您的客服人员发送消息 / Show HN: Pippin – Message your agents from any device",
+        "title_zh": "显示 HN：Pippin – 从任何设备向您的客服人员发送消息",
+        "title_en": "Show HN: Pippin – Message your agents from any device",
+        "title_original": "Show HN: Pippin – Message your agents from any device",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://pippin.chat",
+        "source": "Hacker News front page",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-29T03:14:50.872963Z"
+      }
+    },
+    {
+      "story_id": "story_9c5c4cb8d88a",
+      "title": "据报道，印度警方向 Meta 办公室外的抗议者开水枪 / Indian police reportedly turn water cannons on protesters outside Meta offices",
+      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "primary_url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "source": "The Verge (all)",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "7b82455d6eac5ce8897cd19bef879fd8ff0160ab",
+          "title": "据报道，印度警方向 Meta 办公室外的抗议者开水枪 / Indian police reportedly turn water cannons on protesters outside Meta offices",
+          "title_zh": "据报道，印度警方向 Meta 办公室外的抗议者开水枪",
+          "title_en": "Indian police reportedly turn water cannons on protesters outside Meta offices",
+          "title_original": "Indian police reportedly turn water cannons on protesters outside Meta offices",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+          "source": "The Verge (all)",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-11-28T16:04:47Z"
+        },
+        {
+          "id": "03c15ff74fdc701b13b819a1234419a49d979d19",
+          "title": "据报道，印度警察向 Meta 办公室外的抗议者开水枪 / Police reportedly turn water cannons on protesters outside Meta offices in India",
+          "title_zh": "据报道，印度警察向 Meta 办公室外的抗议者开水枪",
+          "title_en": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+          "title_original": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+          "source": "The Verge (all)",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-11-28T16:04:47Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "The Verge (all)"
+      ],
+      "items": [
+        {
+          "id": "7b82455d6eac5ce8897cd19bef879fd8ff0160ab",
+          "title": "据报道，印度警方向 Meta 办公室外的抗议者开水枪 / Indian police reportedly turn water cannons on protesters outside Meta offices",
+          "title_zh": "据报道，印度警方向 Meta 办公室外的抗议者开水枪",
+          "title_en": "Indian police reportedly turn water cannons on protesters outside Meta offices",
+          "title_original": "Indian police reportedly turn water cannons on protesters outside Meta offices",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+          "source": "The Verge (all)",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-11-28T16:04:47Z"
+        },
+        {
+          "id": "03c15ff74fdc701b13b819a1234419a49d979d19",
+          "title": "据报道，印度警察向 Meta 办公室外的抗议者开水枪 / Police reportedly turn water cannons on protesters outside Meta offices in India",
+          "title_zh": "据报道，印度警察向 Meta 办公室外的抗议者开水枪",
+          "title_en": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+          "title_original": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+          "source": "The Verge (all)",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-11-28T16:04:47Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5529,
+      "importance": 0.5529,
+      "importance_score": 0.5529,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.45,
+        "source_tier": 0.58,
+        "ai_relevance": 0.56,
+        "recency": 0.8517,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-28T16:04:47Z",
+      "latest_at": "2026-11-28T16:04:47Z",
+      "primary_item": {
+        "id": "7b82455d6eac5ce8897cd19bef879fd8ff0160ab",
+        "title": "据报道，印度警方向 Meta 办公室外的抗议者开水枪 / Indian police reportedly turn water cannons on protesters outside Meta offices",
+        "title_zh": "据报道，印度警方向 Meta 办公室外的抗议者开水枪",
+        "title_en": "Indian police reportedly turn water cannons on protesters outside Meta offices",
+        "title_original": "Indian police reportedly turn water cannons on protesters outside Meta offices",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+        "source": "The Verge (all)",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-11-29T03:14:50.872963Z"
       }
     },
     {
@@ -326,15 +545,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6239,
-      "importance": 0.6239,
-      "importance_score": 0.6239,
+      "score": 0.6147,
+      "importance": 0.6147,
+      "importance_score": 0.6147,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5616,
         "source_tier": 0.58,
         "ai_relevance": 0.78,
-        "recency": 0.8157,
+        "recency": 0.7647,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -359,116 +578,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-11-28T22:48:55.890305Z"
-      }
-    },
-    {
-      "story_id": "story_9c5c4cb8d88a",
-      "title": "据报道，印度警方向 Meta 办公室外的抗议者开水枪 / Indian police reportedly turn water cannons on protesters outside Meta offices",
-      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "primary_url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "source": "The Verge (all)",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "7b82455d6eac5ce8897cd19bef879fd8ff0160ab",
-          "title": "据报道，印度警方向 Meta 办公室外的抗议者开水枪 / Indian police reportedly turn water cannons on protesters outside Meta offices",
-          "title_zh": "据报道，印度警方向 Meta 办公室外的抗议者开水枪",
-          "title_en": "Indian police reportedly turn water cannons on protesters outside Meta offices",
-          "title_original": "Indian police reportedly turn water cannons on protesters outside Meta offices",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-          "source": "The Verge (all)",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-11-28T16:04:47Z"
-        },
-        {
-          "id": "03c15ff74fdc701b13b819a1234419a49d979d19",
-          "title": "据报道，印度警察向 Meta 办公室外的抗议者开水枪 / Police reportedly turn water cannons on protesters outside Meta offices in India",
-          "title_zh": "据报道，印度警察向 Meta 办公室外的抗议者开水枪",
-          "title_en": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-          "title_original": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-          "source": "The Verge (all)",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-11-28T16:04:47Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "The Verge (all)"
-      ],
-      "items": [
-        {
-          "id": "7b82455d6eac5ce8897cd19bef879fd8ff0160ab",
-          "title": "据报道，印度警方向 Meta 办公室外的抗议者开水枪 / Indian police reportedly turn water cannons on protesters outside Meta offices",
-          "title_zh": "据报道，印度警方向 Meta 办公室外的抗议者开水枪",
-          "title_en": "Indian police reportedly turn water cannons on protesters outside Meta offices",
-          "title_original": "Indian police reportedly turn water cannons on protesters outside Meta offices",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-          "source": "The Verge (all)",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-11-28T16:04:47Z"
-        },
-        {
-          "id": "03c15ff74fdc701b13b819a1234419a49d979d19",
-          "title": "据报道，印度警察向 Meta 办公室外的抗议者开水枪 / Police reportedly turn water cannons on protesters outside Meta offices in India",
-          "title_zh": "据报道，印度警察向 Meta 办公室外的抗议者开水枪",
-          "title_en": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-          "title_original": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-          "source": "The Verge (all)",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-11-28T16:04:47Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5631,
-      "importance": 0.5631,
-      "importance_score": 0.5631,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.45,
-        "source_tier": 0.58,
-        "ai_relevance": 0.56,
-        "recency": 0.9085,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T16:04:47Z",
-      "latest_at": "2026-11-28T16:04:47Z",
-      "primary_item": {
-        "id": "7b82455d6eac5ce8897cd19bef879fd8ff0160ab",
-        "title": "据报道，印度警方向 Meta 办公室外的抗议者开水枪 / Indian police reportedly turn water cannons on protesters outside Meta offices",
-        "title_zh": "据报道，印度警方向 Meta 办公室外的抗议者开水枪",
-        "title_en": "Indian police reportedly turn water cannons on protesters outside Meta offices",
-        "title_original": "Indian police reportedly turn water cannons on protesters outside Meta offices",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-        "source": "The Verge (all)",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-11-28T22:48:55.890305Z"
+        "scored_at": "2026-11-29T03:14:50.872963Z"
       }
     }
   ]
