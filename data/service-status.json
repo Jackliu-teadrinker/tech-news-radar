@@ -1,31 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T16:16:49.051223Z",
+  "generated_at": "2026-12-05T20:49:23.239545Z",
   "ok": true,
-  "active_count": 2,
+  "active_count": 1,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 2
+      "active_count": 1
     }
   ],
   "incidents": [
-    {
-      "id": "01M91KSA0G2CSC3N9HSRBXSWJC",
-      "provider": "OpenAI",
-      "title": "Elevated error rates in the Agents API",
-      "title_zh": "Elevated error rates in the Agents API",
-      "status": "monitoring",
-      "impact": "minor",
-      "started_at": "2026-12-04T22:46:18Z",
-      "updated_at": "2026-12-05T00:29:23Z",
-      "message": "We’ve applied a mitigation and error rates in the Agents API have decreased. We’re monitoring to make sure the improvement holds.",
-      "affected_components": [],
-      "url": "https://status.openai.com/incidents/01M91KSA0G2CSC3N9HSRBXSWJC"
-    },
     {
       "id": "01M917EE0Y1DMFPWYC5PNV4KP1",
       "provider": "OpenAI",
