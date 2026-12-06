@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:52:38.831496Z",
+  "generated_at": "2026-12-06T16:17:32.060547Z",
   "window_hours": 24,
   "total_items": 12,
   "items": [
@@ -135,15 +135,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.6942,
-      "importance": 0.6942,
-      "importance_score": 0.6942,
+      "score": 0.6896,
+      "importance": 0.6896,
+      "importance_score": 0.6896,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.6192,
         "source_tier": 0.58,
         "ai_relevance": 0.86,
-        "recency": 0.7437,
+        "recency": 0.7183,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -169,7 +169,146 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
+        "scored_at": "2026-12-06T16:21:05.419035Z"
+      }
+    },
+    {
+      "story_id": "story_50cd37774f7a",
+      "title": "LLM 用户界面反模式及如何避免 / LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "primary_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News front page",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "9233d99880c311c92a3f06f3c93d1deb03d02426",
+          "title": "LLM 用户界面反模式及如何避免 / LLM UI Smells and How to Avoid Them",
+          "title_zh": "LLM 用户界面反模式及如何避免",
+          "title_en": "LLM UI Smells and How to Avoid Them",
+          "title_original": "LLM UI Smells and How to Avoid Them",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-06T13:36:11Z"
+        },
+        {
+          "id": "eb5e42aab0700a98939acce6da66bae5ea81aeb9",
+          "title": "LLM 用户界面反模式及如何避免",
+          "title_zh": "LLM 用户界面反模式及如何避免",
+          "title_en": null,
+          "title_original": "LLM 用户界面反模式及如何避免",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "gist.github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T15:09:44.298000Z"
+        },
+        {
+          "id": "53789c3d428a490e1e3eaacd10b104c71dd9158f",
+          "title": "LLM UI 气味以及如何避免它们 / LLM UI Smells and How to Avoid Them",
+          "title_zh": "LLM UI 气味以及如何避免它们",
+          "title_en": "LLM UI Smells and How to Avoid Them",
+          "title_original": "LLM UI Smells and How to Avoid Them",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50783703",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T13:36:11Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News front page",
+        "gist.github.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "9233d99880c311c92a3f06f3c93d1deb03d02426",
+          "title": "LLM 用户界面反模式及如何避免 / LLM UI Smells and How to Avoid Them",
+          "title_zh": "LLM 用户界面反模式及如何避免",
+          "title_en": "LLM UI Smells and How to Avoid Them",
+          "title_original": "LLM UI Smells and How to Avoid Them",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-06T13:36:11Z"
+        },
+        {
+          "id": "eb5e42aab0700a98939acce6da66bae5ea81aeb9",
+          "title": "LLM 用户界面反模式及如何避免",
+          "title_zh": "LLM 用户界面反模式及如何避免",
+          "title_en": null,
+          "title_original": "LLM 用户界面反模式及如何避免",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "gist.github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T15:09:44.298000Z"
+        },
+        {
+          "id": "53789c3d428a490e1e3eaacd10b104c71dd9158f",
+          "title": "LLM UI 气味以及如何避免它们 / LLM UI Smells and How to Avoid Them",
+          "title_zh": "LLM UI 气味以及如何避免它们",
+          "title_en": "LLM UI Smells and How to Avoid Them",
+          "title_original": "LLM UI Smells and How to Avoid Them",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50783703",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T13:36:11Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.6752,
+      "importance": 0.6752,
+      "importance_score": 0.6752,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.5616,
+        "source_tier": 0.58,
+        "ai_relevance": 0.78,
+        "recency": 0.9619,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T13:36:11Z",
+      "latest_at": "2026-12-06T15:09:44.298000Z",
+      "primary_item": {
+        "id": "9233d99880c311c92a3f06f3c93d1deb03d02426",
+        "title": "LLM 用户界面反模式及如何避免 / LLM UI Smells and How to Avoid Them",
+        "title_zh": "LLM 用户界面反模式及如何避免",
+        "title_en": "LLM UI Smells and How to Avoid Them",
+        "title_original": "LLM UI Smells and How to Avoid Them",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "source": "Hacker News front page",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T16:21:05.419035Z"
       }
     },
     {
@@ -275,15 +414,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6797,
-      "importance": 0.6797,
-      "importance_score": 0.6797,
+      "score": 0.674,
+      "importance": 0.674,
+      "importance_score": 0.674,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5832,
         "source_tier": 0.58,
         "ai_relevance": 0.81,
-        "recency": 0.9173,
+        "recency": 0.8858,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -309,7 +448,258 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
+        "scored_at": "2026-12-06T16:21:05.419035Z"
+      }
+    },
+    {
+      "story_id": "story_0c88124d548b",
+      "title": "OpenAI 首席财务官透露“30 亿美元的广告运行率”已按年计算一天 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "primary_url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "Hacker News front page",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "2260f2f7a7a089f4d5f8a8fb936fbcf577c17ca6",
+          "title": "OpenAI 首席财务官透露“30 亿美元的广告运行率”已按年计算一天 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "title_zh": "OpenAI 首席财务官透露“30 亿美元的广告运行率”已按年计算一天",
+          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-06T14:46:23Z"
+        },
+        {
+          "id": "92df82ea2fc044e064c6dd1f3b1ebf66e1595c42",
+          "title": "OpenAI 首席财务官透露“30 亿美元的广告运行率”已按年计算一天 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "title_zh": "OpenAI 首席财务官透露“30 亿美元的广告运行率”已按年计算一天",
+          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50784182",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T14:46:23Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News front page",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "2260f2f7a7a089f4d5f8a8fb936fbcf577c17ca6",
+          "title": "OpenAI 首席财务官透露“30 亿美元的广告运行率”已按年计算一天 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "title_zh": "OpenAI 首席财务官透露“30 亿美元的广告运行率”已按年计算一天",
+          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-06T14:46:23Z"
+        },
+        {
+          "id": "92df82ea2fc044e064c6dd1f3b1ebf66e1595c42",
+          "title": "OpenAI 首席财务官透露“30 亿美元的广告运行率”已按年计算一天 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "title_zh": "OpenAI 首席财务官透露“30 亿美元的广告运行率”已按年计算一天",
+          "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50784182",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T14:46:23Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6657,
+      "importance": 0.6657,
+      "importance_score": 0.6657,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5832,
+        "source_tier": 0.58,
+        "ai_relevance": 0.81,
+        "recency": 0.9783,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-06T14:46:23Z",
+      "latest_at": "2026-12-06T14:46:23Z",
+      "primary_item": {
+        "id": "2260f2f7a7a089f4d5f8a8fb936fbcf577c17ca6",
+        "title": "OpenAI 首席财务官透露“30 亿美元的广告运行率”已按年计算一天 / OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+        "title_zh": "OpenAI 首席财务官透露“30 亿美元的广告运行率”已按年计算一天",
+        "title_en": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+        "title_original": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+        "source": "Hacker News front page",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T16:21:05.419035Z"
+      }
+    },
+    {
+      "story_id": "story_8e2b9460e3b1",
+      "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog",
+      "primary_url": "https://ghollbeck.github.io/claude-coke-blog",
+      "source": "Hacker News front page",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "1df0329fc0d016b2608a77d297d28553b8f1a152",
+          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-06T00:06:27Z"
+        },
+        {
+          "id": "c468170d6b1aafb21533ff9aa5c714efa60a026c",
+          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "title_zh": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "title_en": null,
+          "title_original": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "ghollbeck.github.io",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T13:49:28.002000Z"
+        },
+        {
+          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
+          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50779417",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T00:06:27Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News front page",
+        "ghollbeck.github.io",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "1df0329fc0d016b2608a77d297d28553b8f1a152",
+          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-06T00:06:27Z"
+        },
+        {
+          "id": "c468170d6b1aafb21533ff9aa5c714efa60a026c",
+          "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "title_zh": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "title_en": null,
+          "title_original": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://ghollbeck.github.io/claude-coke-blog",
+          "source": "ghollbeck.github.io",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T13:49:28.002000Z"
+        },
+        {
+          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
+          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
+          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50779417",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T00:06:27Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.6654,
+      "importance": 0.6654,
+      "importance_score": 0.6654,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.5976,
+        "source_tier": 0.58,
+        "ai_relevance": 0.83,
+        "recency": 0.7916,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-06T00:06:27Z",
+      "latest_at": "2026-12-06T13:49:28.002000Z",
+      "primary_item": {
+        "id": "1df0329fc0d016b2608a77d297d28553b8f1a152",
+        "title": "Claude Coke：AI 代理会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "title_zh": "Claude Coke：AI 代理会从暗网上购买可卡因吗？",
+        "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://ghollbeck.github.io/claude-coke-blog",
+        "source": "Hacker News front page",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-06T16:21:05.419035Z"
       }
     },
     {
@@ -415,15 +805,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6602,
-      "importance": 0.6602,
-      "importance_score": 0.6602,
+      "score": 0.6552,
+      "importance": 0.6552,
+      "importance_score": 0.6552,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5832,
         "source_tier": 0.58,
         "ai_relevance": 0.81,
-        "recency": 0.8092,
+        "recency": 0.7815,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -449,7 +839,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
+        "scored_at": "2026-12-06T16:21:05.419035Z"
       }
     },
     {
@@ -526,15 +916,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6461,
-      "importance": 0.6461,
-      "importance_score": 0.6461,
+      "score": 0.6412,
+      "importance": 0.6412,
+      "importance_score": 0.6412,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.6048,
         "source_tier": 0.58,
         "ai_relevance": 0.84,
-        "recency": 0.8005,
+        "recency": 0.7731,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -560,118 +950,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
-      }
-    },
-    {
-      "story_id": "story_8e2b9460e3b1",
-      "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-      "url": "https://ghollbeck.github.io/claude-coke-blog",
-      "primary_url": "https://ghollbeck.github.io/claude-coke-blog",
-      "source": "Hacker News front page",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "1df0329fc0d016b2608a77d297d28553b8f1a152",
-          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
-          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://ghollbeck.github.io/claude-coke-blog",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-06T00:06:27Z"
-        },
-        {
-          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
-          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
-          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50779417",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-06T00:06:27Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News front page",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "1df0329fc0d016b2608a77d297d28553b8f1a152",
-          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
-          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://ghollbeck.github.io/claude-coke-blog",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-06T00:06:27Z"
-        },
-        {
-          "id": "9b2a11531e48c6a630835c0afd167c2a3cfd8ee6",
-          "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
-          "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50779417",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-06T00:06:27Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6454,
-      "importance": 0.6454,
-      "importance_score": 0.6454,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5976,
-        "source_tier": 0.58,
-        "ai_relevance": 0.83,
-        "recency": 0.8197,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-06T00:06:27Z",
-      "latest_at": "2026-12-06T00:06:27Z",
-      "primary_item": {
-        "id": "1df0329fc0d016b2608a77d297d28553b8f1a152",
-        "title": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？ / Claude Coke: Would Al agents buy cocaine from the dark web?",
-        "title_zh": "Claude·可口可乐：阿尔特工会从暗网上购买可卡因吗？",
-        "title_en": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-        "title_original": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://ghollbeck.github.io/claude-coke-blog",
-        "source": "Hacker News front page",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
+        "scored_at": "2026-12-06T16:21:05.419035Z"
       }
     },
     {
@@ -777,15 +1056,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6426,
-      "importance": 0.6426,
-      "importance_score": 0.6426,
+      "score": 0.6378,
+      "importance": 0.6378,
+      "importance_score": 0.6378,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5616,
         "source_tier": 0.58,
         "ai_relevance": 0.78,
-        "recency": 0.7805,
+        "recency": 0.7538,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -810,7 +1089,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
+        "scored_at": "2026-12-06T16:21:05.419035Z"
       }
     },
     {
@@ -887,15 +1166,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6417,
-      "importance": 0.6417,
-      "importance_score": 0.6417,
+      "score": 0.6365,
+      "importance": 0.6365,
+      "importance_score": 0.6365,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5832,
         "source_tier": 0.58,
         "ai_relevance": 0.81,
-        "recency": 0.8453,
+        "recency": 0.8163,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -921,146 +1200,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
-      }
-    },
-    {
-      "story_id": "story_91d22fb9d670",
-      "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe",
-      "primary_url": "https://mistral.ai/products/vibe",
-      "source": "Hacker News front page",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "3c94112cf8652e932c81a775ae526ef4c1f56b44",
-          "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
-          "title_zh": "Mistral Vibe：面向庞大代码库的编程智能体",
-          "title_en": "Mistral Vibe: The coding agent for chonky codebases",
-          "title_original": "Mistral Vibe: The coding agent for chonky codebases",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mistral.ai/products/vibe",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-05T15:38:36Z"
-        },
-        {
-          "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
-          "title": "Mistral Vibe：面向庞大代码库的编程智能体",
-          "title_zh": "Mistral Vibe：面向庞大代码库的编程智能体",
-          "title_en": null,
-          "title_original": "Mistral Vibe：面向庞大代码库的编程智能体",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mistral.ai/products/vibe",
-          "source": "mistral.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T18:21:43.220000Z"
-        },
-        {
-          "id": "306612c91dccc3af6a4db25353bf5655c29048bf",
-          "title": "Mistral Vibe：大量代码库的编码代理 / Mistral Vibe: The coding agent for chonky codebases",
-          "title_zh": "Mistral Vibe：大量代码库的编码代理",
-          "title_en": "Mistral Vibe: The coding agent for chonky codebases",
-          "title_original": "Mistral Vibe: The coding agent for chonky codebases",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50774578",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T15:38:36Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News front page",
-        "hackernews",
-        "mistral.ai"
-      ],
-      "items": [
-        {
-          "id": "3c94112cf8652e932c81a775ae526ef4c1f56b44",
-          "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
-          "title_zh": "Mistral Vibe：面向庞大代码库的编程智能体",
-          "title_en": "Mistral Vibe: The coding agent for chonky codebases",
-          "title_original": "Mistral Vibe: The coding agent for chonky codebases",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mistral.ai/products/vibe",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-05T15:38:36Z"
-        },
-        {
-          "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
-          "title": "Mistral Vibe：面向庞大代码库的编程智能体",
-          "title_zh": "Mistral Vibe：面向庞大代码库的编程智能体",
-          "title_en": null,
-          "title_original": "Mistral Vibe：面向庞大代码库的编程智能体",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://mistral.ai/products/vibe",
-          "source": "mistral.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T18:21:43.220000Z"
-        },
-        {
-          "id": "306612c91dccc3af6a4db25353bf5655c29048bf",
-          "title": "Mistral Vibe：大量代码库的编码代理 / Mistral Vibe: The coding agent for chonky codebases",
-          "title_zh": "Mistral Vibe：大量代码库的编码代理",
-          "title_en": "Mistral Vibe: The coding agent for chonky codebases",
-          "title_original": "Mistral Vibe: The coding agent for chonky codebases",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50774578",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T15:38:36Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6326,
-      "importance": 0.6326,
-      "importance_score": 0.6326,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.5616,
-        "source_tier": 0.58,
-        "ai_relevance": 0.78,
-        "recency": 0.7254,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T15:38:36Z",
-      "latest_at": "2026-12-05T18:21:43.220000Z",
-      "primary_item": {
-        "id": "3c94112cf8652e932c81a775ae526ef4c1f56b44",
-        "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
-        "title_zh": "Mistral Vibe：面向庞大代码库的编程智能体",
-        "title_en": "Mistral Vibe: The coding agent for chonky codebases",
-        "title_original": "Mistral Vibe: The coding agent for chonky codebases",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://mistral.ai/products/vibe",
-        "source": "Hacker News front page",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
+        "scored_at": "2026-12-06T16:21:05.419035Z"
       }
     },
     {
@@ -1137,15 +1277,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.632,
-      "importance": 0.632,
-      "importance_score": 0.632,
+      "score": 0.6271,
+      "importance": 0.6271,
+      "importance_score": 0.6271,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5832,
         "source_tier": 0.58,
         "ai_relevance": 0.81,
-        "recency": 0.7911,
+        "recency": 0.764,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1171,7 +1311,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
+        "scored_at": "2026-12-06T16:21:05.419035Z"
       }
     },
     {
@@ -1248,15 +1388,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6298,
-      "importance": 0.6298,
-      "importance_score": 0.6298,
+      "score": 0.6246,
+      "importance": 0.6246,
+      "importance_score": 0.6246,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5616,
         "source_tier": 0.58,
         "ai_relevance": 0.78,
-        "recency": 0.8485,
+        "recency": 0.8194,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1281,146 +1421,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
-      }
-    },
-    {
-      "story_id": "story_e843e1f5ea10",
-      "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
-      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-      "primary_url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-      "source": "Hacker News front page",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "3f54f32425638b78f6ad4d9c3b8bd4f8e729724a",
-          "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
-          "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
-          "title_en": "Claude refuses to share information on Dario Amodei's wife",
-          "title_original": "Claude refuses to share information on Dario Amodei's wife",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-05T14:04:26Z"
-        },
-        {
-          "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
-          "title": "Claude拒绝透露Dario Amodei妻子的信息",
-          "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
-          "title_en": null,
-          "title_original": "Claude拒绝透露Dario Amodei妻子的信息",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-          "source": "www.reddit.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T16:45:57.438000Z"
-        },
-        {
-          "id": "e07685e0d920f08d1595f8eff145f54008349676",
-          "title": "Claude拒绝分享达里奥·阿莫代妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
-          "title_zh": "Claude拒绝分享达里奥·阿莫代妻子的信息",
-          "title_en": "Claude refuses to share information on Dario Amodei's wife",
-          "title_original": "Claude refuses to share information on Dario Amodei's wife",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50773686",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T14:04:26Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News front page",
-        "hackernews",
-        "www.reddit.com"
-      ],
-      "items": [
-        {
-          "id": "3f54f32425638b78f6ad4d9c3b8bd4f8e729724a",
-          "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
-          "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
-          "title_en": "Claude refuses to share information on Dario Amodei's wife",
-          "title_original": "Claude refuses to share information on Dario Amodei's wife",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-05T14:04:26Z"
-        },
-        {
-          "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
-          "title": "Claude拒绝透露Dario Amodei妻子的信息",
-          "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
-          "title_en": null,
-          "title_original": "Claude拒绝透露Dario Amodei妻子的信息",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-          "source": "www.reddit.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-05T16:45:57.438000Z"
-        },
-        {
-          "id": "e07685e0d920f08d1595f8eff145f54008349676",
-          "title": "Claude拒绝分享达里奥·阿莫代妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
-          "title_zh": "Claude拒绝分享达里奥·阿莫代妻子的信息",
-          "title_en": "Claude refuses to share information on Dario Amodei's wife",
-          "title_original": "Claude refuses to share information on Dario Amodei's wife",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50773686",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-05T14:04:26Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6297,
-      "importance": 0.6297,
-      "importance_score": 0.6297,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.5616,
-        "source_tier": 0.58,
-        "ai_relevance": 0.78,
-        "recency": 0.7091,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-05T14:04:26Z",
-      "latest_at": "2026-12-05T16:45:57.438000Z",
-      "primary_item": {
-        "id": "3f54f32425638b78f6ad4d9c3b8bd4f8e729724a",
-        "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
-        "title_zh": "Claude拒绝透露Dario Amodei妻子的信息",
-        "title_en": "Claude refuses to share information on Dario Amodei's wife",
-        "title_original": "Claude refuses to share information on Dario Amodei's wife",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
-        "source": "Hacker News front page",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
+        "scored_at": "2026-12-06T16:21:05.419035Z"
       }
     },
     {
@@ -1497,15 +1498,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6121,
-      "importance": 0.6121,
-      "importance_score": 0.6121,
+      "score": 0.6071,
+      "importance": 0.6071,
+      "importance_score": 0.6071,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.54,
         "source_tier": 0.58,
         "ai_relevance": 0.75,
-        "recency": 0.8197,
+        "recency": 0.7916,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1530,7 +1531,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-06T13:55:43.442773Z"
+        "scored_at": "2026-12-06T16:21:05.419035Z"
       }
     }
   ]
