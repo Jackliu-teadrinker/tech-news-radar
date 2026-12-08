@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T05:22:08.301198Z",
+  "generated_at": "2026-12-08T07:03:15.030680Z",
   "ok": true,
-  "active_count": 0,
+  "active_count": 1,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 0
+      "active_count": 1
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "id": "01M9A77Y1ESXC8R0B0SV7Q3M8F",
+      "provider": "OpenAI",
+      "title": "Elevated errors with ChatGPT conversations",
+      "title_zh": "Elevated errors with ChatGPT conversations",
+      "status": "identified",
+      "impact": "minor",
+      "started_at": "2026-12-08T07:00:16Z",
+      "updated_at": "2026-12-08T07:00:16Z",
+      "message": "We have identified that users are experiencing elevated errors for the impacted services. We are working on implementing a mitigation.",
+      "affected_components": [],
+      "url": "https://status.openai.com/incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F"
+    }
+  ]
 }
