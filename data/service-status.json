@@ -1,16 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T23:56:40.683643Z",
+  "generated_at": "2026-12-11T06:06:10.931971Z",
   "ok": true,
-  "active_count": 0,
+  "active_count": 1,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 0
+      "active_count": 1
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "id": "01M9HNXJMJS7GX6CTBV93TCCWH",
+      "provider": "OpenAI",
+      "title": "Elevated errors with Codex and ChatGPT conversations",
+      "title_zh": "Elevated errors with Codex and ChatGPT conversations",
+      "status": "monitoring",
+      "impact": "none",
+      "started_at": "2026-12-11T04:31:26Z",
+      "updated_at": "2026-12-11T05:34:52Z",
+      "message": "We are continuing to monitor Codex, ChatGPT Work and Dots following mitigation to confirm stable recovery. Recovery checks remain ongoing.",
+      "affected_components": [],
+      "url": "https://status.openai.com/incidents/01M9HNXJMJS7GX6CTBV93TCCWH"
+    }
+  ]
 }
