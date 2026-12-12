@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T00:22:14.262975Z",
+  "generated_at": "2026-12-12T17:15:13.026851Z",
   "window_hours": 24,
-  "total_items": 12,
+  "total_items": 5,
   "items": [
     {
       "story_id": "story_41b75e512765",
@@ -77,15 +77,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.8816,
-      "importance": 0.8816,
-      "importance_score": 0.8816,
+      "score": 0.8455,
+      "importance": 0.8455,
+      "importance_score": 0.8455,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.9254,
+        "recency": 0.7252,
         "story_heat": 0.25
       },
       "category": "official",
@@ -113,7 +113,90 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
+        "scored_at": "2026-12-12T17:18:20.015986Z"
+      }
+    },
+    {
+      "story_id": "story_626c961bc7d6",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+          "title": "GPT-6.3 Astra in GitHub Copilot",
+          "title_zh": null,
+          "title_en": "GPT-6.3 Astra in GitHub Copilot",
+          "title_original": "GPT-6.3 Astra in GitHub Copilot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-12T00:36:06Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+          "title": "GPT-6.3 Astra in GitHub Copilot",
+          "title_zh": null,
+          "title_en": "GPT-6.3 Astra in GitHub Copilot",
+          "title_original": "GPT-6.3 Astra in GitHub Copilot",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-12T00:36:06Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8315,
+      "importance": 0.8315,
+      "importance_score": 0.8315,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 1.0,
+        "recency": 0.7863,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-12T00:36:06Z",
+      "latest_at": "2026-12-12T00:36:06Z",
+      "primary_item": {
+        "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+        "title": "GPT-6.3 Astra in GitHub Copilot",
+        "title_zh": null,
+        "title_en": "GPT-6.3 Astra in GitHub Copilot",
+        "title_original": "GPT-6.3 Astra in GitHub Copilot",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-12T17:18:20.015986Z"
       }
     },
     {
@@ -161,15 +244,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8215,
-      "importance": 0.8215,
-      "importance_score": 0.8215,
+      "score": 0.7827,
+      "importance": 0.7827,
+      "importance_score": 0.7827,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.76,
-        "recency": 0.9974,
+        "recency": 0.7816,
         "story_heat": 0.0
       },
       "category": "official",
@@ -195,89 +278,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
-      }
-    },
-    {
-      "story_id": "story_47abc8c770c9",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "primary_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
-          "title": "Easing power grid congestion",
-          "title_zh": null,
-          "title_en": "Easing power grid congestion",
-          "title_original": "Easing power grid congestion",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T14:59:34Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
-          "title": "Easing power grid congestion",
-          "title_zh": null,
-          "title_en": "Easing power grid congestion",
-          "title_original": "Easing power grid congestion",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T14:59:34Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7932,
-      "importance": 0.7932,
-      "importance_score": 0.7932,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.73,
-        "recency": 0.8733,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T14:59:34Z",
-      "latest_at": "2026-12-11T14:59:34Z",
-      "primary_item": {
-        "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
-        "title": "Easing power grid congestion",
-        "title_zh": null,
-        "title_en": "Easing power grid congestion",
-        "title_original": "Easing power grid congestion",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
+        "scored_at": "2026-12-12T17:18:20.015986Z"
       }
     },
     {
@@ -412,15 +413,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.7448,
-      "importance": 0.7448,
-      "importance_score": 0.7448,
+      "score": 0.7076,
+      "importance": 0.7076,
+      "importance_score": 0.7076,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.6408,
         "source_tier": 0.58,
         "ai_relevance": 0.89,
-        "recency": 0.9554,
+        "recency": 0.7487,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -446,781 +447,92 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
+        "scored_at": "2026-12-12T17:18:20.015986Z"
       }
     },
     {
-      "story_id": "story_af4ab249baee",
-      "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-      "url": "https://www.aibase.com/news/32859",
-      "primary_url": "https://www.aibase.com/news/32859",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_en": null,
-          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32859",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T17:51:54.733129Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "title_en": null,
-          "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32859",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T17:51:54.733129Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7307,
-      "importance": 0.7307,
-      "importance_score": 0.7307,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.684,
-        "source_tier": 0.78,
-        "ai_relevance": 0.95,
-        "recency": 0.9103,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-11T17:51:54.733129Z",
-      "latest_at": "2026-12-11T17:51:54.733129Z",
-      "primary_item": {
-        "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-        "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-        "title_zh": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-        "title_en": null,
-        "title_original": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32859",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
-      }
-    },
-    {
-      "story_id": "story_1ca9acd696b4",
-      "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-      "url": "https://www.aibase.com/news/32853",
-      "primary_url": "https://www.aibase.com/news/32853",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e67abb0cde8b806e744187b0293834785460edc8",
-          "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "title_zh": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "title_en": null,
-          "title_original": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32853",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T14:51:54.733129Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "e67abb0cde8b806e744187b0293834785460edc8",
-          "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "title_zh": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "title_en": null,
-          "title_original": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.aibase.com/news/32853",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T14:51:54.733129Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7237,
-      "importance": 0.7237,
-      "importance_score": 0.7237,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.684,
-        "source_tier": 0.78,
-        "ai_relevance": 0.95,
-        "recency": 0.8717,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-11T14:51:54.733129Z",
-      "latest_at": "2026-12-11T14:51:54.733129Z",
-      "primary_item": {
-        "id": "e67abb0cde8b806e744187b0293834785460edc8",
-        "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-        "title_zh": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-        "title_en": null,
-        "title_original": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.aibase.com/news/32853",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
-      }
-    },
-    {
-      "story_id": "story_f6a5484a3978",
-      "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "primary_url": "https://arxiv.org/abs/2509.24372",
-      "source": "Hacker News front page",
+      "story_id": "story_37356d8eedaa",
+      "title": "《华尔街日报》称 OpenAI 未达到产品收入目标 42% / OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+      "source": "Bloomberg Tech",
       "source_name": "Curated Media",
       "sources": [
         {
-          "id": "8b82a772c1416c1955642ad8fecf3b7ff67cbfb4",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "id": "dcdeeadc95235836ce780a8220ef66b652292b88",
+          "title": "《华尔街日报》称 OpenAI 未达到产品收入目标 42% / OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+          "title_zh": "《华尔街日报》称 OpenAI 未达到产品收入目标 42%",
+          "title_en": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+          "title_original": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "Hacker News front page",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+          "source": "Bloomberg Tech",
           "source_name": "Curated Media",
           "site_id": "curated_media",
-          "published_at": "2026-12-11T17:12:56Z"
+          "published_at": "2026-12-11T23:53:57Z"
         },
         {
-          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_en": null,
-          "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
+          "id": "5368b750cf381d055a06009c6d009ddda7e017d1",
+          "title": "报告称 OpenAI 未达到产品收入目标 42% / OpenAI Misses Product Revenue Goal by 42%, Report Says",
+          "title_zh": "报告称 OpenAI 未达到产品收入目标 42%",
+          "title_en": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+          "title_original": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "arxiv.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T20:55:29.693000Z"
-        },
-        {
-          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
-          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：LLM微调超越强化学习",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50855968",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T17:12:56Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News front page",
-        "arxiv.org",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "8b82a772c1416c1955642ad8fecf3b7ff67cbfb4",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-11T17:12:56Z"
-        },
-        {
-          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
-          "title": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
-          "title_en": null,
-          "title_original": "大规模进化策略：超越强化学习的 LLM 微调",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://arxiv.org/abs/2509.24372",
-          "source": "arxiv.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T20:55:29.693000Z"
-        },
-        {
-          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
-          "title": "大规模进化策略：LLM微调超越强化学习 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_zh": "大规模进化策略：LLM微调超越强化学习",
-          "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50855968",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T17:12:56Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6644,
-      "importance": 0.6644,
-      "importance_score": 0.6644,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.5616,
-        "source_tier": 0.58,
-        "ai_relevance": 0.78,
-        "recency": 0.9018,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T17:12:56Z",
-      "latest_at": "2026-12-11T20:55:29.693000Z",
-      "primary_item": {
-        "id": "8b82a772c1416c1955642ad8fecf3b7ff67cbfb4",
-        "title": "大规模进化策略：超越强化学习的 LLM 微调 / Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "title_zh": "大规模进化策略：超越强化学习的 LLM 微调",
-        "title_en": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "title_original": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://arxiv.org/abs/2509.24372",
-        "source": "Hacker News front page",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
-      }
-    },
-    {
-      "story_id": "story_4887fce9a80c",
-      "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "primary_url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "source": "Hacker News front page",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "e9086fbecb23ffbbe749e2fefd9ef0b0be2c2509",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-11T16:36:22Z"
-        },
-        {
-          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": null,
-          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T17:43:41.901000Z"
-        },
-        {
-          "id": "6da85031b5bec4a7870118e258d412b11242b5d6",
-          "title": "Claude怀疑我正在从我拥有的 Kindle 图书中删除 DRM，然后自行关闭 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_zh": "Claude怀疑我正在从我拥有的 Kindle 图书中删除 DRM，然后自行关闭",
-          "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50855390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T16:36:22Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News front page",
-        "hackernews",
-        "twitter.com"
-      ],
-      "items": [
-        {
-          "id": "e9086fbecb23ffbbe749e2fefd9ef0b0be2c2509",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-11T16:36:22Z"
-        },
-        {
-          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
-          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "title_en": null,
-          "title_original": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "twitter.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T17:43:41.901000Z"
-        },
-        {
-          "id": "6da85031b5bec4a7870118e258d412b11242b5d6",
-          "title": "Claude怀疑我正在从我拥有的 Kindle 图书中删除 DRM，然后自行关闭 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_zh": "Claude怀疑我正在从我拥有的 Kindle 图书中删除 DRM，然后自行关闭",
-          "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "title_original": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50855390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T16:36:22Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.663,
-      "importance": 0.663,
-      "importance_score": 0.663,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.5616,
-        "source_tier": 0.58,
-        "ai_relevance": 0.78,
-        "recency": 0.8939,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T16:36:22Z",
-      "latest_at": "2026-12-11T17:43:41.901000Z",
-      "primary_item": {
-        "id": "e9086fbecb23ffbbe749e2fefd9ef0b0be2c2509",
-        "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了 / Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-        "title_zh": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
-        "title_en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-        "title_original": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://twitter.com/jcenters/status/2131159012800626885",
-        "source": "Hacker News front page",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
-      }
-    },
-    {
-      "story_id": "story_5332371cb3a9",
-      "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "primary_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "source": "impidev.substack.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_zh": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_en": null,
-          "title_original": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "impidev.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T13:27:41.849000Z"
-        },
-        {
-          "id": "11d69ffd7eb57151c09ecb3b0b768d844cca5bf2",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_zh": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_original": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-11T12:28:05Z"
-        },
-        {
-          "id": "c75090116211ba4e3cf59feeb57752e97b04450c",
-          "title": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的LLM？ / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_zh": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的LLM？",
-          "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_original": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50852005",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T12:28:05Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "impidev.substack.com"
-      ],
-      "items": [
-        {
-          "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_zh": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_en": null,
-          "title_original": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "impidev.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T13:27:41.849000Z"
-        },
-        {
-          "id": "11d69ffd7eb57151c09ecb3b0b768d844cca5bf2",
-          "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型 / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_zh": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-          "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_original": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T12:28:05Z"
-        },
-        {
-          "id": "c75090116211ba4e3cf59feeb57752e97b04450c",
-          "title": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的LLM？ / Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_zh": "达里奥·阿莫迪想通过 TRACE 法案摧毁公开的LLM？",
-          "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "title_original": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50852005",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T12:28:05Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5778,
-      "importance": 0.5778,
-      "importance_score": 0.5778,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.5256,
-        "source_tier": 0.32,
-        "ai_relevance": 0.73,
-        "recency": 0.8542,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T12:28:05Z",
-      "latest_at": "2026-12-11T13:27:41.849000Z",
-      "primary_item": {
-        "id": "c0dc87e76c2d7c1d2bcbd6286796f3f373dfad22",
-        "title": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-        "title_zh": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-        "title_en": null,
-        "title_original": "Anthropic 首席执行官 Dario Amodei 想通过 TRACE 法案摧毁开放式大语言模型",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-        "source": "impidev.substack.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
-      }
-    },
-    {
-      "story_id": "story_d8dc0d8c2972",
-      "title": "Anthropic 声称其内部模型能够自我改进",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "primary_url": "https://www.anthropic.com/news/risk-report-updates",
-      "source": "www.anthropic.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "3ce3a8937ec41397c884d2e82e6098c6f995ea4e",
-          "title": "Anthropic 声称其内部模型能够自我改进",
-          "title_zh": "Anthropic 声称其内部模型能够自我改进",
-          "title_en": null,
-          "title_original": "Anthropic 声称其内部模型能够自我改进",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "source": "www.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T14:47:30.854000Z"
-        },
-        {
-          "id": "599b237cfa5256d60188e04bcabd88fd656bccaf",
-          "title": "Anthropic 声称其内部模型能够自我改进 / Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "title_zh": "Anthropic 声称其内部模型能够自我改进",
-          "title_en": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "title_original": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T09:13:04Z"
+          "published_at": "2026-12-12T05:36:53Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "www.anthropic.com"
+        "Bloomberg Tech",
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "3ce3a8937ec41397c884d2e82e6098c6f995ea4e",
-          "title": "Anthropic 声称其内部模型能够自我改进",
-          "title_zh": "Anthropic 声称其内部模型能够自我改进",
-          "title_en": null,
-          "title_original": "Anthropic 声称其内部模型能够自我改进",
+          "id": "dcdeeadc95235836ce780a8220ef66b652292b88",
+          "title": "《华尔街日报》称 OpenAI 未达到产品收入目标 42% / OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+          "title_zh": "《华尔街日报》称 OpenAI 未达到产品收入目标 42%",
+          "title_en": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+          "title_original": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "source": "www.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T14:47:30.854000Z"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+          "source": "Bloomberg Tech",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-11T23:53:57Z"
         },
         {
-          "id": "599b237cfa5256d60188e04bcabd88fd656bccaf",
-          "title": "Anthropic 声称其内部模型能够自我改进 / Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "title_zh": "Anthropic 声称其内部模型能够自我改进",
-          "title_en": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-          "title_original": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "id": "5368b750cf381d055a06009c6d009ddda7e017d1",
+          "title": "报告称 OpenAI 未达到产品收入目标 42% / OpenAI Misses Product Revenue Goal by 42%, Report Says",
+          "title_zh": "报告称 OpenAI 未达到产品收入目标 42%",
+          "title_en": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+          "title_original": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-11T09:13:04Z"
+          "published_at": "2026-12-12T05:36:53Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5433,
-      "importance": 0.5433,
-      "importance_score": 0.5433,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.504,
-        "source_tier": 0.32,
-        "ai_relevance": 0.7,
-        "recency": 0.8708,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T09:13:04Z",
-      "latest_at": "2026-12-11T14:47:30.854000Z",
-      "primary_item": {
-        "id": "3ce3a8937ec41397c884d2e82e6098c6f995ea4e",
-        "title": "Anthropic 声称其内部模型能够自我改进",
-        "title_zh": "Anthropic 声称其内部模型能够自我改进",
-        "title_en": null,
-        "title_original": "Anthropic 声称其内部模型能够自我改进",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://www.anthropic.com/news/risk-report-updates",
-        "source": "www.anthropic.com",
-        "source_name": "Buzzing"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
-      }
-    },
-    {
-      "story_id": "story_a7e4de00b104",
-      "title": "预训练数据可能在目标偏移中发挥重要作用 / Pretraining data can play a large role in misalignment",
-      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
-      "primary_url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
-      "source": "Hacker News front page",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "9d656ca03c3bcb899011aa79e9f2affd2de6da01",
-          "title": "预训练数据可能在目标偏移中发挥重要作用 / Pretraining data can play a large role in misalignment",
-          "title_zh": "预训练数据可能在目标偏移中发挥重要作用",
-          "title_en": "Pretraining data can play a large role in misalignment",
-          "title_original": "Pretraining data can play a large role in misalignment",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-11T01:42:06Z"
-        },
-        {
-          "id": "28d41acde6463d9749836c85480df66a8699947d",
-          "title": "预训练数据可能在目标偏移中发挥重要作用",
-          "title_zh": "预训练数据可能在目标偏移中发挥重要作用",
-          "title_en": null,
-          "title_original": "预训练数据可能在目标偏移中发挥重要作用",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
-          "source": "alignment.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T05:11:36.552000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News front page",
-        "alignment.anthropic.com"
-      ],
-      "items": [
-        {
-          "id": "9d656ca03c3bcb899011aa79e9f2affd2de6da01",
-          "title": "预训练数据可能在目标偏移中发挥重要作用 / Pretraining data can play a large role in misalignment",
-          "title_zh": "预训练数据可能在目标偏移中发挥重要作用",
-          "title_en": "Pretraining data can play a large role in misalignment",
-          "title_original": "Pretraining data can play a large role in misalignment",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-11T01:42:06Z"
-        },
-        {
-          "id": "28d41acde6463d9749836c85480df66a8699947d",
-          "title": "预训练数据可能在目标偏移中发挥重要作用",
-          "title_zh": "预训练数据可能在目标偏移中发挥重要作用",
-          "title_en": null,
-          "title_original": "预训练数据可能在目标偏移中发挥重要作用",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
-          "source": "alignment.anthropic.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T05:11:36.552000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6193,
-      "importance": 0.6193,
-      "importance_score": 0.6193,
+      "score": 0.6297,
+      "importance": 0.6297,
+      "importance_score": 0.6297,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5832,
         "source_tier": 0.58,
         "ai_relevance": 0.81,
-        "recency": 0.7208,
+        "recency": 0.7783,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1228,135 +540,25 @@
         "multi_source",
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T01:42:06Z",
-      "latest_at": "2026-12-11T05:11:36.552000Z",
+      "earliest_at": "2026-12-11T23:53:57Z",
+      "latest_at": "2026-12-12T05:36:53Z",
       "primary_item": {
-        "id": "9d656ca03c3bcb899011aa79e9f2affd2de6da01",
-        "title": "预训练数据可能在目标偏移中发挥重要作用 / Pretraining data can play a large role in misalignment",
-        "title_zh": "预训练数据可能在目标偏移中发挥重要作用",
-        "title_en": "Pretraining data can play a large role in misalignment",
-        "title_original": "Pretraining data can play a large role in misalignment",
+        "id": "dcdeeadc95235836ce780a8220ef66b652292b88",
+        "title": "《华尔街日报》称 OpenAI 未达到产品收入目标 42% / OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+        "title_zh": "《华尔街日报》称 OpenAI 未达到产品收入目标 42%",
+        "title_en": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
+        "title_original": "OpenAI Misses Product Revenue Goal by 42%, WSJ Says",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
-        "source": "Hacker News front page",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+        "source": "Bloomberg Tech",
         "source_name": "Curated Media"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
-      }
-    },
-    {
-      "story_id": "story_8c387d0f34a3",
-      "title": "Claude试图用一种虚构的语言来隐藏自己的想法。语言学家解码它 / Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "primary_url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "source": "Hacker News front page",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "aa3445b891d93c1b03c3d8b74b707c5859c7101a",
-          "title": "Claude试图用一种虚构的语言来隐藏自己的想法。语言学家解码它 / Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "title_zh": "Claude试图用一种虚构的语言来隐藏自己的想法。语言学家解码它",
-          "title_en": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "title_original": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-11T01:58:35Z"
-        },
-        {
-          "id": "378b245a25dfe8b285b770d27f7b24fb6ff03976",
-          "title": "Claude试图用一种虚构的语言来隐藏自己的想法。语言学家解码它 / Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "title_zh": "Claude试图用一种虚构的语言来隐藏自己的想法。语言学家解码它",
-          "title_en": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "title_original": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50847550",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T01:58:35Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News front page",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "aa3445b891d93c1b03c3d8b74b707c5859c7101a",
-          "title": "Claude试图用一种虚构的语言来隐藏自己的想法。语言学家解码它 / Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "title_zh": "Claude试图用一种虚构的语言来隐藏自己的想法。语言学家解码它",
-          "title_en": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "title_original": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-11T01:58:35Z"
-        },
-        {
-          "id": "378b245a25dfe8b285b770d27f7b24fb6ff03976",
-          "title": "Claude试图用一种虚构的语言来隐藏自己的想法。语言学家解码它 / Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "title_zh": "Claude试图用一种虚构的语言来隐藏自己的想法。语言学家解码它",
-          "title_en": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "title_original": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50847550",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T01:58:35Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6073,
-      "importance": 0.6073,
-      "importance_score": 0.6073,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5616,
-        "source_tier": 0.58,
-        "ai_relevance": 0.78,
-        "recency": 0.7237,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-11T01:58:35Z",
-      "latest_at": "2026-12-11T01:58:35Z",
-      "primary_item": {
-        "id": "aa3445b891d93c1b03c3d8b74b707c5859c7101a",
-        "title": "Claude试图用一种虚构的语言来隐藏自己的想法。语言学家解码它 / Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-        "title_zh": "Claude试图用一种虚构的语言来隐藏自己的想法。语言学家解码它",
-        "title_en": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-        "title_original": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-        "source": "Hacker News front page",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-12T00:25:33.335335Z"
+        "scored_at": "2026-12-12T17:18:20.015986Z"
       }
     }
   ]
