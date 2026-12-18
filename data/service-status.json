@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T00:22:31.994142Z",
+  "generated_at": "2026-12-18T01:41:34.236013Z",
   "ok": true,
   "active_count": 1,
   "providers": [
@@ -18,11 +18,11 @@
       "provider": "OpenAI",
       "title": "Issue creating new support requests",
       "title_zh": "Issue creating new support requests",
-      "status": "investigating",
+      "status": "monitoring",
       "impact": "none",
       "started_at": "2026-12-18T00:02:26Z",
-      "updated_at": "2026-12-18T00:02:26Z",
-      "message": "We’re investigating an issue that is preventing new support cases from being created. In the meantime, please send support requests to **[[redacted-email]](mailto:[redacted-email])**. Emails are being queued for processing, and response times may be longer than usual. If you’ve already emailed us, there’s no need to resend your request.",
+      "updated_at": "2026-12-18T01:12:11Z",
+      "message": "We’ve applied a fix, and new support requests are being processed again. We’re monitoring to ensure full recovery and working through the backlog of requests affected by this incident. Response times may be longer than usual while we address the backlog.",
       "affected_components": [],
       "url": "https://status.openai.com/incidents/01MA37A2APHTRAC9CNQQN6MNJP"
     }
