@@ -1,30 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T20:45:19.294179Z",
+  "generated_at": "2026-12-19T00:15:15.075705Z",
   "ok": true,
-  "active_count": 1,
+  "active_count": 0,
   "providers": [
     {
       "id": "openai",
       "name": "OpenAI",
       "status_url": "https://status.openai.com/",
       "ok": true,
-      "active_count": 1
+      "active_count": 0
     }
   ],
-  "incidents": [
-    {
-      "id": "01MA5BNV2RZZF6BR4WXDGV5ECD",
-      "provider": "OpenAI",
-      "title": "Issues with Codex reviews, ChatGPT Automations, and API webhooks",
-      "title_zh": "Codex reviews, ChatGPT Automations, and API webhooks 出现问题",
-      "status": "monitoring",
-      "impact": "minor",
-      "started_at": "2026-12-18T19:57:15Z",
-      "updated_at": "2026-12-18T20:29:37Z",
-      "message": "We’ve applied a mitigation and are seeing recovery. We’re monitoring the affected services while delayed events are processed. API webhook deliveries, mobile subscription changes, and recent activity in the Compliance API may still be delayed.",
-      "affected_components": [],
-      "url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD"
-    }
-  ]
+  "incidents": []
 }
