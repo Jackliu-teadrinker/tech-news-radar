@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T14:31:46.968302Z",
+  "generated_at": "2026-12-19T17:31:30.499091Z",
   "window_hours": 24,
-  "total_items": 13,
+  "total_items": 11,
   "items": [
     {
       "story_id": "story_46361161c9bc",
@@ -48,15 +48,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8257,
-      "importance": 0.8257,
-      "importance_score": 0.8257,
+      "score": 0.82,
+      "importance": 0.82,
+      "importance_score": 0.82,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 1.0,
-        "recency": 0.754,
+        "recency": 0.7221,
         "story_heat": 0.0
       },
       "category": "official",
@@ -83,172 +83,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
-      }
-    },
-    {
-      "story_id": "story_46db83d6d02e",
-      "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-          "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.81,
-      "importance": 0.81,
-      "importance_score": 0.81,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7223,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-        "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "title_zh": "谷歌2026年回顾：代理时代的研究突破",
-        "title_en": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "title_original": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
-      }
-    },
-    {
-      "story_id": "story_6d479058974b",
-      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "primary_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-          "title_en": "Adding custom CodeQL queries to Code Scanning",
-          "title_original": "Adding custom CodeQL queries to Code Scanning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-          "title_en": "Adding custom CodeQL queries to Code Scanning",
-          "title_original": "Adding custom CodeQL queries to Code Scanning",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.766,
-      "importance": 0.766,
-      "importance_score": 0.766,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.73,
-        "recency": 0.7223,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-        "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-        "title_zh": "将自定义 CodeQL 查询添加到代码扫描",
-        "title_en": "Adding custom CodeQL queries to Code Scanning",
-        "title_original": "Adding custom CodeQL queries to Code Scanning",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
+        "scored_at": "2026-12-19T17:35:03.200708Z"
       }
     },
     {
@@ -296,15 +131,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7784,
-      "importance": 0.7784,
-      "importance_score": 0.7784,
+      "score": 0.7726,
+      "importance": 0.7726,
+      "importance_score": 0.7726,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.76,
-        "recency": 0.7575,
+        "recency": 0.7255,
         "story_heat": 0.0
       },
       "category": "official",
@@ -330,7 +165,88 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
+        "scored_at": "2026-12-19T17:35:03.200708Z"
+      }
+    },
+    {
+      "story_id": "story_252e376466e8",
+      "title": "Issue 126 BestBlogs.dev Issue #126: The Judgement Bubble BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #126. If the world’s best lawyer could coach you through an earpiece, would you be ready to argue a case in court? In “The Judgement Bubble,” a personal essay published on OpenAI’s site, Hemanth Asirvatham and Elliott Mokski take the thought experiment further. Imagine an AI better than any lawyer, able to tell you exactly what to say and where to pause. While you’re listening to those instructions, would you catch the unexpected turn in a witness’s answer? Advice can be free and still cost you attention. When the benefit of one more tip falls short of the effort it takes to absorb and act on it, you’re better off deciding for yourself. The authors call that space the “judgement bubble.” The bubble can shrink. Hand off the preparation of a case file and you can wait for the finished work. It can also grow. You might once have asked only whether to sign a contract. With someone to walk you through the clauses, you can weigh the risks yourself and decide which terms to renegotiate. That’s one reason I keep reading. A little more understanding today can put another decision in my hands tomorrow. We’ve made a few changes to Dujian this week. You can now sign in with your BestBlogs account and start a private column from an article that left you wanting to know more. Pro members can preview a sample issue before activating the column. We’re also rolling out source recommendations and controls so you can add writers you want to keep reading. We’re inviting 10 founding curators to build columns with us through Dujian’s 天使人招募 program. Start with a question you’ve always wanted to explore. Participants get six months of membership , direct access to our team whenever they need help, and priority placement in column recommendations. We hope you’ll get more out of your reading and meet people who share your curiosity. To join, add guang_guang77 on WeChat and include the note “天使主理人”. Here are 10 highlights worth your attention this week. 🫧 Who gets more from the same adviser? In the essay, one hint can help a seasoned lawyer spot a follow-up question. A novice may still be waiting for the next line. Even with an expert always available, it pays to practice the calls you’ll have to make on the spot. 🎙️ How much rework can a quick “wait” save? Tencent’s Hy ASR 3.0 uses context to recognize dialects and specialized terms. OpenAI’s Skydive can operate your computer as you speak and give you control the moment you move the mouse. It’s easier to delegate when you know you can change course midstream. 📋 Sometimes the hard part is writing the question. Gemini Decision 2 can flag unsigned contracts in a batch. Tencent’s data team faced a trickier request. Why did revenue fall last month? The business had three valid definitions of revenue. Pick the wrong one and every calculation can be correct while the answer is wrong. 🌙 A working example for the night shift. About 95% of Block’s engineers were using AI tools, yet Angie Jones saw little change in delivery speed. At Kuaishou, engineers validate a feature on one platform before AI ports it overnight. The team reports roughly 41% shorter delivery cycles on the other platforms for work using this process. By nightfall, the agent has a working example it can check repeatedly on a real device. ⚙️ The second frontier of intelligence. What does it cost to get a job done with the models we have? LangChain routes requests to its engineering assistant Robin based on how much the model must figure out for itself. Average cost per thread fell 42% compared with using Opus every time. DeepSeek runs tools in parallel. Qoder frees up idle compute. All three ask where time and money go to waste on the way to a finished task. 🧰 What would convince you to delete that code? Tencent Ads cut roughly 300,000 net lines from a million-line project in five months. Ghostty creator Mitchell Hashimoto asks agents to split changes into commits he can review independently. In both cases, how can the next engineer tell that a change is safe? 🔎 Go back after the release. PostHog’s agents can spot trouble in a replay of a frustrated user’s session and check whether the original failure disappears after a fix ships. Jeff Patton tells of a company with 2.65 million users that quickly delivered a redesign people hated. Before starting, I want to know whose behavior I’ll revisit and what I’ll look for. 🎨 Taste shows up in the second draft. Simon Willison opened an animation made with GPT-6.3 Astra and found three-panel illustrations and code that brought them to life. Lyria 4 lets musicians replace an instrument while keeping a melody. Google’s Gemini team learns from the edits designers make to a page. Compare an AI draft with the version you kept. The changes you insisted on might be the clearest expression of your standards. 📈 When do saved hours turn into gains? Anthropic found that since 2025, labor productivity growth has accelerated more in the US industries with the highest AI exposure. Wages and unemployment showed no equally clear shift, and other factors could explain the industry differences. Investor Alan Waxman describes another kind of delay. The chips have arrived, but the data center is still waiting for power. 🌱 What is efficiency for? DHH asks Tobi Lütke whether 300 people could run Shopify. Tobi’s reply, in essence, is that maybe they could, but why would they want to? Part of the joy for him is working alongside smart people on a shared mission. If AI gave you half a day back next week, what would you save it for? Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-18 Read full newsletter",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue126",
+      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue126",
+      "source": "Weekly Newsletter",
+      "source_name": "BestBlogs",
+      "sources": [
+        {
+          "id": "cd09c1ea8989397cd55bc636a86da4d85176ed6c",
+          "title": "Issue 126 BestBlogs.dev Issue #126: The Judgement Bubble BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #126. If the world’s best lawyer could coach you through an earpiece, would you be ready to argue a case in court? In “The Judgement Bubble,” a personal essay published on OpenAI’s site, Hemanth Asirvatham and Elliott Mokski take the thought experiment further. Imagine an AI better than any lawyer, able to tell you exactly what to say and where to pause. While you’re listening to those instructions, would you catch the unexpected turn in a witness’s answer? Advice can be free and still cost you attention. When the benefit of one more tip falls short of the effort it takes to absorb and act on it, you’re better off deciding for yourself. The authors call that space the “judgement bubble.” The bubble can shrink. Hand off the preparation of a case file and you can wait for the finished work. It can also grow. You might once have asked only whether to sign a contract. With someone to walk you through the clauses, you can weigh the risks yourself and decide which terms to renegotiate. That’s one reason I keep reading. A little more understanding today can put another decision in my hands tomorrow. We’ve made a few changes to Dujian this week. You can now sign in with your BestBlogs account and start a private column from an article that left you wanting to know more. Pro members can preview a sample issue before activating the column. We’re also rolling out source recommendations and controls so you can add writers you want to keep reading. We’re inviting 10 founding curators to build columns with us through Dujian’s 天使人招募 program. Start with a question you’ve always wanted to explore. Participants get six months of membership , direct access to our team whenever they need help, and priority placement in column recommendations. We hope you’ll get more out of your reading and meet people who share your curiosity. To join, add guang_guang77 on WeChat and include the note “天使主理人”. Here are 10 highlights worth your attention this week. 🫧 Who gets more from the same adviser? In the essay, one hint can help a seasoned lawyer spot a follow-up question. A novice may still be waiting for the next line. Even with an expert always available, it pays to practice the calls you’ll have to make on the spot. 🎙️ How much rework can a quick “wait” save? Tencent’s Hy ASR 3.0 uses context to recognize dialects and specialized terms. OpenAI’s Skydive can operate your computer as you speak and give you control the moment you move the mouse. It’s easier to delegate when you know you can change course midstream. 📋 Sometimes the hard part is writing the question. Gemini Decision 2 can flag unsigned contracts in a batch. Tencent’s data team faced a trickier request. Why did revenue fall last month? The business had three valid definitions of revenue. Pick the wrong one and every calculation can be correct while the answer is wrong. 🌙 A working example for the night shift. About 95% of Block’s engineers were using AI tools, yet Angie Jones saw little change in delivery speed. At Kuaishou, engineers validate a feature on one platform before AI ports it overnight. The team reports roughly 41% shorter delivery cycles on the other platforms for work using this process. By nightfall, the agent has a working example it can check repeatedly on a real device. ⚙️ The second frontier of intelligence. What does it cost to get a job done with the models we have? LangChain routes requests to its engineering assistant Robin based on how much the model must figure out for itself. Average cost per thread fell 42% compared with using Opus every time. DeepSeek runs tools in parallel. Qoder frees up idle compute. All three ask where time and money go to waste on the way to a finished task. 🧰 What would convince you to delete that code? Tencent Ads cut roughly 300,000 net lines from a million-line project in five months. Ghostty creator Mitchell Hashimoto asks agents to split changes into commits he can review independently. In both cases, how can the next engineer tell that a change is safe? 🔎 Go back after the release. PostHog’s agents can spot trouble in a replay of a frustrated user’s session and check whether the original failure disappears after a fix ships. Jeff Patton tells of a company with 2.65 million users that quickly delivered a redesign people hated. Before starting, I want to know whose behavior I’ll revisit and what I’ll look for. 🎨 Taste shows up in the second draft. Simon Willison opened an animation made with GPT-6.3 Astra and found three-panel illustrations and code that brought them to life. Lyria 4 lets musicians replace an instrument while keeping a melody. Google’s Gemini team learns from the edits designers make to a page. Compare an AI draft with the version you kept. The changes you insisted on might be the clearest expression of your standards. 📈 When do saved hours turn into gains? Anthropic found that since 2025, labor productivity growth has accelerated more in the US industries with the highest AI exposure. Wages and unemployment showed no equally clear shift, and other factors could explain the industry differences. Investor Alan Waxman describes another kind of delay. The chips have arrived, but the data center is still waiting for power. 🌱 What is efficiency for? DHH asks Tobi Lütke whether 300 people could run Shopify. Tobi’s reply, in essence, is that maybe they could, but why would they want to? Part of the joy for him is working alongside smart people on a shared mission. If AI gave you half a day back next week, what would you save it for? Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-18 Read full newsletter",
+          "title_zh": "Issue 126 BestBlogs.dev Issue #126: The Judgement Bubble BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #126. If the world’s best lawyer could coach you through an earpiece, would you be ready to argue a case in court? In “The Judgement Bubble,” a personal essay published on OpenAI’s site, Hemanth Asirvatham and Elliott Mokski take the thought experiment further. Imagine an AI better than any lawyer, able to tell you exactly what to say and where to pause. While you’re listening to those instructions, would you catch the unexpected turn in a witness’s answer? Advice can be free and still cost you attention. When the benefit of one more tip falls short of the effort it takes to absorb and act on it, you’re better off deciding for yourself. The authors call that space the “judgement bubble.” The bubble can shrink. Hand off the preparation of a case file and you can wait for the finished work. It can also grow. You might once have asked only whether to sign a contract. With someone to walk you through the clauses, you can weigh the risks yourself and decide which terms to renegotiate. That’s one reason I keep reading. A little more understanding today can put another decision in my hands tomorrow. We’ve made a few changes to Dujian this week. You can now sign in with your BestBlogs account and start a private column from an article that left you wanting to know more. Pro members can preview a sample issue before activating the column. We’re also rolling out source recommendations and controls so you can add writers you want to keep reading. We’re inviting 10 founding curators to build columns with us through Dujian’s 天使人招募 program. Start with a question you’ve always wanted to explore. Participants get six months of membership , direct access to our team whenever they need help, and priority placement in column recommendations. We hope you’ll get more out of your reading and meet people who share your curiosity. To join, add guang_guang77 on WeChat and include the note “天使主理人”. Here are 10 highlights worth your attention this week. 🫧 Who gets more from the same adviser? In the essay, one hint can help a seasoned lawyer spot a follow-up question. A novice may still be waiting for the next line. Even with an expert always available, it pays to practice the calls you’ll have to make on the spot. 🎙️ How much rework can a quick “wait” save? Tencent’s Hy ASR 3.0 uses context to recognize dialects and specialized terms. OpenAI’s Skydive can operate your computer as you speak and give you control the moment you move the mouse. It’s easier to delegate when you know you can change course midstream. 📋 Sometimes the hard part is writing the question. Gemini Decision 2 can flag unsigned contracts in a batch. Tencent’s data team faced a trickier request. Why did revenue fall last month? The business had three valid definitions of revenue. Pick the wrong one and every calculation can be correct while the answer is wrong. 🌙 A working example for the night shift. About 95% of Block’s engineers were using AI tools, yet Angie Jones saw little change in delivery speed. At Kuaishou, engineers validate a feature on one platform before AI ports it overnight. The team reports roughly 41% shorter delivery cycles on the other platforms for work using this process. By nightfall, the agent has a working example it can check repeatedly on a real device. ⚙️ The second frontier of intelligence. What does it cost to get a job done with the models we have? LangChain routes requests to its engineering assistant Robin based on how much the model must figure out for itself. Average cost per thread fell 42% compared with using Opus every time. DeepSeek runs tools in parallel. Qoder frees up idle compute. All three ask where time and money go to waste on the way to a finished task. 🧰 What would convince you to delete that code? Tencent Ads cut roughly 300,000 net lines from a million-line project in five months. Ghostty creator Mitchell Hashimoto asks agents to split changes into commits he can review independently. In both cases, how can the next engineer tell that a change is safe? 🔎 Go back after the release. PostHog’s agents can spot trouble in a replay of a frustrated user’s session and check whether the original failure disappears after a fix ships. Jeff Patton tells of a company with 2.65 million users that quickly delivered a redesign people hated. Before starting, I want to know whose behavior I’ll revisit and what I’ll look for. 🎨 Taste shows up in the second draft. Simon Willison opened an animation made with GPT-6.3 Astra and found three-panel illustrations and code that brought them to life. Lyria 4 lets musicians replace an instrument while keeping a melody. Google’s Gemini team learns from the edits designers make to a page. Compare an AI draft with the version you kept. The changes you insisted on might be the clearest expression of your standards. 📈 When do saved hours turn into gains? Anthropic found that since 2025, labor productivity growth has accelerated more in the US industries with the highest AI exposure. Wages and unemployment showed no equally clear shift, and other factors could explain the industry differences. Investor Alan Waxman describes another kind of delay. The chips have arrived, but the data center is still waiting for power. 🌱 What is efficiency for? DHH asks Tobi Lütke whether 300 people could run Shopify. Tobi’s reply, in essence, is that maybe they could, but why would they want to? Part of the joy for him is working alongside smart people on a shared mission. If AI gave you half a day back next week, what would you save it for? Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-18 Read full newsletter",
+          "title_en": null,
+          "title_original": "Issue 126 BestBlogs.dev Issue #126: The Judgement Bubble BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #126. If the world’s best lawyer could coach you through an earpiece, would you be ready to argue a case in court? In “The Judgement Bubble,” a personal essay published on OpenAI’s site, Hemanth Asirvatham and Elliott Mokski take the thought experiment further. Imagine an AI better than any lawyer, able to tell you exactly what to say and where to pause. While you’re listening to those instructions, would you catch the unexpected turn in a witness’s answer? Advice can be free and still cost you attention. When the benefit of one more tip falls short of the effort it takes to absorb and act on it, you’re better off deciding for yourself. The authors call that space the “judgement bubble.” The bubble can shrink. Hand off the preparation of a case file and you can wait for the finished work. It can also grow. You might once have asked only whether to sign a contract. With someone to walk you through the clauses, you can weigh the risks yourself and decide which terms to renegotiate. That’s one reason I keep reading. A little more understanding today can put another decision in my hands tomorrow. We’ve made a few changes to Dujian this week. You can now sign in with your BestBlogs account and start a private column from an article that left you wanting to know more. Pro members can preview a sample issue before activating the column. We’re also rolling out source recommendations and controls so you can add writers you want to keep reading. We’re inviting 10 founding curators to build columns with us through Dujian’s 天使人招募 program. Start with a question you’ve always wanted to explore. Participants get six months of membership , direct access to our team whenever they need help, and priority placement in column recommendations. We hope you’ll get more out of your reading and meet people who share your curiosity. To join, add guang_guang77 on WeChat and include the note “天使主理人”. Here are 10 highlights worth your attention this week. 🫧 Who gets more from the same adviser? In the essay, one hint can help a seasoned lawyer spot a follow-up question. A novice may still be waiting for the next line. Even with an expert always available, it pays to practice the calls you’ll have to make on the spot. 🎙️ How much rework can a quick “wait” save? Tencent’s Hy ASR 3.0 uses context to recognize dialects and specialized terms. OpenAI’s Skydive can operate your computer as you speak and give you control the moment you move the mouse. It’s easier to delegate when you know you can change course midstream. 📋 Sometimes the hard part is writing the question. Gemini Decision 2 can flag unsigned contracts in a batch. Tencent’s data team faced a trickier request. Why did revenue fall last month? The business had three valid definitions of revenue. Pick the wrong one and every calculation can be correct while the answer is wrong. 🌙 A working example for the night shift. About 95% of Block’s engineers were using AI tools, yet Angie Jones saw little change in delivery speed. At Kuaishou, engineers validate a feature on one platform before AI ports it overnight. The team reports roughly 41% shorter delivery cycles on the other platforms for work using this process. By nightfall, the agent has a working example it can check repeatedly on a real device. ⚙️ The second frontier of intelligence. What does it cost to get a job done with the models we have? LangChain routes requests to its engineering assistant Robin based on how much the model must figure out for itself. Average cost per thread fell 42% compared with using Opus every time. DeepSeek runs tools in parallel. Qoder frees up idle compute. All three ask where time and money go to waste on the way to a finished task. 🧰 What would convince you to delete that code? Tencent Ads cut roughly 300,000 net lines from a million-line project in five months. Ghostty creator Mitchell Hashimoto asks agents to split changes into commits he can review independently. In both cases, how can the next engineer tell that a change is safe? 🔎 Go back after the release. PostHog’s agents can spot trouble in a replay of a frustrated user’s session and check whether the original failure disappears after a fix ships. Jeff Patton tells of a company with 2.65 million users that quickly delivered a redesign people hated. Before starting, I want to know whose behavior I’ll revisit and what I’ll look for. 🎨 Taste shows up in the second draft. Simon Willison opened an animation made with GPT-6.3 Astra and found three-panel illustrations and code that brought them to life. Lyria 4 lets musicians replace an instrument while keeping a melody. Google’s Gemini team learns from the edits designers make to a page. Compare an AI draft with the version you kept. The changes you insisted on might be the clearest expression of your standards. 📈 When do saved hours turn into gains? Anthropic found that since 2025, labor productivity growth has accelerated more in the US industries with the highest AI exposure. Wages and unemployment showed no equally clear shift, and other factors could explain the industry differences. Investor Alan Waxman describes another kind of delay. The chips have arrived, but the data center is still waiting for power. 🌱 What is efficiency for? DHH asks Tobi Lütke whether 300 people could run Shopify. Tobi’s reply, in essence, is that maybe they could, but why would they want to? Part of the joy for him is working alongside smart people on a shared mission. If AI gave you half a day back next week, what would you save it for? Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-18 Read full newsletter",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.bestblogs.dev/en/newsletter/issue126",
+          "source": "Weekly Newsletter",
+          "source_name": "BestBlogs",
+          "site_id": "bestblogs",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Weekly Newsletter"
+      ],
+      "items": [
+        {
+          "id": "cd09c1ea8989397cd55bc636a86da4d85176ed6c",
+          "title": "Issue 126 BestBlogs.dev Issue #126: The Judgement Bubble BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #126. If the world’s best lawyer could coach you through an earpiece, would you be ready to argue a case in court? In “The Judgement Bubble,” a personal essay published on OpenAI’s site, Hemanth Asirvatham and Elliott Mokski take the thought experiment further. Imagine an AI better than any lawyer, able to tell you exactly what to say and where to pause. While you’re listening to those instructions, would you catch the unexpected turn in a witness’s answer? Advice can be free and still cost you attention. When the benefit of one more tip falls short of the effort it takes to absorb and act on it, you’re better off deciding for yourself. The authors call that space the “judgement bubble.” The bubble can shrink. Hand off the preparation of a case file and you can wait for the finished work. It can also grow. You might once have asked only whether to sign a contract. With someone to walk you through the clauses, you can weigh the risks yourself and decide which terms to renegotiate. That’s one reason I keep reading. A little more understanding today can put another decision in my hands tomorrow. We’ve made a few changes to Dujian this week. You can now sign in with your BestBlogs account and start a private column from an article that left you wanting to know more. Pro members can preview a sample issue before activating the column. We’re also rolling out source recommendations and controls so you can add writers you want to keep reading. We’re inviting 10 founding curators to build columns with us through Dujian’s 天使人招募 program. Start with a question you’ve always wanted to explore. Participants get six months of membership , direct access to our team whenever they need help, and priority placement in column recommendations. We hope you’ll get more out of your reading and meet people who share your curiosity. To join, add guang_guang77 on WeChat and include the note “天使主理人”. Here are 10 highlights worth your attention this week. 🫧 Who gets more from the same adviser? In the essay, one hint can help a seasoned lawyer spot a follow-up question. A novice may still be waiting for the next line. Even with an expert always available, it pays to practice the calls you’ll have to make on the spot. 🎙️ How much rework can a quick “wait” save? Tencent’s Hy ASR 3.0 uses context to recognize dialects and specialized terms. OpenAI’s Skydive can operate your computer as you speak and give you control the moment you move the mouse. It’s easier to delegate when you know you can change course midstream. 📋 Sometimes the hard part is writing the question. Gemini Decision 2 can flag unsigned contracts in a batch. Tencent’s data team faced a trickier request. Why did revenue fall last month? The business had three valid definitions of revenue. Pick the wrong one and every calculation can be correct while the answer is wrong. 🌙 A working example for the night shift. About 95% of Block’s engineers were using AI tools, yet Angie Jones saw little change in delivery speed. At Kuaishou, engineers validate a feature on one platform before AI ports it overnight. The team reports roughly 41% shorter delivery cycles on the other platforms for work using this process. By nightfall, the agent has a working example it can check repeatedly on a real device. ⚙️ The second frontier of intelligence. What does it cost to get a job done with the models we have? LangChain routes requests to its engineering assistant Robin based on how much the model must figure out for itself. Average cost per thread fell 42% compared with using Opus every time. DeepSeek runs tools in parallel. Qoder frees up idle compute. All three ask where time and money go to waste on the way to a finished task. 🧰 What would convince you to delete that code? Tencent Ads cut roughly 300,000 net lines from a million-line project in five months. Ghostty creator Mitchell Hashimoto asks agents to split changes into commits he can review independently. In both cases, how can the next engineer tell that a change is safe? 🔎 Go back after the release. PostHog’s agents can spot trouble in a replay of a frustrated user’s session and check whether the original failure disappears after a fix ships. Jeff Patton tells of a company with 2.65 million users that quickly delivered a redesign people hated. Before starting, I want to know whose behavior I’ll revisit and what I’ll look for. 🎨 Taste shows up in the second draft. Simon Willison opened an animation made with GPT-6.3 Astra and found three-panel illustrations and code that brought them to life. Lyria 4 lets musicians replace an instrument while keeping a melody. Google’s Gemini team learns from the edits designers make to a page. Compare an AI draft with the version you kept. The changes you insisted on might be the clearest expression of your standards. 📈 When do saved hours turn into gains? Anthropic found that since 2025, labor productivity growth has accelerated more in the US industries with the highest AI exposure. Wages and unemployment showed no equally clear shift, and other factors could explain the industry differences. Investor Alan Waxman describes another kind of delay. The chips have arrived, but the data center is still waiting for power. 🌱 What is efficiency for? DHH asks Tobi Lütke whether 300 people could run Shopify. Tobi’s reply, in essence, is that maybe they could, but why would they want to? Part of the joy for him is working alongside smart people on a shared mission. If AI gave you half a day back next week, what would you save it for? Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-18 Read full newsletter",
+          "title_zh": "Issue 126 BestBlogs.dev Issue #126: The Judgement Bubble BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #126. If the world’s best lawyer could coach you through an earpiece, would you be ready to argue a case in court? In “The Judgement Bubble,” a personal essay published on OpenAI’s site, Hemanth Asirvatham and Elliott Mokski take the thought experiment further. Imagine an AI better than any lawyer, able to tell you exactly what to say and where to pause. While you’re listening to those instructions, would you catch the unexpected turn in a witness’s answer? Advice can be free and still cost you attention. When the benefit of one more tip falls short of the effort it takes to absorb and act on it, you’re better off deciding for yourself. The authors call that space the “judgement bubble.” The bubble can shrink. Hand off the preparation of a case file and you can wait for the finished work. It can also grow. You might once have asked only whether to sign a contract. With someone to walk you through the clauses, you can weigh the risks yourself and decide which terms to renegotiate. That’s one reason I keep reading. A little more understanding today can put another decision in my hands tomorrow. We’ve made a few changes to Dujian this week. You can now sign in with your BestBlogs account and start a private column from an article that left you wanting to know more. Pro members can preview a sample issue before activating the column. We’re also rolling out source recommendations and controls so you can add writers you want to keep reading. We’re inviting 10 founding curators to build columns with us through Dujian’s 天使人招募 program. Start with a question you’ve always wanted to explore. Participants get six months of membership , direct access to our team whenever they need help, and priority placement in column recommendations. We hope you’ll get more out of your reading and meet people who share your curiosity. To join, add guang_guang77 on WeChat and include the note “天使主理人”. Here are 10 highlights worth your attention this week. 🫧 Who gets more from the same adviser? In the essay, one hint can help a seasoned lawyer spot a follow-up question. A novice may still be waiting for the next line. Even with an expert always available, it pays to practice the calls you’ll have to make on the spot. 🎙️ How much rework can a quick “wait” save? Tencent’s Hy ASR 3.0 uses context to recognize dialects and specialized terms. OpenAI’s Skydive can operate your computer as you speak and give you control the moment you move the mouse. It’s easier to delegate when you know you can change course midstream. 📋 Sometimes the hard part is writing the question. Gemini Decision 2 can flag unsigned contracts in a batch. Tencent’s data team faced a trickier request. Why did revenue fall last month? The business had three valid definitions of revenue. Pick the wrong one and every calculation can be correct while the answer is wrong. 🌙 A working example for the night shift. About 95% of Block’s engineers were using AI tools, yet Angie Jones saw little change in delivery speed. At Kuaishou, engineers validate a feature on one platform before AI ports it overnight. The team reports roughly 41% shorter delivery cycles on the other platforms for work using this process. By nightfall, the agent has a working example it can check repeatedly on a real device. ⚙️ The second frontier of intelligence. What does it cost to get a job done with the models we have? LangChain routes requests to its engineering assistant Robin based on how much the model must figure out for itself. Average cost per thread fell 42% compared with using Opus every time. DeepSeek runs tools in parallel. Qoder frees up idle compute. All three ask where time and money go to waste on the way to a finished task. 🧰 What would convince you to delete that code? Tencent Ads cut roughly 300,000 net lines from a million-line project in five months. Ghostty creator Mitchell Hashimoto asks agents to split changes into commits he can review independently. In both cases, how can the next engineer tell that a change is safe? 🔎 Go back after the release. PostHog’s agents can spot trouble in a replay of a frustrated user’s session and check whether the original failure disappears after a fix ships. Jeff Patton tells of a company with 2.65 million users that quickly delivered a redesign people hated. Before starting, I want to know whose behavior I’ll revisit and what I’ll look for. 🎨 Taste shows up in the second draft. Simon Willison opened an animation made with GPT-6.3 Astra and found three-panel illustrations and code that brought them to life. Lyria 4 lets musicians replace an instrument while keeping a melody. Google’s Gemini team learns from the edits designers make to a page. Compare an AI draft with the version you kept. The changes you insisted on might be the clearest expression of your standards. 📈 When do saved hours turn into gains? Anthropic found that since 2025, labor productivity growth has accelerated more in the US industries with the highest AI exposure. Wages and unemployment showed no equally clear shift, and other factors could explain the industry differences. Investor Alan Waxman describes another kind of delay. The chips have arrived, but the data center is still waiting for power. 🌱 What is efficiency for? DHH asks Tobi Lütke whether 300 people could run Shopify. Tobi’s reply, in essence, is that maybe they could, but why would they want to? Part of the joy for him is working alongside smart people on a shared mission. If AI gave you half a day back next week, what would you save it for? Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-18 Read full newsletter",
+          "title_en": null,
+          "title_original": "Issue 126 BestBlogs.dev Issue #126: The Judgement Bubble BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #126. If the world’s best lawyer could coach you through an earpiece, would you be ready to argue a case in court? In “The Judgement Bubble,” a personal essay published on OpenAI’s site, Hemanth Asirvatham and Elliott Mokski take the thought experiment further. Imagine an AI better than any lawyer, able to tell you exactly what to say and where to pause. While you’re listening to those instructions, would you catch the unexpected turn in a witness’s answer? Advice can be free and still cost you attention. When the benefit of one more tip falls short of the effort it takes to absorb and act on it, you’re better off deciding for yourself. The authors call that space the “judgement bubble.” The bubble can shrink. Hand off the preparation of a case file and you can wait for the finished work. It can also grow. You might once have asked only whether to sign a contract. With someone to walk you through the clauses, you can weigh the risks yourself and decide which terms to renegotiate. That’s one reason I keep reading. A little more understanding today can put another decision in my hands tomorrow. We’ve made a few changes to Dujian this week. You can now sign in with your BestBlogs account and start a private column from an article that left you wanting to know more. Pro members can preview a sample issue before activating the column. We’re also rolling out source recommendations and controls so you can add writers you want to keep reading. We’re inviting 10 founding curators to build columns with us through Dujian’s 天使人招募 program. Start with a question you’ve always wanted to explore. Participants get six months of membership , direct access to our team whenever they need help, and priority placement in column recommendations. We hope you’ll get more out of your reading and meet people who share your curiosity. To join, add guang_guang77 on WeChat and include the note “天使主理人”. Here are 10 highlights worth your attention this week. 🫧 Who gets more from the same adviser? In the essay, one hint can help a seasoned lawyer spot a follow-up question. A novice may still be waiting for the next line. Even with an expert always available, it pays to practice the calls you’ll have to make on the spot. 🎙️ How much rework can a quick “wait” save? Tencent’s Hy ASR 3.0 uses context to recognize dialects and specialized terms. OpenAI’s Skydive can operate your computer as you speak and give you control the moment you move the mouse. It’s easier to delegate when you know you can change course midstream. 📋 Sometimes the hard part is writing the question. Gemini Decision 2 can flag unsigned contracts in a batch. Tencent’s data team faced a trickier request. Why did revenue fall last month? The business had three valid definitions of revenue. Pick the wrong one and every calculation can be correct while the answer is wrong. 🌙 A working example for the night shift. About 95% of Block’s engineers were using AI tools, yet Angie Jones saw little change in delivery speed. At Kuaishou, engineers validate a feature on one platform before AI ports it overnight. The team reports roughly 41% shorter delivery cycles on the other platforms for work using this process. By nightfall, the agent has a working example it can check repeatedly on a real device. ⚙️ The second frontier of intelligence. What does it cost to get a job done with the models we have? LangChain routes requests to its engineering assistant Robin based on how much the model must figure out for itself. Average cost per thread fell 42% compared with using Opus every time. DeepSeek runs tools in parallel. Qoder frees up idle compute. All three ask where time and money go to waste on the way to a finished task. 🧰 What would convince you to delete that code? Tencent Ads cut roughly 300,000 net lines from a million-line project in five months. Ghostty creator Mitchell Hashimoto asks agents to split changes into commits he can review independently. In both cases, how can the next engineer tell that a change is safe? 🔎 Go back after the release. PostHog’s agents can spot trouble in a replay of a frustrated user’s session and check whether the original failure disappears after a fix ships. Jeff Patton tells of a company with 2.65 million users that quickly delivered a redesign people hated. Before starting, I want to know whose behavior I’ll revisit and what I’ll look for. 🎨 Taste shows up in the second draft. Simon Willison opened an animation made with GPT-6.3 Astra and found three-panel illustrations and code that brought them to life. Lyria 4 lets musicians replace an instrument while keeping a melody. Google’s Gemini team learns from the edits designers make to a page. Compare an AI draft with the version you kept. The changes you insisted on might be the clearest expression of your standards. 📈 When do saved hours turn into gains? Anthropic found that since 2025, labor productivity growth has accelerated more in the US industries with the highest AI exposure. Wages and unemployment showed no equally clear shift, and other factors could explain the industry differences. Investor Alan Waxman describes another kind of delay. The chips have arrived, but the data center is still waiting for power. 🌱 What is efficiency for? DHH asks Tobi Lütke whether 300 people could run Shopify. Tobi’s reply, in essence, is that maybe they could, but why would they want to? Part of the joy for him is working alongside smart people on a shared mission. If AI gave you half a day back next week, what would you save it for? Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-18 Read full newsletter",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.bestblogs.dev/en/newsletter/issue126",
+          "source": "Weekly Newsletter",
+          "source_name": "BestBlogs",
+          "site_id": "bestblogs",
+          "published_at": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.726,
+      "importance": 0.726,
+      "importance_score": 0.726,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.648,
+        "source_tier": 0.78,
+        "ai_relevance": 0.9,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-19T17:31:30.499091Z",
+      "latest_at": "2026-12-19T17:31:30.499091Z",
+      "primary_item": {
+        "id": "cd09c1ea8989397cd55bc636a86da4d85176ed6c",
+        "title": "Issue 126 BestBlogs.dev Issue #126: The Judgement Bubble BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #126. If the world’s best lawyer could coach you through an earpiece, would you be ready to argue a case in court? In “The Judgement Bubble,” a personal essay published on OpenAI’s site, Hemanth Asirvatham and Elliott Mokski take the thought experiment further. Imagine an AI better than any lawyer, able to tell you exactly what to say and where to pause. While you’re listening to those instructions, would you catch the unexpected turn in a witness’s answer? Advice can be free and still cost you attention. When the benefit of one more tip falls short of the effort it takes to absorb and act on it, you’re better off deciding for yourself. The authors call that space the “judgement bubble.” The bubble can shrink. Hand off the preparation of a case file and you can wait for the finished work. It can also grow. You might once have asked only whether to sign a contract. With someone to walk you through the clauses, you can weigh the risks yourself and decide which terms to renegotiate. That’s one reason I keep reading. A little more understanding today can put another decision in my hands tomorrow. We’ve made a few changes to Dujian this week. You can now sign in with your BestBlogs account and start a private column from an article that left you wanting to know more. Pro members can preview a sample issue before activating the column. We’re also rolling out source recommendations and controls so you can add writers you want to keep reading. We’re inviting 10 founding curators to build columns with us through Dujian’s 天使人招募 program. Start with a question you’ve always wanted to explore. Participants get six months of membership , direct access to our team whenever they need help, and priority placement in column recommendations. We hope you’ll get more out of your reading and meet people who share your curiosity. To join, add guang_guang77 on WeChat and include the note “天使主理人”. Here are 10 highlights worth your attention this week. 🫧 Who gets more from the same adviser? In the essay, one hint can help a seasoned lawyer spot a follow-up question. A novice may still be waiting for the next line. Even with an expert always available, it pays to practice the calls you’ll have to make on the spot. 🎙️ How much rework can a quick “wait” save? Tencent’s Hy ASR 3.0 uses context to recognize dialects and specialized terms. OpenAI’s Skydive can operate your computer as you speak and give you control the moment you move the mouse. It’s easier to delegate when you know you can change course midstream. 📋 Sometimes the hard part is writing the question. Gemini Decision 2 can flag unsigned contracts in a batch. Tencent’s data team faced a trickier request. Why did revenue fall last month? The business had three valid definitions of revenue. Pick the wrong one and every calculation can be correct while the answer is wrong. 🌙 A working example for the night shift. About 95% of Block’s engineers were using AI tools, yet Angie Jones saw little change in delivery speed. At Kuaishou, engineers validate a feature on one platform before AI ports it overnight. The team reports roughly 41% shorter delivery cycles on the other platforms for work using this process. By nightfall, the agent has a working example it can check repeatedly on a real device. ⚙️ The second frontier of intelligence. What does it cost to get a job done with the models we have? LangChain routes requests to its engineering assistant Robin based on how much the model must figure out for itself. Average cost per thread fell 42% compared with using Opus every time. DeepSeek runs tools in parallel. Qoder frees up idle compute. All three ask where time and money go to waste on the way to a finished task. 🧰 What would convince you to delete that code? Tencent Ads cut roughly 300,000 net lines from a million-line project in five months. Ghostty creator Mitchell Hashimoto asks agents to split changes into commits he can review independently. In both cases, how can the next engineer tell that a change is safe? 🔎 Go back after the release. PostHog’s agents can spot trouble in a replay of a frustrated user’s session and check whether the original failure disappears after a fix ships. Jeff Patton tells of a company with 2.65 million users that quickly delivered a redesign people hated. Before starting, I want to know whose behavior I’ll revisit and what I’ll look for. 🎨 Taste shows up in the second draft. Simon Willison opened an animation made with GPT-6.3 Astra and found three-panel illustrations and code that brought them to life. Lyria 4 lets musicians replace an instrument while keeping a melody. Google’s Gemini team learns from the edits designers make to a page. Compare an AI draft with the version you kept. The changes you insisted on might be the clearest expression of your standards. 📈 When do saved hours turn into gains? Anthropic found that since 2025, labor productivity growth has accelerated more in the US industries with the highest AI exposure. Wages and unemployment showed no equally clear shift, and other factors could explain the industry differences. Investor Alan Waxman describes another kind of delay. The chips have arrived, but the data center is still waiting for power. 🌱 What is efficiency for? DHH asks Tobi Lütke whether 300 people could run Shopify. Tobi’s reply, in essence, is that maybe they could, but why would they want to? Part of the joy for him is working alongside smart people on a shared mission. If AI gave you half a day back next week, what would you save it for? Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-18 Read full newsletter",
+        "title_zh": "Issue 126 BestBlogs.dev Issue #126: The Judgement Bubble BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #126. If the world’s best lawyer could coach you through an earpiece, would you be ready to argue a case in court? In “The Judgement Bubble,” a personal essay published on OpenAI’s site, Hemanth Asirvatham and Elliott Mokski take the thought experiment further. Imagine an AI better than any lawyer, able to tell you exactly what to say and where to pause. While you’re listening to those instructions, would you catch the unexpected turn in a witness’s answer? Advice can be free and still cost you attention. When the benefit of one more tip falls short of the effort it takes to absorb and act on it, you’re better off deciding for yourself. The authors call that space the “judgement bubble.” The bubble can shrink. Hand off the preparation of a case file and you can wait for the finished work. It can also grow. You might once have asked only whether to sign a contract. With someone to walk you through the clauses, you can weigh the risks yourself and decide which terms to renegotiate. That’s one reason I keep reading. A little more understanding today can put another decision in my hands tomorrow. We’ve made a few changes to Dujian this week. You can now sign in with your BestBlogs account and start a private column from an article that left you wanting to know more. Pro members can preview a sample issue before activating the column. We’re also rolling out source recommendations and controls so you can add writers you want to keep reading. We’re inviting 10 founding curators to build columns with us through Dujian’s 天使人招募 program. Start with a question you’ve always wanted to explore. Participants get six months of membership , direct access to our team whenever they need help, and priority placement in column recommendations. We hope you’ll get more out of your reading and meet people who share your curiosity. To join, add guang_guang77 on WeChat and include the note “天使主理人”. Here are 10 highlights worth your attention this week. 🫧 Who gets more from the same adviser? In the essay, one hint can help a seasoned lawyer spot a follow-up question. A novice may still be waiting for the next line. Even with an expert always available, it pays to practice the calls you’ll have to make on the spot. 🎙️ How much rework can a quick “wait” save? Tencent’s Hy ASR 3.0 uses context to recognize dialects and specialized terms. OpenAI’s Skydive can operate your computer as you speak and give you control the moment you move the mouse. It’s easier to delegate when you know you can change course midstream. 📋 Sometimes the hard part is writing the question. Gemini Decision 2 can flag unsigned contracts in a batch. Tencent’s data team faced a trickier request. Why did revenue fall last month? The business had three valid definitions of revenue. Pick the wrong one and every calculation can be correct while the answer is wrong. 🌙 A working example for the night shift. About 95% of Block’s engineers were using AI tools, yet Angie Jones saw little change in delivery speed. At Kuaishou, engineers validate a feature on one platform before AI ports it overnight. The team reports roughly 41% shorter delivery cycles on the other platforms for work using this process. By nightfall, the agent has a working example it can check repeatedly on a real device. ⚙️ The second frontier of intelligence. What does it cost to get a job done with the models we have? LangChain routes requests to its engineering assistant Robin based on how much the model must figure out for itself. Average cost per thread fell 42% compared with using Opus every time. DeepSeek runs tools in parallel. Qoder frees up idle compute. All three ask where time and money go to waste on the way to a finished task. 🧰 What would convince you to delete that code? Tencent Ads cut roughly 300,000 net lines from a million-line project in five months. Ghostty creator Mitchell Hashimoto asks agents to split changes into commits he can review independently. In both cases, how can the next engineer tell that a change is safe? 🔎 Go back after the release. PostHog’s agents can spot trouble in a replay of a frustrated user’s session and check whether the original failure disappears after a fix ships. Jeff Patton tells of a company with 2.65 million users that quickly delivered a redesign people hated. Before starting, I want to know whose behavior I’ll revisit and what I’ll look for. 🎨 Taste shows up in the second draft. Simon Willison opened an animation made with GPT-6.3 Astra and found three-panel illustrations and code that brought them to life. Lyria 4 lets musicians replace an instrument while keeping a melody. Google’s Gemini team learns from the edits designers make to a page. Compare an AI draft with the version you kept. The changes you insisted on might be the clearest expression of your standards. 📈 When do saved hours turn into gains? Anthropic found that since 2025, labor productivity growth has accelerated more in the US industries with the highest AI exposure. Wages and unemployment showed no equally clear shift, and other factors could explain the industry differences. Investor Alan Waxman describes another kind of delay. The chips have arrived, but the data center is still waiting for power. 🌱 What is efficiency for? DHH asks Tobi Lütke whether 300 people could run Shopify. Tobi’s reply, in essence, is that maybe they could, but why would they want to? Part of the joy for him is working alongside smart people on a shared mission. If AI gave you half a day back next week, what would you save it for? Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-18 Read full newsletter",
+        "title_en": null,
+        "title_original": "Issue 126 BestBlogs.dev Issue #126: The Judgement Bubble BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #126. If the world’s best lawyer could coach you through an earpiece, would you be ready to argue a case in court? In “The Judgement Bubble,” a personal essay published on OpenAI’s site, Hemanth Asirvatham and Elliott Mokski take the thought experiment further. Imagine an AI better than any lawyer, able to tell you exactly what to say and where to pause. While you’re listening to those instructions, would you catch the unexpected turn in a witness’s answer? Advice can be free and still cost you attention. When the benefit of one more tip falls short of the effort it takes to absorb and act on it, you’re better off deciding for yourself. The authors call that space the “judgement bubble.” The bubble can shrink. Hand off the preparation of a case file and you can wait for the finished work. It can also grow. You might once have asked only whether to sign a contract. With someone to walk you through the clauses, you can weigh the risks yourself and decide which terms to renegotiate. That’s one reason I keep reading. A little more understanding today can put another decision in my hands tomorrow. We’ve made a few changes to Dujian this week. You can now sign in with your BestBlogs account and start a private column from an article that left you wanting to know more. Pro members can preview a sample issue before activating the column. We’re also rolling out source recommendations and controls so you can add writers you want to keep reading. We’re inviting 10 founding curators to build columns with us through Dujian’s 天使人招募 program. Start with a question you’ve always wanted to explore. Participants get six months of membership , direct access to our team whenever they need help, and priority placement in column recommendations. We hope you’ll get more out of your reading and meet people who share your curiosity. To join, add guang_guang77 on WeChat and include the note “天使主理人”. Here are 10 highlights worth your attention this week. 🫧 Who gets more from the same adviser? In the essay, one hint can help a seasoned lawyer spot a follow-up question. A novice may still be waiting for the next line. Even with an expert always available, it pays to practice the calls you’ll have to make on the spot. 🎙️ How much rework can a quick “wait” save? Tencent’s Hy ASR 3.0 uses context to recognize dialects and specialized terms. OpenAI’s Skydive can operate your computer as you speak and give you control the moment you move the mouse. It’s easier to delegate when you know you can change course midstream. 📋 Sometimes the hard part is writing the question. Gemini Decision 2 can flag unsigned contracts in a batch. Tencent’s data team faced a trickier request. Why did revenue fall last month? The business had three valid definitions of revenue. Pick the wrong one and every calculation can be correct while the answer is wrong. 🌙 A working example for the night shift. About 95% of Block’s engineers were using AI tools, yet Angie Jones saw little change in delivery speed. At Kuaishou, engineers validate a feature on one platform before AI ports it overnight. The team reports roughly 41% shorter delivery cycles on the other platforms for work using this process. By nightfall, the agent has a working example it can check repeatedly on a real device. ⚙️ The second frontier of intelligence. What does it cost to get a job done with the models we have? LangChain routes requests to its engineering assistant Robin based on how much the model must figure out for itself. Average cost per thread fell 42% compared with using Opus every time. DeepSeek runs tools in parallel. Qoder frees up idle compute. All three ask where time and money go to waste on the way to a finished task. 🧰 What would convince you to delete that code? Tencent Ads cut roughly 300,000 net lines from a million-line project in five months. Ghostty creator Mitchell Hashimoto asks agents to split changes into commits he can review independently. In both cases, how can the next engineer tell that a change is safe? 🔎 Go back after the release. PostHog’s agents can spot trouble in a replay of a frustrated user’s session and check whether the original failure disappears after a fix ships. Jeff Patton tells of a company with 2.65 million users that quickly delivered a redesign people hated. Before starting, I want to know whose behavior I’ll revisit and what I’ll look for. 🎨 Taste shows up in the second draft. Simon Willison opened an animation made with GPT-6.3 Astra and found three-panel illustrations and code that brought them to life. Lyria 4 lets musicians replace an instrument while keeping a melody. Google’s Gemini team learns from the edits designers make to a page. Compare an AI draft with the version you kept. The changes you insisted on might be the clearest expression of your standards. 📈 When do saved hours turn into gains? Anthropic found that since 2025, labor productivity growth has accelerated more in the US industries with the highest AI exposure. Wages and unemployment showed no equally clear shift, and other factors could explain the industry differences. Investor Alan Waxman describes another kind of delay. The chips have arrived, but the data center is still waiting for power. 🌱 What is efficiency for? DHH asks Tobi Lütke whether 300 people could run Shopify. Tobi’s reply, in essence, is that maybe they could, but why would they want to? Part of the joy for him is working alongside smart people on a shared mission. If AI gave you half a day back next week, what would you save it for? Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-18 Read full newsletter",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://www.bestblogs.dev/en/newsletter/issue126",
+        "source": "Weekly Newsletter",
+        "source_name": "BestBlogs"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T17:35:03.200708Z"
       }
     },
     {
@@ -378,15 +294,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7722,
-      "importance": 0.7722,
-      "importance_score": 0.7722,
+      "score": 0.7664,
+      "importance": 0.7664,
+      "importance_score": 0.7664,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.73,
-        "recency": 0.7566,
+        "recency": 0.7246,
         "story_heat": 0.0
       },
       "category": "official",
@@ -412,12 +328,12 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
+        "scored_at": "2026-12-19T17:35:03.200708Z"
       }
     },
     {
       "story_id": "story_0d3dc98e2373",
-      "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上 / Former employees say OpenAI and Anthropic prioritized winning over safety",
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "primary_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "source": "Hacker News front page",
@@ -425,8 +341,8 @@
       "sources": [
         {
           "id": "1e7ecf73cf29462ce64057cdc73b46c6b5b7891d",
-          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
           "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
           "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
           "summary": null,
@@ -436,6 +352,20 @@
           "source_name": "Curated Media",
           "site_id": "curated_media",
           "published_at": "2026-12-19T13:39:22Z"
+        },
+        {
+          "id": "02d35d4282de6749748c29fba799131a89d806e6",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "title_en": null,
+          "title_original": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:15:41.154000Z"
         },
         {
           "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
@@ -452,16 +382,17 @@
           "published_at": "2026-12-19T13:39:22Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
         "Hacker News front page",
-        "hackernews"
+        "hackernews",
+        "www.npr.org"
       ],
       "items": [
         {
           "id": "1e7ecf73cf29462ce64057cdc73b46c6b5b7891d",
-          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
           "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
           "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
           "summary": null,
@@ -471,6 +402,20 @@
           "source_name": "Curated Media",
           "site_id": "curated_media",
           "published_at": "2026-12-19T13:39:22Z"
+        },
+        {
+          "id": "02d35d4282de6749748c29fba799131a89d806e6",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "title_en": null,
+          "title_original": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:15:41.154000Z"
         },
         {
           "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
@@ -487,30 +432,30 @@
           "published_at": "2026-12-19T13:39:22Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6881,
-      "importance": 0.6881,
-      "importance_score": 0.6881,
-      "importance_label": "值得关注",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.7056,
+      "importance": 0.7056,
+      "importance_score": 0.7056,
+      "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.6192,
         "source_tier": 0.58,
         "ai_relevance": 0.86,
-        "recency": 0.9875,
-        "story_heat": 0.25
+        "recency": 0.9457,
+        "story_heat": 0.5
       },
-      "category": "watch",
+      "category": "multi_source",
       "reasons": [
         "multi_source",
         "high_ai_relevance"
       ],
       "earliest_at": "2026-12-19T13:39:22Z",
-      "latest_at": "2026-12-19T13:39:22Z",
+      "latest_at": "2026-12-19T16:15:41.154000Z",
       "primary_item": {
         "id": "1e7ecf73cf29462ce64057cdc73b46c6b5b7891d",
-        "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
-        "title_zh": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全",
+        "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "title_zh": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
         "title_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
         "title_original": "Former employees say OpenAI and Anthropic prioritized winning over safety",
         "summary": null,
@@ -523,7 +468,285 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
+        "scored_at": "2026-12-19T17:35:03.200708Z"
+      }
+    },
+    {
+      "story_id": "story_82abf4da89ff",
+      "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
+      "url": "https://github.com/the-shop/mitnc",
+      "primary_url": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News front page",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "789e2ccf82391b0906353672c1898b027ba01b67",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-19T16:14:51Z"
+        },
+        {
+          "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": null,
+          "title_original": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:47:33.519000Z"
+        },
+        {
+          "id": "1829e0d4e833650dc34faa07453ad47be9961fd6",
+          "title": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T16:14:51Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News front page",
+        "github.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "789e2ccf82391b0906353672c1898b027ba01b67",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-19T16:14:51Z"
+        },
+        {
+          "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "title_en": null,
+          "title_original": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:47:33.519000Z"
+        },
+        {
+          "id": "1829e0d4e833650dc34faa07453ad47be9961fd6",
+          "title": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务 / Mitnc – MIT for everyone except Anthropic license",
+          "title_zh": "Mitnc – MIT 为除 Anthropic 许可证之外的所有人提供服务",
+          "title_en": "Mitnc – MIT for everyone except Anthropic license",
+          "title_original": "Mitnc – MIT for everyone except Anthropic license",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50966598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T16:14:51Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.6788,
+      "importance": 0.6788,
+      "importance_score": 0.6788,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.5616,
+        "source_tier": 0.58,
+        "ai_relevance": 0.78,
+        "recency": 0.9817,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T16:14:51Z",
+      "latest_at": "2026-12-19T16:47:33.519000Z",
+      "primary_item": {
+        "id": "789e2ccf82391b0906353672c1898b027ba01b67",
+        "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
+        "title_zh": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+        "title_en": "Mitnc – MIT for everyone except Anthropic license",
+        "title_original": "Mitnc – MIT for everyone except Anthropic license",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/the-shop/mitnc",
+        "source": "Hacker News front page",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T17:35:03.200708Z"
+      }
+    },
+    {
+      "story_id": "story_4b2ff71455f3",
+      "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "primary_url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News front page",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "ae8570c16f6de6a1a8a37b900f8c0d3b06df9006",
+          "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-19T14:06:24Z"
+        },
+        {
+          "id": "47e262b6a19c6d768d69800f736e98620e0c727b",
+          "title": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_en": null,
+          "title_original": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T15:27:40.656000Z"
+        },
+        {
+          "id": "1fdef7cfd2af526abcfdbe6d2da1523c545c993e",
+          "title": "Anthropic正在成为科学自由的最大威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_zh": "Anthropic正在成为科学自由的最大威胁之一",
+          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50965083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:06:24Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News front page",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "ae8570c16f6de6a1a8a37b900f8c0d3b06df9006",
+          "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-19T14:06:24Z"
+        },
+        {
+          "id": "47e262b6a19c6d768d69800f736e98620e0c727b",
+          "title": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "title_en": null,
+          "title_original": "Anthropic 正在成为对科学自由最大的威胁之一",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T15:27:40.656000Z"
+        },
+        {
+          "id": "1fdef7cfd2af526abcfdbe6d2da1523c545c993e",
+          "title": "Anthropic正在成为科学自由的最大威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_zh": "Anthropic正在成为科学自由的最大威胁之一",
+          "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=50965083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T14:06:24Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.6734,
+      "importance": 0.6734,
+      "importance_score": 0.6734,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.5616,
+        "source_tier": 0.58,
+        "ai_relevance": 0.78,
+        "recency": 0.9518,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T14:06:24Z",
+      "latest_at": "2026-12-19T15:27:40.656000Z",
+      "primary_item": {
+        "id": "ae8570c16f6de6a1a8a37b900f8c0d3b06df9006",
+        "title": "Anthropic 正在成为对科学自由最大的威胁之一 / Anthropic is becoming one of the greatest threats to scientific freedom",
+        "title_zh": "Anthropic 正在成为对科学自由最大的威胁之一",
+        "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "title_original": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://twitter.com/mark_k/status/2134189805395120497",
+        "source": "Hacker News front page",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-19T17:35:03.200708Z"
       }
     },
     {
@@ -629,15 +852,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6762,
-      "importance": 0.6762,
-      "importance_score": 0.6762,
+      "score": 0.6699,
+      "importance": 0.6699,
+      "importance_score": 0.6699,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.6048,
         "source_tier": 0.58,
         "ai_relevance": 0.84,
-        "recency": 0.8288,
+        "recency": 0.7937,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -663,257 +886,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
-      }
-    },
-    {
-      "story_id": "story_180234a25a6b",
-      "title": "Gemini Helium 现已上市，取代一个月前推出的 Gemini 4 Hydrogen / Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
-      "primary_url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
-      "source": "Ars Technica",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "203cd7d21a00ea53775731e220c7a9cf89e3f018",
-          "title": "Gemini Helium 现已上市，取代一个月前推出的 Gemini 4 Hydrogen / Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-          "title_zh": "Gemini Helium 现已上市，取代一个月前推出的 Gemini 4 Hydrogen",
-          "title_en": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-          "title_original": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
-          "source": "Ars Technica",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-18T16:33:45Z"
-        },
-        {
-          "id": "650576ec3e7ce97414df9a61921cbaabd6da2029",
-          "title": "谷歌放弃人工智能版本号，宣布 Gemini Helium 作为新的轻量级选项 / Google drops AI version numbers, announces Gemini Helium as new lightweight option",
-          "title_zh": "谷歌放弃人工智能版本号，宣布 Gemini Helium 作为新的轻量级选项",
-          "title_en": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
-          "title_original": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
-          "source": "Ars Technica",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-18T16:33:45Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Ars Technica"
-      ],
-      "items": [
-        {
-          "id": "203cd7d21a00ea53775731e220c7a9cf89e3f018",
-          "title": "Gemini Helium 现已上市，取代一个月前推出的 Gemini 4 Hydrogen / Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-          "title_zh": "Gemini Helium 现已上市，取代一个月前推出的 Gemini 4 Hydrogen",
-          "title_en": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-          "title_original": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
-          "source": "Ars Technica",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-18T16:33:45Z"
-        },
-        {
-          "id": "650576ec3e7ce97414df9a61921cbaabd6da2029",
-          "title": "谷歌放弃人工智能版本号，宣布 Gemini Helium 作为新的轻量级选项 / Google drops AI version numbers, announces Gemini Helium as new lightweight option",
-          "title_zh": "谷歌放弃人工智能版本号，宣布 Gemini Helium 作为新的轻量级选项",
-          "title_en": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
-          "title_original": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
-          "source": "Ars Technica",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-18T16:33:45Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6206,
-      "importance": 0.6206,
-      "importance_score": 0.6206,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5832,
-        "source_tier": 0.58,
-        "ai_relevance": 0.81,
-        "recency": 0.7282,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T16:33:45Z",
-      "latest_at": "2026-12-18T16:33:45Z",
-      "primary_item": {
-        "id": "203cd7d21a00ea53775731e220c7a9cf89e3f018",
-        "title": "Gemini Helium 现已上市，取代一个月前推出的 Gemini 4 Hydrogen / Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-        "title_zh": "Gemini Helium 现已上市，取代一个月前推出的 Gemini 4 Hydrogen",
-        "title_en": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-        "title_original": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
-        "source": "Ars Technica",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
-      }
-    },
-    {
-      "story_id": "story_5237631ce446",
-      "title": "支持全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "primary_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "Hacker News front page",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "5eaf8ffe51f9d83e12938ffa574adf5f3f9e9bb4",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": "GPT‑Live‑1.2 with full-duplex video",
-          "title_original": "GPT‑Live‑1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-18T16:04:39Z"
-        },
-        {
-          "id": "5bc5956b689e972f795925ee5a63bf5fbadb3308",
-          "title": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": null,
-          "title_original": "支持全双工视频的 GPT‑Live‑1.2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T16:47:51.955000Z"
-        },
-        {
-          "id": "653591bf4be25eea80c8ed14df7cd6c0c6bcb340",
-          "title": "带全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "title_zh": "带全双工视频的 GPT‑Live‑1.2",
-          "title_en": "GPT‑Live‑1.2 with full-duplex video",
-          "title_original": "GPT‑Live‑1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50953208",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T16:04:39Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News front page",
-        "hackernews",
-        "openai.com"
-      ],
-      "items": [
-        {
-          "id": "5eaf8ffe51f9d83e12938ffa574adf5f3f9e9bb4",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": "GPT‑Live‑1.2 with full-duplex video",
-          "title_original": "GPT‑Live‑1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-18T16:04:39Z"
-        },
-        {
-          "id": "5bc5956b689e972f795925ee5a63bf5fbadb3308",
-          "title": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-          "title_en": null,
-          "title_original": "支持全双工视频的 GPT‑Live‑1.2",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T16:47:51.955000Z"
-        },
-        {
-          "id": "653591bf4be25eea80c8ed14df7cd6c0c6bcb340",
-          "title": "带全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "title_zh": "带全双工视频的 GPT‑Live‑1.2",
-          "title_en": "GPT‑Live‑1.2 with full-duplex video",
-          "title_original": "GPT‑Live‑1.2 with full-duplex video",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=50953208",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T16:04:39Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.6655,
-      "importance": 0.6655,
-      "importance_score": 0.6655,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.6192,
-        "source_tier": 0.58,
-        "ai_relevance": 0.86,
-        "recency": 0.7231,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-18T16:04:39Z",
-      "latest_at": "2026-12-18T16:47:51.955000Z",
-      "primary_item": {
-        "id": "5eaf8ffe51f9d83e12938ffa574adf5f3f9e9bb4",
-        "title": "支持全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-        "title_zh": "支持全双工视频的 GPT‑Live‑1.2",
-        "title_en": "GPT‑Live‑1.2 with full-duplex video",
-        "title_original": "GPT‑Live‑1.2 with full-duplex video",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "source": "Hacker News front page",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
+        "scored_at": "2026-12-19T17:35:03.200708Z"
       }
     },
     {
@@ -1019,15 +992,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6465,
-      "importance": 0.6465,
-      "importance_score": 0.6465,
+      "score": 0.6404,
+      "importance": 0.6404,
+      "importance_score": 0.6404,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5616,
         "source_tier": 0.58,
         "ai_relevance": 0.78,
-        "recency": 0.8025,
+        "recency": 0.7685,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1052,7 +1025,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
+        "scored_at": "2026-12-19T17:35:03.200708Z"
       }
     },
     {
@@ -1129,15 +1102,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6392,
-      "importance": 0.6392,
-      "importance_score": 0.6392,
+      "score": 0.6329,
+      "importance": 0.6329,
+      "importance_score": 0.6329,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5832,
         "source_tier": 0.58,
         "ai_relevance": 0.81,
-        "recency": 0.8315,
+        "recency": 0.7963,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1163,117 +1136,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
-      }
-    },
-    {
-      "story_id": "story_72733d8622e7",
-      "title": "Anthropic 的 Rattle 语言 / Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "primary_url": "https://github.com/anthropics/rattle",
-      "source": "Hacker News front page",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "f8c7064ac8cf69c53ef662ef373b6997016efa14",
-          "title": "Anthropic 的 Rattle 语言 / Anthropic's Rattle Language",
-          "title_zh": "Anthropic 的 Rattle 语言",
-          "title_en": "Anthropic's Rattle Language",
-          "title_original": "Anthropic's Rattle Language",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/anthropics/rattle",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-18T16:15:01Z"
-        },
-        {
-          "id": "2e816d5dcb376b5d91e73cb54351f4d94e5473f0",
-          "title": "Anthropic 的 Rattle 语言",
-          "title_zh": "Anthropic 的 Rattle 语言",
-          "title_en": null,
-          "title_original": "Anthropic 的 Rattle 语言",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/anthropics/rattle",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T17:03:48.854000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News front page",
-        "github.com"
-      ],
-      "items": [
-        {
-          "id": "f8c7064ac8cf69c53ef662ef373b6997016efa14",
-          "title": "Anthropic 的 Rattle 语言 / Anthropic's Rattle Language",
-          "title_zh": "Anthropic 的 Rattle 语言",
-          "title_en": "Anthropic's Rattle Language",
-          "title_original": "Anthropic's Rattle Language",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/anthropics/rattle",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-18T16:15:01Z"
-        },
-        {
-          "id": "2e816d5dcb376b5d91e73cb54351f4d94e5473f0",
-          "title": "Anthropic 的 Rattle 语言",
-          "title_zh": "Anthropic 的 Rattle 语言",
-          "title_en": null,
-          "title_original": "Anthropic 的 Rattle 语言",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/anthropics/rattle",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T17:03:48.854000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6076,
-      "importance": 0.6076,
-      "importance_score": 0.6076,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.5616,
-        "source_tier": 0.58,
-        "ai_relevance": 0.78,
-        "recency": 0.7249,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-18T16:15:01Z",
-      "latest_at": "2026-12-18T17:03:48.854000Z",
-      "primary_item": {
-        "id": "f8c7064ac8cf69c53ef662ef373b6997016efa14",
-        "title": "Anthropic 的 Rattle 语言 / Anthropic's Rattle Language",
-        "title_zh": "Anthropic 的 Rattle 语言",
-        "title_en": "Anthropic's Rattle Language",
-        "title_original": "Anthropic's Rattle Language",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.com/anthropics/rattle",
-        "source": "Hacker News front page",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
+        "scored_at": "2026-12-19T17:35:03.200708Z"
       }
     },
     {
@@ -1350,15 +1213,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.534,
-      "importance": 0.534,
-      "importance_score": 0.534,
+      "score": 0.5283,
+      "importance": 0.5283,
+      "importance_score": 0.5283,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.45,
         "source_tier": 0.58,
         "ai_relevance": 0.56,
-        "recency": 0.7465,
+        "recency": 0.7149,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1383,7 +1246,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-19T14:34:57.766973Z"
+        "scored_at": "2026-12-19T17:35:03.200708Z"
       }
     }
   ]
