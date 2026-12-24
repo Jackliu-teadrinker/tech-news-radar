@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:31:57.506315Z",
+  "generated_at": "2026-12-24T23:11:30.870585Z",
   "window_hours": 24,
   "total_items": 10,
   "items": [
@@ -48,15 +48,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8196,
-      "importance": 0.8196,
-      "importance_score": 0.8196,
+      "score": 0.8129,
+      "importance": 0.8129,
+      "importance_score": 0.8129,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.76,
-        "recency": 0.9865,
+        "recency": 0.9493,
         "story_heat": 0.0
       },
       "category": "official",
@@ -82,7 +82,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T20:35:45.482711Z"
+        "scored_at": "2026-12-24T23:15:14.096911Z"
       }
     },
     {
@@ -130,15 +130,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7324,
-      "importance": 0.7324,
-      "importance_score": 0.7324,
+      "score": 0.7262,
+      "importance": 0.7262,
+      "importance_score": 0.7262,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.684,
         "source_tier": 0.78,
         "ai_relevance": 0.95,
-        "recency": 0.92,
+        "recency": 0.8854,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -163,7 +163,147 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T20:35:45.482711Z"
+        "scored_at": "2026-12-24T23:15:14.096911Z"
+      }
+    },
+    {
+      "story_id": "story_135c3bbe2836",
+      "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "primary_url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News front page",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "d50aaba7a77eaa2b7870864d5cb49c5ce3e43900",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-24T20:02:13Z"
+        },
+        {
+          "id": "4b2ed4f636199350540c350d2a8f8418c857d71c",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "title_en": null,
+          "title_original": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T21:19:49.511000Z"
+        },
+        {
+          "id": "d113e524c0a0244470ac42ca056ef0c1e3810fb8",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51042083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T20:02:13Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News front page",
+        "github.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "d50aaba7a77eaa2b7870864d5cb49c5ce3e43900",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "Hacker News front page",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-24T20:02:13Z"
+        },
+        {
+          "id": "4b2ed4f636199350540c350d2a8f8418c857d71c",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "title_en": null,
+          "title_original": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T21:19:49.511000Z"
+        },
+        {
+          "id": "d113e524c0a0244470ac42ca056ef0c1e3810fb8",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51042083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T20:02:13Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.699,
+      "importance": 0.699,
+      "importance_score": 0.699,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.6048,
+        "source_tier": 0.58,
+        "ai_relevance": 0.84,
+        "recency": 0.9555,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-24T20:02:13Z",
+      "latest_at": "2026-12-24T21:19:49.511000Z",
+      "primary_item": {
+        "id": "d50aaba7a77eaa2b7870864d5cb49c5ce3e43900",
+        "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+        "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://github.com/openai/codex/issues/70477",
+        "source": "Hacker News front page",
+        "source_name": "Curated Media"
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 1,
+      "persona_meta": {
+        "mode": "rules_fallback",
+        "scored_at": "2026-12-24T23:15:14.096911Z"
       }
     },
     {
@@ -298,15 +438,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.6967,
-      "importance": 0.6967,
-      "importance_score": 0.6967,
+      "score": 0.6912,
+      "importance": 0.6912,
+      "importance_score": 0.6912,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.6048,
         "source_tier": 0.58,
         "ai_relevance": 0.84,
-        "recency": 0.8036,
+        "recency": 0.7734,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -332,7 +472,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T20:35:45.482711Z"
+        "scored_at": "2026-12-24T23:15:14.096911Z"
       }
     },
     {
@@ -438,15 +578,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.688,
-      "importance": 0.688,
-      "importance_score": 0.688,
+      "score": 0.682,
+      "importance": 0.682,
+      "importance_score": 0.682,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.6048,
         "source_tier": 0.58,
         "ai_relevance": 0.84,
-        "recency": 0.8943,
+        "recency": 0.8606,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -472,118 +612,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T20:35:45.482711Z"
-      }
-    },
-    {
-      "story_id": "story_135c3bbe2836",
-      "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "primary_url": "https://github.com/openai/codex/issues/70477",
-      "source": "Hacker News front page",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "d50aaba7a77eaa2b7870864d5cb49c5ce3e43900",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/70477",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-24T20:02:13Z"
-        },
-        {
-          "id": "d113e524c0a0244470ac42ca056ef0c1e3810fb8",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51042083",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T20:02:13Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News front page",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "d50aaba7a77eaa2b7870864d5cb49c5ce3e43900",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://github.com/openai/codex/issues/70477",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-24T20:02:13Z"
-        },
-        {
-          "id": "d113e524c0a0244470ac42ca056ef0c1e3810fb8",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-          "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51042083",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T20:02:13Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6808,
-      "importance": 0.6808,
-      "importance_score": 0.6808,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.6048,
-        "source_tier": 0.58,
-        "ai_relevance": 0.84,
-        "recency": 0.9929,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-24T20:02:13Z",
-      "latest_at": "2026-12-24T20:02:13Z",
-      "primary_item": {
-        "id": "d50aaba7a77eaa2b7870864d5cb49c5ce3e43900",
-        "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-        "title_zh": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
-        "title_en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-        "title_original": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-        "summary": null,
-        "recommend_reason_zh": null,
-        "url": "https://github.com/openai/codex/issues/70477",
-        "source": "Hacker News front page",
-        "source_name": "Curated Media"
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 1,
-      "persona_meta": {
-        "mode": "rules_fallback",
-        "scored_at": "2026-12-24T20:35:45.482711Z"
+        "scored_at": "2026-12-24T23:15:14.096911Z"
       }
     },
     {
@@ -689,15 +718,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.6727,
-      "importance": 0.6727,
-      "importance_score": 0.6727,
+      "score": 0.6667,
+      "importance": 0.6667,
+      "importance_score": 0.6667,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5832,
         "source_tier": 0.58,
         "ai_relevance": 0.81,
-        "recency": 0.8784,
+        "recency": 0.8453,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -723,147 +752,117 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T20:35:45.482711Z"
+        "scored_at": "2026-12-24T23:15:14.096911Z"
       }
     },
     {
-      "story_id": "story_0c6bc149f058",
-      "title": "Anthropic 的 AI 智能体“影子公司” / Anthropic's \"shadow company\" of AI agents",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-      "primary_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-      "source": "Hacker News front page",
-      "source_name": "Curated Media",
+      "story_id": "story_cf35167b1e57",
+      "title": "Anthropic 拿走了 265.62 美元，48 小时后锁定了我的帐户，并拒绝任何退款 [pdf] / Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "primary_url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
       "sources": [
         {
-          "id": "214a05be965e5ac467457366b2aeaa5e9b5bebdf",
-          "title": "Anthropic 的 AI 智能体“影子公司” / Anthropic's \"shadow company\" of AI agents",
-          "title_zh": "Anthropic 的 AI 智能体“影子公司”",
-          "title_en": "Anthropic's \"shadow company\" of AI agents",
-          "title_original": "Anthropic's \"shadow company\" of AI agents",
+          "id": "f1b542554df57aaf26edb2c66ad68e1efc08e847",
+          "title": "Anthropic 拿走了 265.62 美元，48 小时后锁定了我的帐户，并拒绝任何退款 [pdf] / Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "title_zh": "Anthropic 拿走了 265.62 美元，48 小时后锁定了我的帐户，并拒绝任何退款 [pdf]",
+          "title_en": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "title_original": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-23T20:58:30Z"
+          "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-24T22:16:21Z"
         },
         {
-          "id": "14c536326c0d98ccd478ddf204f375870470d1d8",
-          "title": "Anthropic 的 AI 智能体“影子公司”",
-          "title_zh": "Anthropic 的 AI 智能体“影子公司”",
-          "title_en": null,
-          "title_original": "Anthropic 的 AI 智能体“影子公司”",
+          "id": "5fcba67210a6573bf23e4f1e47e8c29fa5af3860",
+          "title": "Anthropic 拿走了 265.62 美元，48 小时后锁定了我的帐户，并拒绝任何退款 [pdf] / Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "title_zh": "Anthropic 拿走了 265.62 美元，48 小时后锁定了我的帐户，并拒绝任何退款 [pdf]",
+          "title_en": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "title_original": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "the-decoder.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T17:51:46.035000Z"
-        },
-        {
-          "id": "8c8f739f9f5b9498acf8a386d6eaaf91e23c2f84",
-          "title": "Anthropic 的 AI 代理“影子公司” / Anthropic's \"shadow company\" of AI agents",
-          "title_zh": "Anthropic 的 AI 代理“影子公司”",
-          "title_en": "Anthropic's \"shadow company\" of AI agents",
-          "title_original": "Anthropic's \"shadow company\" of AI agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51028795",
+          "url": "https://news.ycombinator.com/item?id=51043481",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-23T20:58:30Z"
+          "published_at": "2026-12-24T22:16:21Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News front page",
-        "hackernews",
-        "the-decoder.com"
+        "Hacker News",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "214a05be965e5ac467457366b2aeaa5e9b5bebdf",
-          "title": "Anthropic 的 AI 智能体“影子公司” / Anthropic's \"shadow company\" of AI agents",
-          "title_zh": "Anthropic 的 AI 智能体“影子公司”",
-          "title_en": "Anthropic's \"shadow company\" of AI agents",
-          "title_original": "Anthropic's \"shadow company\" of AI agents",
+          "id": "f1b542554df57aaf26edb2c66ad68e1efc08e847",
+          "title": "Anthropic 拿走了 265.62 美元，48 小时后锁定了我的帐户，并拒绝任何退款 [pdf] / Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "title_zh": "Anthropic 拿走了 265.62 美元，48 小时后锁定了我的帐户，并拒绝任何退款 [pdf]",
+          "title_en": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "title_original": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "Hacker News front page",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-23T20:58:30Z"
+          "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-24T22:16:21Z"
         },
         {
-          "id": "14c536326c0d98ccd478ddf204f375870470d1d8",
-          "title": "Anthropic 的 AI 智能体“影子公司”",
-          "title_zh": "Anthropic 的 AI 智能体“影子公司”",
-          "title_en": null,
-          "title_original": "Anthropic 的 AI 智能体“影子公司”",
+          "id": "5fcba67210a6573bf23e4f1e47e8c29fa5af3860",
+          "title": "Anthropic 拿走了 265.62 美元，48 小时后锁定了我的帐户，并拒绝任何退款 [pdf] / Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "title_zh": "Anthropic 拿走了 265.62 美元，48 小时后锁定了我的帐户，并拒绝任何退款 [pdf]",
+          "title_en": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+          "title_original": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "the-decoder.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T17:51:46.035000Z"
-        },
-        {
-          "id": "8c8f739f9f5b9498acf8a386d6eaaf91e23c2f84",
-          "title": "Anthropic 的 AI 代理“影子公司” / Anthropic's \"shadow company\" of AI agents",
-          "title_zh": "Anthropic 的 AI 代理“影子公司”",
-          "title_en": "Anthropic's \"shadow company\" of AI agents",
-          "title_original": "Anthropic's \"shadow company\" of AI agents",
-          "summary": null,
-          "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51028795",
+          "url": "https://news.ycombinator.com/item?id=51043481",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-23T20:58:30Z"
+          "published_at": "2026-12-24T22:16:21Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.651,
-      "importance": 0.651,
-      "importance_score": 0.651,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5642,
+      "importance": 0.5642,
+      "importance_score": 0.5642,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.5976,
-        "source_tier": 0.58,
-        "ai_relevance": 0.83,
-        "recency": 0.7116,
-        "story_heat": 0.5
+        "editorial": 0.504,
+        "source_tier": 0.32,
+        "ai_relevance": 0.7,
+        "recency": 0.9868,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-23T20:58:30Z",
-      "latest_at": "2026-12-24T17:51:46.035000Z",
+      "earliest_at": "2026-12-24T22:16:21Z",
+      "latest_at": "2026-12-24T22:16:21Z",
       "primary_item": {
-        "id": "214a05be965e5ac467457366b2aeaa5e9b5bebdf",
-        "title": "Anthropic 的 AI 智能体“影子公司” / Anthropic's \"shadow company\" of AI agents",
-        "title_zh": "Anthropic 的 AI 智能体“影子公司”",
-        "title_en": "Anthropic's \"shadow company\" of AI agents",
-        "title_original": "Anthropic's \"shadow company\" of AI agents",
+        "id": "f1b542554df57aaf26edb2c66ad68e1efc08e847",
+        "title": "Anthropic 拿走了 265.62 美元，48 小时后锁定了我的帐户，并拒绝任何退款 [pdf] / Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+        "title_zh": "Anthropic 拿走了 265.62 美元，48 小时后锁定了我的帐户，并拒绝任何退款 [pdf]",
+        "title_en": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+        "title_original": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
         "summary": null,
         "recommend_reason_zh": null,
-        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-        "source": "Hacker News front page",
-        "source_name": "Curated Media"
+        "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       },
       "persona_id": "pragmatic",
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T20:35:45.482711Z"
+        "scored_at": "2026-12-24T23:15:14.096911Z"
       }
     },
     {
@@ -940,15 +939,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6278,
-      "importance": 0.6278,
-      "importance_score": 0.6278,
+      "score": 0.6225,
+      "importance": 0.6225,
+      "importance_score": 0.6225,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5832,
         "source_tier": 0.58,
         "ai_relevance": 0.81,
-        "recency": 0.7677,
+        "recency": 0.7388,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -974,7 +973,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T20:35:45.482711Z"
+        "scored_at": "2026-12-24T23:15:14.096911Z"
       }
     },
     {
@@ -1051,15 +1050,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.627,
-      "importance": 0.627,
-      "importance_score": 0.627,
+      "score": 0.6214,
+      "importance": 0.6214,
+      "importance_score": 0.6214,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5616,
         "source_tier": 0.58,
         "ai_relevance": 0.78,
-        "recency": 0.8329,
+        "recency": 0.8016,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1084,7 +1083,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T20:35:45.482711Z"
+        "scored_at": "2026-12-24T23:15:14.096911Z"
       }
     },
     {
@@ -1161,15 +1160,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.625,
-      "importance": 0.625,
-      "importance_score": 0.625,
+      "score": 0.6199,
+      "importance": 0.6199,
+      "importance_score": 0.6199,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5832,
         "source_tier": 0.58,
         "ai_relevance": 0.81,
-        "recency": 0.7523,
+        "recency": 0.724,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1195,7 +1194,7 @@
       "persona_score": 1,
       "persona_meta": {
         "mode": "rules_fallback",
-        "scored_at": "2026-12-24T20:35:45.482711Z"
+        "scored_at": "2026-12-24T23:15:14.096911Z"
       }
     }
   ]
