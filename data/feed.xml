@@ -5,7 +5,7 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 25 Dec 2026 20:28:54 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 23:09:50 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
 <item>
 <title>Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter</title>
@@ -16,14 +16,6 @@
 <pubDate>Fri, 25 Dec 2026 17:20:59 +0000</pubDate>
 </item>
 <item>
-<title>17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限</title>
-<link>https://www.aibase.com/news/33111</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33111</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 25 Dec 2026 09:25:29 +0000</pubDate>
-</item>
-<item>
 <title>Grug Brained AI 开发人员：LLM附录（2025 年） / The Grug Brained AI-Developer: An LLM Appendix (2025)</title>
 <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
 <guid isPermaLink="true">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
@@ -32,36 +24,12 @@
 <pubDate>Fri, 25 Dec 2026 14:59:14 +0000</pubDate>
 </item>
 <item>
-<title>热门待办事项应用Things公开测试版接入 MCP，支持ChatGPT与 Claude 调用</title>
-<link>https://www.aibase.com/news/33115</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33115</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 25 Dec 2026 09:25:29 +0000</pubDate>
-</item>
-<item>
-<title>谷歌在圣诞前夜重置 Antigravity 中 Gemini 配额，每周刷新时间保持不变</title>
-<link>https://www.aibase.com/news/33109</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33109</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 25 Dec 2026 09:25:29 +0000</pubDate>
-</item>
-<item>
 <title>Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执 / Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</title>
 <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
 <guid isPermaLink="true">https://twitter.com/_sholtodouglas/status/2136543791209455758</guid>
 <description>Hacker News front page</description>
 <category>值得关注</category>
 <pubDate>Fri, 25 Dec 2026 19:58:31 +0000</pubDate>
-</item>
-<item>
-<title>超百个 Claude 组团造城，骑行逛曼哈顿还有 670 个停车点</title>
-<link>https://www.aibase.com/news/33117</link>
-<guid isPermaLink="true">https://www.aibase.com/news/33117</guid>
-<description>AIbase</description>
-<category>行业动态</category>
-<pubDate>Fri, 25 Dec 2026 09:25:29 +0000</pubDate>
 </item>
 <item>
 <title>Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
@@ -78,14 +46,6 @@
 <description>Hacker News front page</description>
 <category>值得关注</category>
 <pubDate>Fri, 25 Dec 2026 17:03:56 +0000</pubDate>
-</item>
-<item>
-<title>Anthropic 收了我 265.62 美元，48 小时后锁定了我的账户，并拒绝退款 [pdf]</title>
-<link>https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf</link>
-<guid isPermaLink="true">https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf</guid>
-<description>rockdesk.io</description>
-<category>多源热议</category>
-<pubDate>Fri, 25 Dec 2026 03:59:45 +0000</pubDate>
 </item>
 <item>
 <title>Show HN：开源 Pixel Art 游戏工具 / Show HN: Open-source Pixel Art games harness</title>
