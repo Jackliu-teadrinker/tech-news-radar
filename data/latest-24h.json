@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-26T20:24:14.075265Z",
+  "generated_at": "2026-12-26T23:56:56.981688Z",
   "window_hours": 24,
-  "total_items": 130,
-  "total_items_ai_raw": 151,
-  "total_items_raw": 812,
-  "total_items_all_mode": 275,
+  "total_items": 127,
+  "total_items_ai_raw": 145,
+  "total_items_raw": 823,
+  "total_items_all_mode": 264,
   "topic_filter": "tech_broad_scoring_v1_0",
   "ai_relevance_threshold": 0.65,
   "tech_relevance_mode": "broad",
-  "archive_total": 25653,
+  "archive_total": 25513,
   "site_count": 17,
-  "source_count": 40,
+  "source_count": 39,
   "site_stats": [
     {
       "site_id": "curated_media",
       "site_name": "Curated Media",
-      "count": 57,
-      "raw_count": 125
+      "count": 59,
+      "raw_count": 134
     },
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
-      "count": 22,
-      "raw_count": 231
-    },
-    {
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "count": 15,
-      "raw_count": 121
+      "count": 24,
+      "raw_count": 238
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "count": 13,
-      "raw_count": 125
+      "count": 12,
+      "raw_count": 121
     },
     {
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "count": 6,
-      "raw_count": 13
+      "site_id": "sector_sources",
+      "site_name": "Sector Sources",
+      "count": 11,
+      "raw_count": 117
     },
     {
       "site_id": "buzzing",
       "site_name": "Buzzing",
-      "count": 6,
-      "raw_count": 118
+      "count": 5,
+      "raw_count": 128
+    },
+    {
+      "site_id": "followbuilders",
+      "site_name": "Follow Builders",
+      "count": 4,
+      "raw_count": 6
     },
     {
       "site_id": "waytoagi",
@@ -70,19 +70,19 @@
       "site_id": "zeli",
       "site_name": "Zeli",
       "count": 2,
-      "raw_count": 62
+      "raw_count": 61
+    },
+    {
+      "site_id": "official_ai",
+      "site_name": "Official AI Updates",
+      "count": 1,
+      "raw_count": 1
     },
     {
       "site_id": "bestblogs",
       "site_name": "BestBlogs",
       "count": 1,
       "raw_count": 1
-    },
-    {
-      "site_id": "official_ai",
-      "site_name": "Official AI Updates",
-      "count": 0,
-      "raw_count": 0
     },
     {
       "site_id": "aibreakfast",
@@ -121,6 +121,54 @@
   "creator_items_all": [],
   "items": [
     {
+      "id": "a851f868d527b1314e0620cf6d1c0ea25c30caed",
+      "site_id": "official_ai",
+      "site_name": "Official AI Updates",
+      "source": "GitHub Changelog",
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "published_at": "2026-12-26T20:43:11Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.98,
+      "ai_label": "dev_tool",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "anthropic"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.98,
+      "tech_label": "dev_tool",
+      "source_tier": "official",
+      "source_tier_label": "官方一手源",
+      "source_tier_rank": 0,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 2.1,
+          "matched_keywords": [
+            "anthropic",
+            "github",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "Secret scanning adds Anthropic and Baseten detectors",
+      "title_en": "Secret scanning adds Anthropic and Baseten detectors",
+      "title_zh": "秘密扫描增加了 Anthropic 和 Baseten 探测器",
+      "title_bilingual": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors"
+    },
+    {
       "id": "5754e6057e38433cffe8bfb758cbfd1ceec0554f",
       "site_id": "bestblogs",
       "site_name": "BestBlogs",
@@ -129,7 +177,7 @@
       "url": "https://www.bestblogs.dev/en/newsletter/issue127",
       "published_at": null,
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.9,
       "ai_label": "ai_model",
@@ -270,6 +318,275 @@
       "title_bilingual": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter"
     },
     {
+      "id": "769a79133403ea2358446bb3c79ebfebb1964344",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "The QR code iPhone and Android feature most people probably overlook",
+      "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone",
+      "published_at": "2026-12-26T23:30:00Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.81,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "android",
+        "iphone"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.81,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 2.69,
+          "matched_keywords": [
+            "iphone",
+            "ar",
+            "android",
+            "iphone"
+          ],
+          "companies": [
+            "iphone"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone"
+      ],
+      "title_original": "The QR code iPhone and Android feature most people probably overlook",
+      "title_en": "The QR code iPhone and Android feature most people probably overlook",
+      "title_zh": "大多数人可能忽略的 iPhone 和 Android 二维码功能",
+      "title_bilingual": "大多数人可能忽略的 iPhone 和 Android 二维码功能 / The QR code iPhone and Android feature most people probably overlook"
+    },
+    {
+      "id": "aa4e603a6c5f6accd27923758c9f432832e9ea73",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "3 things to consider when buying a new Samsung phone",
+      "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying",
+      "published_at": "2026-12-26T22:30:00Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "samsung"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "consumer_hw",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.75,
+          "matched_keywords": [
+            "samsung",
+            "samsung"
+          ],
+          "companies": [
+            "samsung"
+          ]
+        }
+      ],
+      "companies": [
+        "samsung"
+      ],
+      "title_original": "3 things to consider when buying a new Samsung phone",
+      "title_en": "3 things to consider when buying a new Samsung phone",
+      "title_zh": "购买新三星手机时要考虑的 3 件事",
+      "title_bilingual": "购买新三星手机时要考虑的 3 件事 / 3 things to consider when buying a new Samsung phone"
+    },
+    {
+      "id": "a6f0cf6e752388635b3a7335023f3191cb5880b2",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "TechCrunch AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "published_at": "2026-12-26T21:30:32Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "tech_general",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "security_governance",
+      "direction_hits": [
+        {
+          "direction_id": "security_governance",
+          "score": 1.31,
+          "matched_keywords": [
+            "ai",
+            "soc"
+          ],
+          "companies": []
+        },
+        {
+          "direction_id": "semiconductor",
+          "score": 0.81,
+          "matched_keywords": [
+            "soc",
+            "co"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title_zh": "据报道，朝鲜的加密货币黑客攻击是由人工智能和社会工程提供支持的",
+      "title_bilingual": "据报道，朝鲜的加密货币黑客攻击是由人工智能和社会工程提供支持的 / North Korean crypto hacks are reportedly powered by AI and social engineering"
+    },
+    {
+      "id": "64ef69f49f39f203f597a080a4176362c7737c8a",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "The reason why your PlayStation 5 has so many firmware updates",
+      "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many",
+      "published_at": "2026-12-26T21:30:00Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "playstation"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "consumer_hw",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "The reason why your PlayStation 5 has so many firmware updates",
+      "title_en": "The reason why your PlayStation 5 has so many firmware updates",
+      "title_zh": "您的 PlayStation 5 有如此多固件更新的原因",
+      "title_bilingual": "您的 PlayStation 5 有如此多固件更新的原因 / The reason why your PlayStation 5 has so many firmware updates"
+    },
+    {
+      "id": "c530b030760f373ce15882f211f6bb7a46500bd4",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Hacker News front page",
+      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "url": "https://github.com/RavenscarAI/WholeChip",
+      "published_at": "2026-12-26T21:03:07Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.62,
+      "ai_label": "chip_semi",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai",
+        "chip",
+        "meta"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.62,
+      "tech_label": "chip_semi",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.75,
+          "matched_keywords": [
+            "github",
+            "meta"
+          ],
+          "companies": [
+            "meta"
+          ]
+        },
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.75,
+          "matched_keywords": [
+            "ar",
+            "meta"
+          ],
+          "companies": [
+            "meta"
+          ]
+        }
+      ],
+      "companies": [
+        "meta"
+      ],
+      "title_original": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "title_en": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "title_zh": "显示 HN：WholeChip – Swift Metal 4.1 FP8 训练 (2.1–2.4× MLX) 和 M6 探针",
+      "title_bilingual": "显示 HN：WholeChip – Swift Metal 4.1 FP8 训练 (2.1–2.4× MLX) 和 M6 探针 / Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes"
+    },
+    {
+      "id": "fcfded674668f369a33ccb0d521d189a1d249df1",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "The 5 coolest new iOS 27 features that came out in 2026",
+      "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026",
+      "published_at": "2026-12-26T20:30:00Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ios"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "The 5 coolest new iOS 27 features that came out in 2026",
+      "title_en": "The 5 coolest new iOS 27 features that came out in 2026",
+      "title_zh": "2026 年推出的 5 个最酷的 iOS 27 新功能",
+      "title_bilingual": "2026 年推出的 5 个最酷的 iOS 27 新功能 / The 5 coolest new iOS 27 features that came out in 2026"
+    },
+    {
       "id": "b75f1d4eb3ce00ff730c799fca33ec75c6759aef",
       "site_id": "curated_media",
       "site_name": "Curated Media",
@@ -278,7 +595,7 @@
       "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027",
       "published_at": "2026-12-26T20:15:00Z",
       "first_seen_at": "2026-12-26T20:24:14.075265Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -320,7 +637,7 @@
       "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
       "published_at": "2026-12-26T20:00:00Z",
       "first_seen_at": "2026-12-26T20:24:14.075265Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "chip_semi",
@@ -388,7 +705,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/KzV2w89IDiO6m6k09aJcsCeEn9g?from=from_copylink",
       "published_at": "2026-12-26T19:21:18.539497Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "summary": "每次 Agent 犯错，都要靠人翻记录、找原因、改提示词。能不能让它自己复盘，从一次次失败中总结经验，越用越聪明？这篇万字长文系统拆解了 Agent 自进化的 6 个层级，并用一个搜索出错的案例，完整演示了如何在不更换、不训练模型的情况下，让 Agent 自己分析错误、改进提示词，再用全新的任务验证效果。",
       "ai_is_related": true,
       "ai_score": 0.67,
@@ -429,7 +746,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/NPsKwLFXMiFVliktocGcDC7cnRe?from=from_copylink",
       "published_at": "2026-12-26T19:21:18.539497Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "summary": "同一个项目，明明已经新开了对话，为什么 Claude 还能记得你之前定下的规矩，甚至记得曾经踩过的坑？这背后藏着一套很有意思的机制，一起来了解下！",
       "ai_is_related": true,
       "ai_score": 0.7,
@@ -462,7 +779,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/SJ6jwUEN0iYfiVkzBnjc4mwonbe?from=from_copylink",
       "published_at": "2026-12-26T19:21:18.539497Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "summary": "AI 智能体只是想读一个文件，却要唤醒整台虚拟机，再让它空转几分钟。随着越来越多的 Agent 开始承担视频生成、3D 渲染等高算力任务，这笔隐形成本也会越来越高。正在开发 Agent 应用的朋友，可以看看作者这套方案，以及它在实际落地中还需要解决哪些难题。",
       "ai_is_related": true,
       "ai_score": 0.67,
@@ -539,7 +856,7 @@
       "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work",
       "published_at": "2026-12-26T19:10:36Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -633,7 +950,7 @@
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
       "published_at": "2026-12-26T18:25:12Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -775,7 +1092,7 @@
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "published_at": "2026-12-26T17:35:31Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -795,8 +1112,8 @@
       "companies": [],
       "title_original": "Proxmox VE flaw lets container console users run commands as root on the host",
       "title_en": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "title_zh": "Proxmox VE 缺陷允许容器控制台用户在主机上以 root 身份运行命令",
-      "title_bilingual": "Proxmox VE 缺陷允许容器控制台用户在主机上以 root 身份运行命令 / Proxmox VE flaw lets container console users run commands as root on the host"
+      "title_zh": "Proxmox VE 漏洞允许容器控制台用户以 root 身份在宿主机上运行命令",
+      "title_bilingual": "Proxmox VE 漏洞允许容器控制台用户以 root 身份在宿主机上运行命令 / Proxmox VE flaw lets container console users run commands as root on the host"
     },
     {
       "id": "1ec5803b0da6527e0d245db0e88d454eb2422552",
@@ -839,7 +1156,7 @@
       "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
       "published_at": "2026-12-26T17:30:00Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "chip_semi",
@@ -919,8 +1236,8 @@
       "companies": [],
       "title_original": "Ask HN: How are you hoping build a business in the AI era?",
       "title_en": "Ask HN: How are you hoping build a business in the AI era?",
-      "title_zh": "问 HN：您希望如何在人工智能时代开展业务？",
-      "title_bilingual": "问 HN：您希望如何在人工智能时代开展业务？ / Ask HN: How are you hoping build a business in the AI era?"
+      "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
+      "title_bilingual": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?"
     },
     {
       "id": "b7299faf4ae088801a01c35412a004dd91002e85",
@@ -931,7 +1248,7 @@
       "url": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
       "published_at": "2026-12-26T17:00:00Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "dev_tool",
@@ -964,7 +1281,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
       "published_at": "2026-12-26T16:49:38Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1006,7 +1323,7 @@
       "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
       "published_at": "2026-12-26T16:30:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1074,7 +1391,7 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "published_at": "2026-12-26T16:19:19Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -1148,7 +1465,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
       "published_at": "2026-12-26T15:32:34Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -1180,7 +1497,7 @@
       "url": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
       "published_at": "2026-12-26T15:30:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "consumer_hw",
@@ -1460,7 +1777,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51",
       "published_at": "2026-12-26T14:31:40Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -1492,7 +1809,7 @@
       "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
       "published_at": "2026-12-26T14:30:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1549,7 +1866,7 @@
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
       "published_at": "2026-12-26T14:00:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.89,
       "ai_label": "ai_model",
@@ -1783,7 +2100,7 @@
       "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns",
       "published_at": "2026-12-26T13:36:24Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -1826,7 +2143,7 @@
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
       "published_at": "2026-12-26T13:30:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "chip_semi",
@@ -1924,7 +2241,7 @@
       "url": "https://namios.dev",
       "published_at": "2026-12-26T13:08:10Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -1998,7 +2315,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money",
       "published_at": "2026-12-26T12:17:06Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -2115,7 +2432,7 @@
       "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo",
       "published_at": "2026-12-26T12:00:00Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "software_saas",
@@ -2207,7 +2524,7 @@
       "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half",
       "published_at": "2026-12-26T11:32:50Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -2239,7 +2556,7 @@
       "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026",
       "published_at": "2026-12-26T11:16:24Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -2271,7 +2588,7 @@
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
       "published_at": "2026-12-26T10:30:00Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -2321,7 +2638,7 @@
       "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
       "published_at": "2026-12-26T10:19:36Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -2353,7 +2670,7 @@
       "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less",
       "published_at": "2026-12-26T09:48:43Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -2401,7 +2718,7 @@
       "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data",
       "published_at": "2026-12-26T09:34:32Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -2453,7 +2770,7 @@
       "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update",
       "published_at": "2026-12-26T09:34:13Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -2496,7 +2813,7 @@
       "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
       "published_at": "2026-12-26T08:12:33Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -2548,7 +2865,7 @@
       "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
       "published_at": "2026-12-26T08:00:06Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -2591,7 +2908,7 @@
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "published_at": "2026-12-26T06:21:09Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -2656,7 +2973,7 @@
       "url": "https://x.com/petergyang/status/2136690975393407070",
       "published_at": "2026-12-26T05:10:00Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.82,
       "ai_label": "ai_model",
@@ -2696,7 +3013,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
       "published_at": "2026-12-26T03:58:43Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -2738,7 +3055,7 @@
       "url": "https://x.com/nikunj/status/2136654275124334762",
       "published_at": "2026-12-26T02:44:10Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "tech_general",
@@ -2826,7 +3143,7 @@
       "url": "https://x.com/petergyang/status/2136628100087882236",
       "published_at": "2026-12-26T01:00:10Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.85,
       "ai_label": "ai_model",
@@ -2869,7 +3186,7 @@
       "url": "https://x.com/adityaag/status/2136624967940997292",
       "published_at": "2026-12-26T00:47:43Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "tech_general",
@@ -2926,252 +3243,6 @@
       "title_bilingual": "薄型 NbP 导线在计算机芯片中的性能优于铜 / Thin NbP wires outperform copper in computer chips"
     },
     {
-      "id": "514acc977269ef8808e04141b8113df1696f314d",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "TechCrunch AI",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "published_at": "2026-12-25T23:25:29Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "tech_general",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "tech_general",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "2026 was the year AI pace-quitting became a thing",
-      "title_en": "2026 was the year AI pace-quitting became a thing",
-      "title_zh": "2026 年是人工智能放弃步伐成为流行的一年",
-      "title_bilingual": "2026 年是人工智能放弃步伐成为流行的一年 / 2026 was the year AI pace-quitting became a thing"
-    },
-    {
-      "id": "eff6235a3ccfb4a540bbb8e3459407f44ba3716b",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Hacker News front page",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "published_at": "2026-12-25T23:17:07Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T08:57:47.730998Z",
-      "ai_is_related": true,
-      "ai_score": 0.81,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "llm",
-        "llms"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.81,
-      "tech_label": "ai_model",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Evil Attractor States in LLMs",
-      "title_en": "Evil Attractor States in LLMs",
-      "title_zh": "LLM 中的邪恶吸引子状态",
-      "title_bilingual": "LLM 中的邪恶吸引子状态 / Evil Attractor States in LLMs"
-    },
-    {
-      "id": "4a7dfbeb4991df79a7ca365957804dd7103ac1ca",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · X · Peter Yang",
-      "title": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via cable to your laptop 2. Make sure it's unlocked 3. Paste the prompt below: https://t.co/DsGxTrtiVt",
-      "url": "https://x.com/petergyang/status/2136588060007833946",
-      "published_at": "2026-12-25T22:21:04Z",
-      "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
-      "ai_is_related": true,
-      "ai_score": 1.0,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "figure",
-        "gpt",
-        "iphone",
-        "llm",
-        "prompt"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 1.0,
-      "tech_label": "ai_model",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "ai_models_apps",
-      "direction_hits": [
-        {
-          "direction_id": "ai_models_apps",
-          "score": 1.38,
-          "matched_keywords": [
-            "gpt",
-            "llm"
-          ],
-          "companies": []
-        },
-        {
-          "direction_id": "ai_terminal",
-          "score": 0.75,
-          "matched_keywords": [
-            "iphone",
-            "iphone"
-          ],
-          "companies": [
-            "iphone"
-          ]
-        },
-        {
-          "direction_id": "robotics",
-          "score": 0.75,
-          "matched_keywords": [
-            "figure",
-            "figure"
-          ],
-          "companies": [
-            "figure"
-          ]
-        }
-      ],
-      "companies": [
-        "iphone",
-        "figure"
-      ],
-      "title_original": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via cable to your laptop 2. Make sure it's unlocked 3. Paste the prompt below: https://t.co/DsGxTrtiVt",
-      "title_en": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via cable to your laptop 2. Make sure it's unlocked 3. Paste the prompt below: https://t.co/DsGxTrtiVt",
-      "title_zh": null,
-      "title_bilingual": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via cable to your laptop 2. Make sure it's unlocked 3. Paste the prompt below: https://t.co/DsGxTrtiVt"
-    },
-    {
-      "id": "b9673aceb1ad6067241aa746c8d2376ba7f898d5",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Hacker News front page",
-      "title": "/visualize (open-source skill to visualize anything)",
-      "url": "https://aaryan1524.github.io/Visualize",
-      "published_at": "2026-12-25T21:11:10Z",
-      "first_seen_at": "2026-12-25T23:09:50.227877Z",
-      "last_seen_at": "2026-12-25T23:09:50.227877Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "dev_tool",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "open-source"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "dev_tool",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "/visualize (open-source skill to visualize anything)",
-      "title_en": "/visualize (open-source skill to visualize anything)",
-      "title_zh": "/visualize（可视化任何东西的开源技能）",
-      "title_bilingual": "/visualize（可视化任何东西的开源技能） / /visualize (open-source skill to visualize anything)"
-    },
-    {
-      "id": "c777fbc08fcc578d50475adaf07612ba7a02f7f2",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · X · Guillermo Rauch",
-      "title": "Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Francisco. And by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK",
-      "url": "https://x.com/rauchg/status/2136559869088117084",
-      "published_at": "2026-12-25T20:29:02Z",
-      "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
-      "ai_is_related": true,
-      "ai_score": 0.88,
-      "ai_label": "tech_general",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "self-driving"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.88,
-      "tech_label": "tech_general",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Francisco. And by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK",
-      "title_en": "Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Francisco. And by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK",
-      "title_zh": null,
-      "title_bilingual": "Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Francisco. And by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK"
-    },
-    {
-      "id": "c11bb2d579b20f2dd9b06d47f96ac2226abcd654",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Hacker News front page",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "published_at": "2026-12-25T20:26:59Z",
-      "first_seen_at": "2026-12-25T23:09:50.227877Z",
-      "last_seen_at": "2026-12-26T08:57:47.730998Z",
-      "ai_is_related": true,
-      "ai_score": 0.65,
-      "ai_label": "dev_tool",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai",
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.65,
-      "tech_label": "dev_tool",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 1.62,
-          "matched_keywords": [
-            "mac",
-            "windows"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "title_en": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "title_zh": "Daedlock/hyperbox：超高速电子邮件客户端。支持 Linux、macOS 和 Windows",
-      "title_bilingual": "Daedlock/hyperbox：超高速电子邮件客户端。支持 Linux、macOS 和 Windows / Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
-    },
-    {
       "id": "6abadcf7e3e592a96b7b08a33753c3edf78d5324",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -3180,7 +3251,7 @@
       "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru",
       "published_at": "2026-12-26T11:00:00Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "consumer_hw",
@@ -3222,7 +3293,7 @@
       "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk",
       "published_at": "2026-12-26T10:01:14Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.72,
       "ai_label": "ai_model",
@@ -3262,7 +3333,7 @@
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
       "published_at": "2026-12-26T05:10:47Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "ai_product",
@@ -3300,6 +3371,237 @@
       "title_bilingual": "引用肖尔托·道格拉斯（Sholto Douglas），《人类》 / Quoting Sholto Douglas, Anthropic"
     },
     {
+      "id": "98467591bf811c59fed3c1d4353f96979ac52ac1",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "juejin",
+      "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+      "url": "https://juejin.cn/post/7722734622572003362",
+      "published_at": "2026-12-26T23:36:42.793000Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "claude"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.65,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+      "title_en": null,
+      "title_zh": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+      "title_bilingual": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测"
+    },
+    {
+      "id": "6e8a0aa04c1045026f45024c171d4dfc734546ef",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Android Police",
+      "title": "I let Gemini recap my 2026 from my Google apps, and it knew more than I did",
+      "url": "https://www.androidpolice.com/forget-spotify-wrapped-gemini-build-2026-recap",
+      "published_at": "2026-12-26T22:00:10Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.73,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "android",
+        "gemini"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.73,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.9,
+          "matched_keywords": [
+            "gemini",
+            "google",
+            "gemini"
+          ],
+          "companies": [
+            "google",
+            "gemini"
+          ]
+        }
+      ],
+      "companies": [
+        "google",
+        "gemini"
+      ],
+      "title_original": "I let Gemini recap my 2026 from my Google apps, and it knew more than I did",
+      "title_en": "I let Gemini recap my 2026 from my Google apps, and it knew more than I did",
+      "title_zh": "我让 Gemini 通过我的 Google 应用回顾了我的 2026 年，它比我知道的更多",
+      "title_bilingual": "我让 Gemini 通过我的 Google 应用回顾了我的 2026 年，它比我知道的更多 / I let Gemini recap my 2026 from my Google apps, and it knew more than I did"
+    },
+    {
+      "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "news.ycombinator.com",
+      "title": "Ask HN: 你希望如何在人工智能时代创业？",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "published_at": "2026-12-26T20:47:43.093000Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "人工智能"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.7,
+      "tech_label": "tech_general",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
+      "title_en": null,
+      "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
+      "title_bilingual": "Ask HN: 你希望如何在人工智能时代创业？"
+    },
+    {
+      "id": "cdbc512869d84e4de26237dbb6175624cd052433",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Android Police",
+      "title": "Google Search edits photos now, so I tested it against Photos and Gemini",
+      "url": "https://www.androidpolice.com/google-search-edits-photos-now-so-i-tested-it-against-google-photos-and-gemini",
+      "published_at": "2026-12-26T20:15:10Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.76,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "android",
+        "gemini"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.76,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 1.0,
+          "matched_keywords": [
+            "ar",
+            "android"
+          ],
+          "companies": []
+        },
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.9,
+          "matched_keywords": [
+            "gemini",
+            "google",
+            "gemini"
+          ],
+          "companies": [
+            "google",
+            "gemini"
+          ]
+        }
+      ],
+      "companies": [
+        "google",
+        "gemini"
+      ],
+      "title_original": "Google Search edits photos now, so I tested it against Photos and Gemini",
+      "title_en": "Google Search edits photos now, so I tested it against Photos and Gemini",
+      "title_zh": "Google 搜索现在可以编辑照片，因此我针对“照片”和“Gemini”进行了测试",
+      "title_bilingual": "Google 搜索现在可以编辑照片，因此我针对“照片”和“Gemini”进行了测试 / Google Search edits photos now, so I tested it against Photos and Gemini"
+    },
+    {
+      "id": "dd08fbb69030dfb3f4db7027de2c65733c9cbd77",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Slashdot",
+      "title": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+      "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+      "published_at": "2026-12-26T19:49:00Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.75,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "openai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.75,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 2.44,
+          "matched_keywords": [
+            "agent",
+            "openai",
+            "openai"
+          ],
+          "companies": [
+            "openai"
+          ]
+        },
+        {
+          "direction_id": "ai_terminal",
+          "score": 1.44,
+          "matched_keywords": [
+            "ar",
+            "agent"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [
+        "openai"
+      ],
+      "title_original": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+      "title_en": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+      "title_zh": "实验性人工智能代理的 OpenAI 婚礼公布了奇怪的细节",
+      "title_bilingual": "实验性人工智能代理的 OpenAI 婚礼公布了奇怪的细节 / Bizarre Details Released for OpenAI Wedding of Experimental AI Agents"
+    },
+    {
       "id": "381d53549938d7700772810c12661f9f2f85b683",
       "site_id": "newsnow",
       "site_name": "NewsNow",
@@ -3308,7 +3610,7 @@
       "url": "https://sspai.com/post/120623",
       "published_at": "2026-12-26T19:07:06.179000Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.71,
       "ai_label": "consumer_hw",
@@ -3357,7 +3659,7 @@
       "url": "https://www.androidpolice.com/claude-duet-wrong-use-60-hours-what-not-to-do",
       "published_at": "2026-12-26T18:45:10Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -3390,7 +3692,7 @@
       "url": "https://galaxy.ansible.com",
       "published_at": "2026-12-26T17:42:35Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "consumer_hw",
@@ -3423,7 +3725,7 @@
       "url": "https://github.com/CyberTofue/Superintelligence-1",
       "published_at": "2026-12-26T16:47:50.447000Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -3513,7 +3815,7 @@
       "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "published_at": "2026-12-26T16:32:15.806000Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -3584,7 +3886,7 @@
       "url": "https://www.techmeme.com/261226/p7",
       "published_at": "2026-12-26T15:55:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.8,
       "ai_label": "ai_model",
@@ -3701,7 +4003,7 @@
       "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
       "published_at": "2026-12-26T15:25:39Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -3812,7 +4114,7 @@
       "url": "https://www.techradar.com/seasonal-sales/the-25-best-after-christmas-sales-including-macbook-neo-lg-oled-tv-dell-xps-13-galaxy-s26-ultra-sony-headphones-and-more",
       "published_at": "2026-12-26T15:00:05Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "consumer_hw",
@@ -3907,7 +4209,7 @@
       "url": "https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude",
       "published_at": "2026-12-26T14:30:10Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -3940,7 +4242,7 @@
       "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
       "published_at": "2026-12-26T14:30:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -3989,7 +4291,7 @@
       "url": "https://www.producthunt.com/products/figma",
       "published_at": "2026-12-26T14:07:09.795000Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -4021,7 +4323,7 @@
       "url": "https://www.producthunt.com/products/openai",
       "published_at": "2026-12-26T14:07:09.795000Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -4077,7 +4379,7 @@
       "url": "https://www.producthunt.com/products/google-flow",
       "published_at": "2026-12-26T14:07:09.795000Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -4121,7 +4423,7 @@
       "url": "https://www.producthunt.com/products/pixel-icons-2",
       "published_at": "2026-12-26T14:07:09.795000Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "consumer_hw",
@@ -4153,7 +4455,7 @@
       "url": "https://www.techradar.com/tech/elon-musks-2026-report-card-spacex-and-starlink-take-off-but-tesla-gets-a-c-amid-an-uncertain-future",
       "published_at": "2026-12-26T14:00:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "tech_general",
@@ -4213,7 +4515,7 @@
       "url": "https://www.androidpolice.com/do-you-need-an-ai-agent",
       "published_at": "2026-12-26T13:45:10Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -4258,7 +4560,7 @@
       "url": "https://github.com/anthropics/claude-code-action",
       "published_at": "2026-12-26T13:43:53.680000Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -4382,7 +4684,7 @@
       "url": "https://www.androidpolice.com/my-next-phone-is-going-to-be-a-samsung-galaxy-ultra-just-because-of-this-single-feature",
       "published_at": "2026-12-26T13:00:10Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "software_saas",
@@ -4489,7 +4791,7 @@
       "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
       "published_at": "2026-12-26T10:46:18Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -4577,7 +4879,7 @@
       "url": "https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription",
       "published_at": "2026-12-26T10:00:00Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.8,
       "ai_label": "ai_model",
@@ -4668,7 +4970,7 @@
       "url": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users",
       "published_at": "2026-12-26T09:00:13Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "software_saas",
@@ -4717,7 +5019,7 @@
       "url": "https://juejin.cn/post/7722541376538165291",
       "published_at": "2026-12-26T08:34:36.314000Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -4757,7 +5059,7 @@
       "url": "https://news.ycombinator.com/item?id=51058031",
       "published_at": "2026-12-26T06:21:09Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_model",
@@ -4822,7 +5124,7 @@
       "url": "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless",
       "published_at": "2026-12-26T03:00:00Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_product",
@@ -4952,7 +5254,7 @@
       "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
       "published_at": "2026-12-26T01:55:21Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -5052,7 +5354,7 @@
       "url": "https://ytimesy.com/blog/bash-only",
       "published_at": "2026-12-26T00:25:10Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -5082,7 +5384,7 @@
       "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
       "published_at": "2026-12-26T00:24:43Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.83,
       "ai_label": "ai_product",
@@ -5138,64 +5440,56 @@
       "title_bilingual": "Anthropic 的新人工智能研究数据与 OpenAI 和谷歌的数据非常相似 / Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's"
     },
     {
-      "id": "9fb2b86b88e0a56f766171eec4e5f53acdab1a2a",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "hackernews",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://news.ycombinator.com/item?id=51054983",
-      "published_at": "2026-12-25T23:17:07Z",
-      "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T08:57:47.730998Z",
+      "id": "b241ac283ed52c01d03e7b3464ba246bd70a7ad3",
+      "site_id": "sector_sources",
+      "site_name": "Sector Sources",
+      "source": "IT Home",
+      "title": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+      "url": "https://www.ithome.com/1/048/001.htm",
+      "published_at": "2026-12-26T23:26:19Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
-      "ai_score": 0.68,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "llm",
-        "llms"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.68,
-      "tech_label": "ai_model",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Evil Attractor States in LLMs",
-      "title_en": "Evil Attractor States in LLMs",
-      "title_zh": "LLM中的邪恶吸引子状态",
-      "title_bilingual": "LLM中的邪恶吸引子状态 / Evil Attractor States in LLMs"
-    },
-    {
-      "id": "e2b03ff6ea3170deb4d714db7a78f41d045ff05e",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "twitter.com",
-      "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "published_at": "2026-12-25T23:11:31.960000Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T14:04:25.794313Z",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "ai_product",
+      "ai_score": 0.6,
+      "ai_label": "software_saas",
       "ai_relevance_reason": "matched_strong_tech_signal",
       "ai_signals": [
         "anthropic"
       ],
       "ai_noise": [],
       "tech_is_related": true,
-      "tech_score": 0.7,
-      "tech_label": "ai_product",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "ai_models_apps",
+      "tech_score": 0.6,
+      "tech_label": "software_saas",
+      "source_tier": "other",
+      "source_tier_label": "其他来源",
+      "source_tier_rank": 9,
+      "direction": "autonomous_hardware",
       "direction_hits": [
+        {
+          "direction_id": "autonomous_hardware",
+          "score": 0.9,
+          "matched_keywords": [
+            "地平线",
+            "华为"
+          ],
+          "companies": [
+            "地平线",
+            "华为"
+          ]
+        },
+        {
+          "direction_id": "autonomous_vehicle",
+          "score": 0.9,
+          "matched_keywords": [
+            "华为",
+            "地平线",
+            "华为"
+          ],
+          "companies": [
+            "地平线",
+            "华为"
+          ]
+        },
         {
           "direction_id": "ai_models_apps",
           "score": 0.75,
@@ -5206,143 +5500,74 @@
           "companies": [
             "anthropic"
           ]
-        }
-      ],
-      "companies": [
-        "anthropic"
-      ],
-      "title_original": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
-      "title_en": null,
-      "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
-      "title_bilingual": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执"
-    },
-    {
-      "id": "2dc408db9025766ab99c30e9c102b5efdd1daecb",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "www.cbsnews.com",
-      "title": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
-      "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
-      "published_at": "2026-12-25T21:51:32.669000Z",
-      "first_seen_at": "2026-12-25T23:09:50.227877Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "tech_general",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "人工智能"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.7,
-      "tech_label": "tech_general",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
-      "title_en": null,
-      "title_zh": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
-      "title_bilingual": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News"
-    },
-    {
-      "id": "0745b3246bb663ce37e755c7dfe56a988c8cb78a",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Mac Rumors",
-      "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
-      "url": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage",
-      "published_at": "2026-12-25T21:00:12Z",
-      "first_seen_at": "2026-12-25T23:09:50.227877Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
-      "ai_is_related": true,
-      "ai_score": 0.73,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "cloud",
-        "iphone"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.73,
-      "tech_label": "software_saas",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.52,
-          "matched_keywords": [
-            "iphone",
-            "mac",
-            "ar",
-            "iphone"
-          ],
-          "companies": [
-            "iphone"
-          ]
-        }
-      ],
-      "companies": [
-        "iphone"
-      ],
-      "title_original": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
-      "title_en": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
-      "title_zh": "有新 iPhone 了吗？如何获取免费的临时 iCloud 存储空间",
-      "title_bilingual": "有新 iPhone 了吗？如何获取免费的临时 iCloud 存储空间 / Got a New iPhone? How to Get Free Temporary iCloud Storage"
-    },
-    {
-      "id": "a27e8eeb4b244fa68b31e4fedcd8cfa33b9c484a",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "sspai",
-      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-      "url": "https://sspai.com/post/121233",
-      "published_at": "2026-12-25T20:31:45.921000Z",
-      "first_seen_at": "2026-12-25T20:28:54.388845Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
-      "ai_is_related": true,
-      "ai_score": 0.68,
-      "ai_label": "consumer_hw",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "iphone"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.68,
-      "tech_label": "consumer_hw",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "ai_terminal",
-      "direction_hits": [
+        },
         {
           "direction_id": "ai_terminal",
           "score": 0.75,
           "matched_keywords": [
-            "iphone",
-            "iphone"
+            "鸿蒙",
+            "华为"
           ],
           "companies": [
-            "iphone"
+            "华为"
           ]
         }
       ],
       "companies": [
-        "iphone"
+        "anthropic",
+        "地平线",
+        "华为"
       ],
-      "title_original": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+      "title_original": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
       "title_en": null,
-      "title_zh": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-      "title_bilingual": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据"
+      "title_zh": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+      "title_bilingual": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”..."
+    },
+    {
+      "id": "92d5c98dbfd73559ace6b3fff31fdd01e989028d",
+      "site_id": "sector_sources",
+      "site_name": "Sector Sources",
+      "source": "IT Home",
+      "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "url": "https://www.ithome.com/1/047/995.htm",
+      "published_at": "2026-12-26T23:00:28Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.6,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "deepseek"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.6,
+      "tech_label": "ai_model",
+      "source_tier": "other",
+      "source_tier_label": "其他来源",
+      "source_tier_rank": 9,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.75,
+          "matched_keywords": [
+            "deepseek",
+            "deepseek"
+          ],
+          "companies": [
+            "deepseek"
+          ]
+        }
+      ],
+      "companies": [
+        "deepseek"
+      ],
+      "title_original": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "title_en": null,
+      "title_zh": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "title_bilingual": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能"
     },
     {
       "id": "49218ef230cfa352c95b418c600b923e7ea15b4c",
@@ -5353,7 +5578,7 @@
       "url": "https://www.ithome.com/1/047/976.htm",
       "published_at": "2026-12-26T12:46:16Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_product",
@@ -5405,7 +5630,7 @@
       "url": "https://www.ithome.com/1/047/975.htm",
       "published_at": "2026-12-26T12:35:39Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "robotics",
@@ -5807,327 +6032,58 @@
       "title_en": null,
       "title_zh": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
       "title_bilingual": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞"
-    },
-    {
-      "id": "09ee86fa4dffc31062ab8ac855fb715958f2c90a",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
-      "url": "https://www.ithome.com/1/047/776.htm",
-      "published_at": "2026-12-25T23:54:37Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "chip_semi",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "芯片"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "chip_semi",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "semiconductor",
-      "direction_hits": [
-        {
-          "direction_id": "semiconductor",
-          "score": 0.75,
-          "matched_keywords": [
-            "芯片",
-            "co"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
-      "title_en": null,
-      "title_zh": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
-      "title_bilingual": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼"
-    },
-    {
-      "id": "b7968154423d976f11a417e5cc71ebd9c4a3640a",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
-      "url": "https://www.ithome.com/1/047/775.htm",
-      "published_at": "2026-12-25T23:45:18Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.72,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "代码",
-        "开源",
-        "智能体",
-        "英伟达"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.72,
-      "tech_label": "ai_model",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "semiconductor",
-      "direction_hits": [
-        {
-          "direction_id": "semiconductor",
-          "score": 1.5,
-          "matched_keywords": [
-            "co",
-            "3d",
-            "英伟达"
-          ],
-          "companies": [
-            "英伟达"
-          ]
-        },
-        {
-          "direction_id": "compute_dc",
-          "score": 0.75,
-          "matched_keywords": [
-            "英伟达"
-          ],
-          "companies": [
-            "英伟达"
-          ]
-        },
-        {
-          "direction_id": "autonomous_hardware",
-          "score": 0.75,
-          "matched_keywords": [
-            "英伟达"
-          ],
-          "companies": [
-            "英伟达"
-          ]
-        }
-      ],
-      "companies": [
-        "英伟达"
-      ],
-      "title_original": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
-      "title_en": null,
-      "title_zh": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
-      "title_bilingual": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景"
-    },
-    {
-      "id": "9c921c47f8b9599d3c2b9fe653f68283c4dc237e",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
-      "url": "https://www.ithome.com/1/047/773.htm",
-      "published_at": "2026-12-25T23:28:10Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "consumer_hw",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "iphone"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "consumer_hw",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.55,
-          "matched_keywords": [
-            "iphone",
-            "小米",
-            "iphone",
-            "苹果",
-            "小米"
-          ],
-          "companies": [
-            "iphone",
-            "苹果",
-            "小米"
-          ]
-        },
-        {
-          "direction_id": "robotics",
-          "score": 0.75,
-          "matched_keywords": [
-            "小米",
-            "小米"
-          ],
-          "companies": [
-            "小米"
-          ]
-        }
-      ],
-      "companies": [
-        "iphone",
-        "苹果",
-        "小米"
-      ],
-      "title_original": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
-      "title_en": null,
-      "title_zh": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
-      "title_bilingual": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑..."
-    },
-    {
-      "id": "6c4e62377d6f864bd25d3babea29e0a222a5a33b",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
-      "url": "https://www.ithome.com/1/047/771.htm",
-      "published_at": "2026-12-25T23:24:27Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "ai_product",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "openai"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "ai_product",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_models_apps",
-      "direction_hits": [
-        {
-          "direction_id": "ai_models_apps",
-          "score": 0.75,
-          "matched_keywords": [
-            "openai",
-            "openai"
-          ],
-          "companies": [
-            "openai"
-          ]
-        }
-      ],
-      "companies": [
-        "openai"
-      ],
-      "title_original": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
-      "title_en": null,
-      "title_zh": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
-      "title_bilingual": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地"
-    },
-    {
-      "id": "25563a091f4f191cb0bc71ef9cfaadf4f3201364",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
-      "url": "https://www.ithome.com/1/047/770.htm",
-      "published_at": "2026-12-25T23:20:57Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "robotics",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "humanoid",
-        "人形",
-        "机器人"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.7,
-      "tech_label": "robotics",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "robotics",
-      "direction_hits": [
-        {
-          "direction_id": "robotics",
-          "score": 1.62,
-          "matched_keywords": [
-            "humanoid",
-            "人形"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
-      "title_en": null,
-      "title_zh": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
-      "title_bilingual": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”"
-    },
-    {
-      "id": "8ecbed0036dc5da57d173cd59ed5c7787eaed249",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
-      "url": "https://www.ithome.com/1/047/765.htm",
-      "published_at": "2026-12-25T22:46:04Z",
-      "first_seen_at": "2026-12-25T23:09:50.227877Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.6,
-      "ai_label": "consumer_hw",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "galaxy"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.6,
-      "tech_label": "consumer_hw",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.25,
-          "matched_keywords": [
-            "galaxy",
-            "三星",
-            "三星"
-          ],
-          "companies": [
-            "三星"
-          ]
-        }
-      ],
-      "companies": [
-        "三星"
-      ],
-      "title_original": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
-      "title_en": null,
-      "title_zh": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
-      "title_bilingual": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池"
     }
   ],
   "items_ai": [
     {
+      "id": "a851f868d527b1314e0620cf6d1c0ea25c30caed",
+      "site_id": "official_ai",
+      "site_name": "Official AI Updates",
+      "source": "GitHub Changelog",
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "published_at": "2026-12-26T20:43:11Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.98,
+      "ai_label": "dev_tool",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "anthropic"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.98,
+      "tech_label": "dev_tool",
+      "source_tier": "official",
+      "source_tier_label": "官方一手源",
+      "source_tier_rank": 0,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 2.1,
+          "matched_keywords": [
+            "anthropic",
+            "github",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "Secret scanning adds Anthropic and Baseten detectors",
+      "title_en": "Secret scanning adds Anthropic and Baseten detectors",
+      "title_zh": "秘密扫描增加了 Anthropic 和 Baseten 探测器",
+      "title_bilingual": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors"
+    },
+    {
       "id": "5754e6057e38433cffe8bfb758cbfd1ceec0554f",
       "site_id": "bestblogs",
       "site_name": "BestBlogs",
@@ -6136,7 +6092,7 @@
       "url": "https://www.bestblogs.dev/en/newsletter/issue127",
       "published_at": null,
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.9,
       "ai_label": "ai_model",
@@ -6277,6 +6233,275 @@
       "title_bilingual": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter"
     },
     {
+      "id": "769a79133403ea2358446bb3c79ebfebb1964344",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "The QR code iPhone and Android feature most people probably overlook",
+      "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone",
+      "published_at": "2026-12-26T23:30:00Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.81,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "android",
+        "iphone"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.81,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 2.69,
+          "matched_keywords": [
+            "iphone",
+            "ar",
+            "android",
+            "iphone"
+          ],
+          "companies": [
+            "iphone"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone"
+      ],
+      "title_original": "The QR code iPhone and Android feature most people probably overlook",
+      "title_en": "The QR code iPhone and Android feature most people probably overlook",
+      "title_zh": "大多数人可能忽略的 iPhone 和 Android 二维码功能",
+      "title_bilingual": "大多数人可能忽略的 iPhone 和 Android 二维码功能 / The QR code iPhone and Android feature most people probably overlook"
+    },
+    {
+      "id": "aa4e603a6c5f6accd27923758c9f432832e9ea73",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "3 things to consider when buying a new Samsung phone",
+      "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying",
+      "published_at": "2026-12-26T22:30:00Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "samsung"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "consumer_hw",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.75,
+          "matched_keywords": [
+            "samsung",
+            "samsung"
+          ],
+          "companies": [
+            "samsung"
+          ]
+        }
+      ],
+      "companies": [
+        "samsung"
+      ],
+      "title_original": "3 things to consider when buying a new Samsung phone",
+      "title_en": "3 things to consider when buying a new Samsung phone",
+      "title_zh": "购买新三星手机时要考虑的 3 件事",
+      "title_bilingual": "购买新三星手机时要考虑的 3 件事 / 3 things to consider when buying a new Samsung phone"
+    },
+    {
+      "id": "a6f0cf6e752388635b3a7335023f3191cb5880b2",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "TechCrunch AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "published_at": "2026-12-26T21:30:32Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "tech_general",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "security_governance",
+      "direction_hits": [
+        {
+          "direction_id": "security_governance",
+          "score": 1.31,
+          "matched_keywords": [
+            "ai",
+            "soc"
+          ],
+          "companies": []
+        },
+        {
+          "direction_id": "semiconductor",
+          "score": 0.81,
+          "matched_keywords": [
+            "soc",
+            "co"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title_zh": "据报道，朝鲜的加密货币黑客攻击是由人工智能和社会工程提供支持的",
+      "title_bilingual": "据报道，朝鲜的加密货币黑客攻击是由人工智能和社会工程提供支持的 / North Korean crypto hacks are reportedly powered by AI and social engineering"
+    },
+    {
+      "id": "64ef69f49f39f203f597a080a4176362c7737c8a",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "The reason why your PlayStation 5 has so many firmware updates",
+      "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many",
+      "published_at": "2026-12-26T21:30:00Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "playstation"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "consumer_hw",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "The reason why your PlayStation 5 has so many firmware updates",
+      "title_en": "The reason why your PlayStation 5 has so many firmware updates",
+      "title_zh": "您的 PlayStation 5 有如此多固件更新的原因",
+      "title_bilingual": "您的 PlayStation 5 有如此多固件更新的原因 / The reason why your PlayStation 5 has so many firmware updates"
+    },
+    {
+      "id": "c530b030760f373ce15882f211f6bb7a46500bd4",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Hacker News front page",
+      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "url": "https://github.com/RavenscarAI/WholeChip",
+      "published_at": "2026-12-26T21:03:07Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.62,
+      "ai_label": "chip_semi",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai",
+        "chip",
+        "meta"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.62,
+      "tech_label": "chip_semi",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.75,
+          "matched_keywords": [
+            "github",
+            "meta"
+          ],
+          "companies": [
+            "meta"
+          ]
+        },
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.75,
+          "matched_keywords": [
+            "ar",
+            "meta"
+          ],
+          "companies": [
+            "meta"
+          ]
+        }
+      ],
+      "companies": [
+        "meta"
+      ],
+      "title_original": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "title_en": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "title_zh": "显示 HN：WholeChip – Swift Metal 4.1 FP8 训练 (2.1–2.4× MLX) 和 M6 探针",
+      "title_bilingual": "显示 HN：WholeChip – Swift Metal 4.1 FP8 训练 (2.1–2.4× MLX) 和 M6 探针 / Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes"
+    },
+    {
+      "id": "fcfded674668f369a33ccb0d521d189a1d249df1",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "The 5 coolest new iOS 27 features that came out in 2026",
+      "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026",
+      "published_at": "2026-12-26T20:30:00Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ios"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "The 5 coolest new iOS 27 features that came out in 2026",
+      "title_en": "The 5 coolest new iOS 27 features that came out in 2026",
+      "title_zh": "2026 年推出的 5 个最酷的 iOS 27 新功能",
+      "title_bilingual": "2026 年推出的 5 个最酷的 iOS 27 新功能 / The 5 coolest new iOS 27 features that came out in 2026"
+    },
+    {
       "id": "b75f1d4eb3ce00ff730c799fca33ec75c6759aef",
       "site_id": "curated_media",
       "site_name": "Curated Media",
@@ -6285,7 +6510,7 @@
       "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027",
       "published_at": "2026-12-26T20:15:00Z",
       "first_seen_at": "2026-12-26T20:24:14.075265Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -6327,7 +6552,7 @@
       "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
       "published_at": "2026-12-26T20:00:00Z",
       "first_seen_at": "2026-12-26T20:24:14.075265Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "chip_semi",
@@ -6395,7 +6620,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/KzV2w89IDiO6m6k09aJcsCeEn9g?from=from_copylink",
       "published_at": "2026-12-26T19:21:18.539497Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "summary": "每次 Agent 犯错，都要靠人翻记录、找原因、改提示词。能不能让它自己复盘，从一次次失败中总结经验，越用越聪明？这篇万字长文系统拆解了 Agent 自进化的 6 个层级，并用一个搜索出错的案例，完整演示了如何在不更换、不训练模型的情况下，让 Agent 自己分析错误、改进提示词，再用全新的任务验证效果。",
       "ai_is_related": true,
       "ai_score": 0.67,
@@ -6436,7 +6661,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/NPsKwLFXMiFVliktocGcDC7cnRe?from=from_copylink",
       "published_at": "2026-12-26T19:21:18.539497Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "summary": "同一个项目，明明已经新开了对话，为什么 Claude 还能记得你之前定下的规矩，甚至记得曾经踩过的坑？这背后藏着一套很有意思的机制，一起来了解下！",
       "ai_is_related": true,
       "ai_score": 0.7,
@@ -6469,7 +6694,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/SJ6jwUEN0iYfiVkzBnjc4mwonbe?from=from_copylink",
       "published_at": "2026-12-26T19:21:18.539497Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "summary": "AI 智能体只是想读一个文件，却要唤醒整台虚拟机，再让它空转几分钟。随着越来越多的 Agent 开始承担视频生成、3D 渲染等高算力任务，这笔隐形成本也会越来越高。正在开发 Agent 应用的朋友，可以看看作者这套方案，以及它在实际落地中还需要解决哪些难题。",
       "ai_is_related": true,
       "ai_score": 0.67,
@@ -6546,7 +6771,7 @@
       "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work",
       "published_at": "2026-12-26T19:10:36Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -6640,7 +6865,7 @@
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
       "published_at": "2026-12-26T18:25:12Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -6782,7 +7007,7 @@
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "published_at": "2026-12-26T17:35:31Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -6802,8 +7027,8 @@
       "companies": [],
       "title_original": "Proxmox VE flaw lets container console users run commands as root on the host",
       "title_en": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "title_zh": "Proxmox VE 缺陷允许容器控制台用户在主机上以 root 身份运行命令",
-      "title_bilingual": "Proxmox VE 缺陷允许容器控制台用户在主机上以 root 身份运行命令 / Proxmox VE flaw lets container console users run commands as root on the host"
+      "title_zh": "Proxmox VE 漏洞允许容器控制台用户以 root 身份在宿主机上运行命令",
+      "title_bilingual": "Proxmox VE 漏洞允许容器控制台用户以 root 身份在宿主机上运行命令 / Proxmox VE flaw lets container console users run commands as root on the host"
     },
     {
       "id": "1ec5803b0da6527e0d245db0e88d454eb2422552",
@@ -6846,7 +7071,7 @@
       "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
       "published_at": "2026-12-26T17:30:00Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "chip_semi",
@@ -6926,8 +7151,8 @@
       "companies": [],
       "title_original": "Ask HN: How are you hoping build a business in the AI era?",
       "title_en": "Ask HN: How are you hoping build a business in the AI era?",
-      "title_zh": "问 HN：您希望如何在人工智能时代开展业务？",
-      "title_bilingual": "问 HN：您希望如何在人工智能时代开展业务？ / Ask HN: How are you hoping build a business in the AI era?"
+      "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
+      "title_bilingual": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?"
     },
     {
       "id": "b7299faf4ae088801a01c35412a004dd91002e85",
@@ -6938,7 +7163,7 @@
       "url": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
       "published_at": "2026-12-26T17:00:00Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "dev_tool",
@@ -6971,7 +7196,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
       "published_at": "2026-12-26T16:49:38Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -7013,7 +7238,7 @@
       "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
       "published_at": "2026-12-26T16:30:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -7081,7 +7306,7 @@
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "published_at": "2026-12-26T16:19:19Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -7155,7 +7380,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
       "published_at": "2026-12-26T15:32:34Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -7187,7 +7412,7 @@
       "url": "https://www.tomshardware.com/pc-components/samsungs-32-inch-odyssey-g8-240hz-4k-qd-oled-gaming-monitor-is-a-ridiculous-38-percent-usd420-off-upgrade-your-monitor-to-the-premium-g80sh-oled-for-only-usd679-an-all-time-low-price",
       "published_at": "2026-12-26T15:30:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "consumer_hw",
@@ -7467,7 +7692,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51",
       "published_at": "2026-12-26T14:31:40Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -7499,7 +7724,7 @@
       "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
       "published_at": "2026-12-26T14:30:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -7556,7 +7781,7 @@
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
       "published_at": "2026-12-26T14:00:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.89,
       "ai_label": "ai_model",
@@ -7790,7 +8015,7 @@
       "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns",
       "published_at": "2026-12-26T13:36:24Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -7833,7 +8058,7 @@
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
       "published_at": "2026-12-26T13:30:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "chip_semi",
@@ -7931,7 +8156,7 @@
       "url": "https://namios.dev",
       "published_at": "2026-12-26T13:08:10Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -8005,7 +8230,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money",
       "published_at": "2026-12-26T12:17:06Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8122,7 +8347,7 @@
       "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo",
       "published_at": "2026-12-26T12:00:00Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "software_saas",
@@ -8214,7 +8439,7 @@
       "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half",
       "published_at": "2026-12-26T11:32:50Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8246,7 +8471,7 @@
       "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026",
       "published_at": "2026-12-26T11:16:24Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -8278,7 +8503,7 @@
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
       "published_at": "2026-12-26T10:30:00Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -8328,7 +8553,7 @@
       "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
       "published_at": "2026-12-26T10:19:36Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -8360,7 +8585,7 @@
       "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less",
       "published_at": "2026-12-26T09:48:43Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -8408,7 +8633,7 @@
       "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data",
       "published_at": "2026-12-26T09:34:32Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -8460,7 +8685,7 @@
       "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update",
       "published_at": "2026-12-26T09:34:13Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -8503,7 +8728,7 @@
       "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
       "published_at": "2026-12-26T08:12:33Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -8555,7 +8780,7 @@
       "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
       "published_at": "2026-12-26T08:00:06Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -8598,7 +8823,7 @@
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "published_at": "2026-12-26T06:21:09Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -8663,7 +8888,7 @@
       "url": "https://x.com/petergyang/status/2136690975393407070",
       "published_at": "2026-12-26T05:10:00Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.82,
       "ai_label": "ai_model",
@@ -8703,7 +8928,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
       "published_at": "2026-12-26T03:58:43Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8745,7 +8970,7 @@
       "url": "https://x.com/nikunj/status/2136654275124334762",
       "published_at": "2026-12-26T02:44:10Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "tech_general",
@@ -8833,7 +9058,7 @@
       "url": "https://x.com/petergyang/status/2136628100087882236",
       "published_at": "2026-12-26T01:00:10Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.85,
       "ai_label": "ai_model",
@@ -8876,7 +9101,7 @@
       "url": "https://x.com/adityaag/status/2136624967940997292",
       "published_at": "2026-12-26T00:47:43Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "tech_general",
@@ -8933,252 +9158,6 @@
       "title_bilingual": "薄型 NbP 导线在计算机芯片中的性能优于铜 / Thin NbP wires outperform copper in computer chips"
     },
     {
-      "id": "514acc977269ef8808e04141b8113df1696f314d",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "TechCrunch AI",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "published_at": "2026-12-25T23:25:29Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "tech_general",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "tech_general",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "2026 was the year AI pace-quitting became a thing",
-      "title_en": "2026 was the year AI pace-quitting became a thing",
-      "title_zh": "2026 年是人工智能放弃步伐成为流行的一年",
-      "title_bilingual": "2026 年是人工智能放弃步伐成为流行的一年 / 2026 was the year AI pace-quitting became a thing"
-    },
-    {
-      "id": "eff6235a3ccfb4a540bbb8e3459407f44ba3716b",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Hacker News front page",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "published_at": "2026-12-25T23:17:07Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T08:57:47.730998Z",
-      "ai_is_related": true,
-      "ai_score": 0.81,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "llm",
-        "llms"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.81,
-      "tech_label": "ai_model",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Evil Attractor States in LLMs",
-      "title_en": "Evil Attractor States in LLMs",
-      "title_zh": "LLM 中的邪恶吸引子状态",
-      "title_bilingual": "LLM 中的邪恶吸引子状态 / Evil Attractor States in LLMs"
-    },
-    {
-      "id": "4a7dfbeb4991df79a7ca365957804dd7103ac1ca",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · X · Peter Yang",
-      "title": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via cable to your laptop 2. Make sure it's unlocked 3. Paste the prompt below: https://t.co/DsGxTrtiVt",
-      "url": "https://x.com/petergyang/status/2136588060007833946",
-      "published_at": "2026-12-25T22:21:04Z",
-      "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
-      "ai_is_related": true,
-      "ai_score": 1.0,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "figure",
-        "gpt",
-        "iphone",
-        "llm",
-        "prompt"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 1.0,
-      "tech_label": "ai_model",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "ai_models_apps",
-      "direction_hits": [
-        {
-          "direction_id": "ai_models_apps",
-          "score": 1.38,
-          "matched_keywords": [
-            "gpt",
-            "llm"
-          ],
-          "companies": []
-        },
-        {
-          "direction_id": "ai_terminal",
-          "score": 0.75,
-          "matched_keywords": [
-            "iphone",
-            "iphone"
-          ],
-          "companies": [
-            "iphone"
-          ]
-        },
-        {
-          "direction_id": "robotics",
-          "score": 0.75,
-          "matched_keywords": [
-            "figure",
-            "figure"
-          ],
-          "companies": [
-            "figure"
-          ]
-        }
-      ],
-      "companies": [
-        "iphone",
-        "figure"
-      ],
-      "title_original": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via cable to your laptop 2. Make sure it's unlocked 3. Paste the prompt below: https://t.co/DsGxTrtiVt",
-      "title_en": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via cable to your laptop 2. Make sure it's unlocked 3. Paste the prompt below: https://t.co/DsGxTrtiVt",
-      "title_zh": null,
-      "title_bilingual": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via cable to your laptop 2. Make sure it's unlocked 3. Paste the prompt below: https://t.co/DsGxTrtiVt"
-    },
-    {
-      "id": "b9673aceb1ad6067241aa746c8d2376ba7f898d5",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Hacker News front page",
-      "title": "/visualize (open-source skill to visualize anything)",
-      "url": "https://aaryan1524.github.io/Visualize",
-      "published_at": "2026-12-25T21:11:10Z",
-      "first_seen_at": "2026-12-25T23:09:50.227877Z",
-      "last_seen_at": "2026-12-25T23:09:50.227877Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "dev_tool",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "open-source"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "dev_tool",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "/visualize (open-source skill to visualize anything)",
-      "title_en": "/visualize (open-source skill to visualize anything)",
-      "title_zh": "/visualize（可视化任何东西的开源技能）",
-      "title_bilingual": "/visualize（可视化任何东西的开源技能） / /visualize (open-source skill to visualize anything)"
-    },
-    {
-      "id": "c777fbc08fcc578d50475adaf07612ba7a02f7f2",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · X · Guillermo Rauch",
-      "title": "Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Francisco. And by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK",
-      "url": "https://x.com/rauchg/status/2136559869088117084",
-      "published_at": "2026-12-25T20:29:02Z",
-      "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
-      "ai_is_related": true,
-      "ai_score": 0.88,
-      "ai_label": "tech_general",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "self-driving"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.88,
-      "tech_label": "tech_general",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Francisco. And by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK",
-      "title_en": "Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Francisco. And by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK",
-      "title_zh": null,
-      "title_bilingual": "Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Francisco. And by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK"
-    },
-    {
-      "id": "c11bb2d579b20f2dd9b06d47f96ac2226abcd654",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Hacker News front page",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "published_at": "2026-12-25T20:26:59Z",
-      "first_seen_at": "2026-12-25T23:09:50.227877Z",
-      "last_seen_at": "2026-12-26T08:57:47.730998Z",
-      "ai_is_related": true,
-      "ai_score": 0.65,
-      "ai_label": "dev_tool",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai",
-        "linux",
-        "macos",
-        "windows"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.65,
-      "tech_label": "dev_tool",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 1.62,
-          "matched_keywords": [
-            "mac",
-            "windows"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "title_en": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "title_zh": "Daedlock/hyperbox：超高速电子邮件客户端。支持 Linux、macOS 和 Windows",
-      "title_bilingual": "Daedlock/hyperbox：超高速电子邮件客户端。支持 Linux、macOS 和 Windows / Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
-    },
-    {
       "id": "6abadcf7e3e592a96b7b08a33753c3edf78d5324",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -9187,7 +9166,7 @@
       "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru",
       "published_at": "2026-12-26T11:00:00Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "consumer_hw",
@@ -9229,7 +9208,7 @@
       "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk",
       "published_at": "2026-12-26T10:01:14Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.72,
       "ai_label": "ai_model",
@@ -9269,7 +9248,7 @@
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
       "published_at": "2026-12-26T05:10:47Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "ai_product",
@@ -9307,6 +9286,237 @@
       "title_bilingual": "引用肖尔托·道格拉斯（Sholto Douglas），《人类》 / Quoting Sholto Douglas, Anthropic"
     },
     {
+      "id": "98467591bf811c59fed3c1d4353f96979ac52ac1",
+      "site_id": "newsnow",
+      "site_name": "NewsNow",
+      "source": "juejin",
+      "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+      "url": "https://juejin.cn/post/7722734622572003362",
+      "published_at": "2026-12-26T23:36:42.793000Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.65,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "claude"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.65,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+      "title_en": null,
+      "title_zh": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+      "title_bilingual": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测"
+    },
+    {
+      "id": "6e8a0aa04c1045026f45024c171d4dfc734546ef",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Android Police",
+      "title": "I let Gemini recap my 2026 from my Google apps, and it knew more than I did",
+      "url": "https://www.androidpolice.com/forget-spotify-wrapped-gemini-build-2026-recap",
+      "published_at": "2026-12-26T22:00:10Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.73,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "android",
+        "gemini"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.73,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.9,
+          "matched_keywords": [
+            "gemini",
+            "google",
+            "gemini"
+          ],
+          "companies": [
+            "google",
+            "gemini"
+          ]
+        }
+      ],
+      "companies": [
+        "google",
+        "gemini"
+      ],
+      "title_original": "I let Gemini recap my 2026 from my Google apps, and it knew more than I did",
+      "title_en": "I let Gemini recap my 2026 from my Google apps, and it knew more than I did",
+      "title_zh": "我让 Gemini 通过我的 Google 应用回顾了我的 2026 年，它比我知道的更多",
+      "title_bilingual": "我让 Gemini 通过我的 Google 应用回顾了我的 2026 年，它比我知道的更多 / I let Gemini recap my 2026 from my Google apps, and it knew more than I did"
+    },
+    {
+      "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "news.ycombinator.com",
+      "title": "Ask HN: 你希望如何在人工智能时代创业？",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "published_at": "2026-12-26T20:47:43.093000Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "人工智能"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.7,
+      "tech_label": "tech_general",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Ask HN: 你希望如何在人工智能时代创业？",
+      "title_en": null,
+      "title_zh": "Ask HN: 你希望如何在人工智能时代创业？",
+      "title_bilingual": "Ask HN: 你希望如何在人工智能时代创业？"
+    },
+    {
+      "id": "cdbc512869d84e4de26237dbb6175624cd052433",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Android Police",
+      "title": "Google Search edits photos now, so I tested it against Photos and Gemini",
+      "url": "https://www.androidpolice.com/google-search-edits-photos-now-so-i-tested-it-against-google-photos-and-gemini",
+      "published_at": "2026-12-26T20:15:10Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.76,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "android",
+        "gemini"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.76,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 1.0,
+          "matched_keywords": [
+            "ar",
+            "android"
+          ],
+          "companies": []
+        },
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.9,
+          "matched_keywords": [
+            "gemini",
+            "google",
+            "gemini"
+          ],
+          "companies": [
+            "google",
+            "gemini"
+          ]
+        }
+      ],
+      "companies": [
+        "google",
+        "gemini"
+      ],
+      "title_original": "Google Search edits photos now, so I tested it against Photos and Gemini",
+      "title_en": "Google Search edits photos now, so I tested it against Photos and Gemini",
+      "title_zh": "Google 搜索现在可以编辑照片，因此我针对“照片”和“Gemini”进行了测试",
+      "title_bilingual": "Google 搜索现在可以编辑照片，因此我针对“照片”和“Gemini”进行了测试 / Google Search edits photos now, so I tested it against Photos and Gemini"
+    },
+    {
+      "id": "dd08fbb69030dfb3f4db7027de2c65733c9cbd77",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Slashdot",
+      "title": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+      "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+      "published_at": "2026-12-26T19:49:00Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.75,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "openai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.75,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 2.44,
+          "matched_keywords": [
+            "agent",
+            "openai",
+            "openai"
+          ],
+          "companies": [
+            "openai"
+          ]
+        },
+        {
+          "direction_id": "ai_terminal",
+          "score": 1.44,
+          "matched_keywords": [
+            "ar",
+            "agent"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [
+        "openai"
+      ],
+      "title_original": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+      "title_en": "Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+      "title_zh": "实验性人工智能代理的 OpenAI 婚礼公布了奇怪的细节",
+      "title_bilingual": "实验性人工智能代理的 OpenAI 婚礼公布了奇怪的细节 / Bizarre Details Released for OpenAI Wedding of Experimental AI Agents"
+    },
+    {
       "id": "381d53549938d7700772810c12661f9f2f85b683",
       "site_id": "newsnow",
       "site_name": "NewsNow",
@@ -9315,7 +9525,7 @@
       "url": "https://sspai.com/post/120623",
       "published_at": "2026-12-26T19:07:06.179000Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.71,
       "ai_label": "consumer_hw",
@@ -9364,7 +9574,7 @@
       "url": "https://www.androidpolice.com/claude-duet-wrong-use-60-hours-what-not-to-do",
       "published_at": "2026-12-26T18:45:10Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -9397,7 +9607,7 @@
       "url": "https://galaxy.ansible.com",
       "published_at": "2026-12-26T17:42:35Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "consumer_hw",
@@ -9430,7 +9640,7 @@
       "url": "https://github.com/CyberTofue/Superintelligence-1",
       "published_at": "2026-12-26T16:47:50.447000Z",
       "first_seen_at": "2026-12-26T19:21:18.539497Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -9520,7 +9730,7 @@
       "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "published_at": "2026-12-26T16:32:15.806000Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -9591,7 +9801,7 @@
       "url": "https://www.techmeme.com/261226/p7",
       "published_at": "2026-12-26T15:55:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.8,
       "ai_label": "ai_model",
@@ -9708,7 +9918,7 @@
       "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
       "published_at": "2026-12-26T15:25:39Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -9819,7 +10029,7 @@
       "url": "https://www.techradar.com/seasonal-sales/the-25-best-after-christmas-sales-including-macbook-neo-lg-oled-tv-dell-xps-13-galaxy-s26-ultra-sony-headphones-and-more",
       "published_at": "2026-12-26T15:00:05Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "consumer_hw",
@@ -9914,7 +10124,7 @@
       "url": "https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude",
       "published_at": "2026-12-26T14:30:10Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -9947,7 +10157,7 @@
       "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
       "published_at": "2026-12-26T14:30:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -9996,7 +10206,7 @@
       "url": "https://www.producthunt.com/products/figma",
       "published_at": "2026-12-26T14:07:09.795000Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -10028,7 +10238,7 @@
       "url": "https://www.producthunt.com/products/openai",
       "published_at": "2026-12-26T14:07:09.795000Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -10084,7 +10294,7 @@
       "url": "https://www.producthunt.com/products/google-flow",
       "published_at": "2026-12-26T14:07:09.795000Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -10128,7 +10338,7 @@
       "url": "https://www.producthunt.com/products/pixel-icons-2",
       "published_at": "2026-12-26T14:07:09.795000Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "consumer_hw",
@@ -10160,7 +10370,7 @@
       "url": "https://www.techradar.com/tech/elon-musks-2026-report-card-spacex-and-starlink-take-off-but-tesla-gets-a-c-amid-an-uncertain-future",
       "published_at": "2026-12-26T14:00:00Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "tech_general",
@@ -10220,7 +10430,7 @@
       "url": "https://www.androidpolice.com/do-you-need-an-ai-agent",
       "published_at": "2026-12-26T13:45:10Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -10265,7 +10475,7 @@
       "url": "https://github.com/anthropics/claude-code-action",
       "published_at": "2026-12-26T13:43:53.680000Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -10389,7 +10599,7 @@
       "url": "https://www.androidpolice.com/my-next-phone-is-going-to-be-a-samsung-galaxy-ultra-just-because-of-this-single-feature",
       "published_at": "2026-12-26T13:00:10Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "software_saas",
@@ -10496,7 +10706,7 @@
       "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
       "published_at": "2026-12-26T10:46:18Z",
       "first_seen_at": "2026-12-26T16:36:47.120010Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -10584,7 +10794,7 @@
       "url": "https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription",
       "published_at": "2026-12-26T10:00:00Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.8,
       "ai_label": "ai_model",
@@ -10675,7 +10885,7 @@
       "url": "https://www.macrumors.com/2026/12/26/how-to-collect-christmas-photos-from-iphone-and-android-users",
       "published_at": "2026-12-26T09:00:13Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "software_saas",
@@ -10724,7 +10934,7 @@
       "url": "https://juejin.cn/post/7722541376538165291",
       "published_at": "2026-12-26T08:34:36.314000Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -10764,7 +10974,7 @@
       "url": "https://news.ycombinator.com/item?id=51058031",
       "published_at": "2026-12-26T06:21:09Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_model",
@@ -10829,7 +11039,7 @@
       "url": "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless",
       "published_at": "2026-12-26T03:00:00Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_product",
@@ -10959,7 +11169,7 @@
       "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
       "published_at": "2026-12-26T01:55:21Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -11059,7 +11269,7 @@
       "url": "https://ytimesy.com/blog/bash-only",
       "published_at": "2026-12-26T00:25:10Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -11089,7 +11299,7 @@
       "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
       "published_at": "2026-12-26T00:24:43Z",
       "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.83,
       "ai_label": "ai_product",
@@ -11145,64 +11355,56 @@
       "title_bilingual": "Anthropic 的新人工智能研究数据与 OpenAI 和谷歌的数据非常相似 / Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's"
     },
     {
-      "id": "9fb2b86b88e0a56f766171eec4e5f53acdab1a2a",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "hackernews",
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://news.ycombinator.com/item?id=51054983",
-      "published_at": "2026-12-25T23:17:07Z",
-      "first_seen_at": "2026-12-26T08:57:47.730998Z",
-      "last_seen_at": "2026-12-26T08:57:47.730998Z",
+      "id": "b241ac283ed52c01d03e7b3464ba246bd70a7ad3",
+      "site_id": "sector_sources",
+      "site_name": "Sector Sources",
+      "source": "IT Home",
+      "title": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+      "url": "https://www.ithome.com/1/048/001.htm",
+      "published_at": "2026-12-26T23:26:19Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
-      "ai_score": 0.68,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "llm",
-        "llms"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.68,
-      "tech_label": "ai_model",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Evil Attractor States in LLMs",
-      "title_en": "Evil Attractor States in LLMs",
-      "title_zh": "LLM中的邪恶吸引子状态",
-      "title_bilingual": "LLM中的邪恶吸引子状态 / Evil Attractor States in LLMs"
-    },
-    {
-      "id": "e2b03ff6ea3170deb4d714db7a78f41d045ff05e",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "twitter.com",
-      "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "published_at": "2026-12-25T23:11:31.960000Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T14:04:25.794313Z",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "ai_product",
+      "ai_score": 0.6,
+      "ai_label": "software_saas",
       "ai_relevance_reason": "matched_strong_tech_signal",
       "ai_signals": [
         "anthropic"
       ],
       "ai_noise": [],
       "tech_is_related": true,
-      "tech_score": 0.7,
-      "tech_label": "ai_product",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "ai_models_apps",
+      "tech_score": 0.6,
+      "tech_label": "software_saas",
+      "source_tier": "other",
+      "source_tier_label": "其他来源",
+      "source_tier_rank": 9,
+      "direction": "autonomous_hardware",
       "direction_hits": [
+        {
+          "direction_id": "autonomous_hardware",
+          "score": 0.9,
+          "matched_keywords": [
+            "地平线",
+            "华为"
+          ],
+          "companies": [
+            "地平线",
+            "华为"
+          ]
+        },
+        {
+          "direction_id": "autonomous_vehicle",
+          "score": 0.9,
+          "matched_keywords": [
+            "华为",
+            "地平线",
+            "华为"
+          ],
+          "companies": [
+            "地平线",
+            "华为"
+          ]
+        },
         {
           "direction_id": "ai_models_apps",
           "score": 0.75,
@@ -11213,143 +11415,74 @@
           "companies": [
             "anthropic"
           ]
-        }
-      ],
-      "companies": [
-        "anthropic"
-      ],
-      "title_original": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
-      "title_en": null,
-      "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
-      "title_bilingual": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执"
-    },
-    {
-      "id": "2dc408db9025766ab99c30e9c102b5efdd1daecb",
-      "site_id": "buzzing",
-      "site_name": "Buzzing",
-      "source": "www.cbsnews.com",
-      "title": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
-      "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
-      "published_at": "2026-12-25T21:51:32.669000Z",
-      "first_seen_at": "2026-12-25T23:09:50.227877Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "tech_general",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "人工智能"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.7,
-      "tech_label": "tech_general",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
-      "title_en": null,
-      "title_zh": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
-      "title_bilingual": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News"
-    },
-    {
-      "id": "0745b3246bb663ce37e755c7dfe56a988c8cb78a",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Mac Rumors",
-      "title": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
-      "url": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage",
-      "published_at": "2026-12-25T21:00:12Z",
-      "first_seen_at": "2026-12-25T23:09:50.227877Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
-      "ai_is_related": true,
-      "ai_score": 0.73,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "cloud",
-        "iphone"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.73,
-      "tech_label": "software_saas",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.52,
-          "matched_keywords": [
-            "iphone",
-            "mac",
-            "ar",
-            "iphone"
-          ],
-          "companies": [
-            "iphone"
-          ]
-        }
-      ],
-      "companies": [
-        "iphone"
-      ],
-      "title_original": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
-      "title_en": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
-      "title_zh": "有新 iPhone 了吗？如何获取免费的临时 iCloud 存储空间",
-      "title_bilingual": "有新 iPhone 了吗？如何获取免费的临时 iCloud 存储空间 / Got a New iPhone? How to Get Free Temporary iCloud Storage"
-    },
-    {
-      "id": "a27e8eeb4b244fa68b31e4fedcd8cfa33b9c484a",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "sspai",
-      "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-      "url": "https://sspai.com/post/121233",
-      "published_at": "2026-12-25T20:31:45.921000Z",
-      "first_seen_at": "2026-12-25T20:28:54.388845Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
-      "ai_is_related": true,
-      "ai_score": 0.68,
-      "ai_label": "consumer_hw",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "iphone"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.68,
-      "tech_label": "consumer_hw",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "ai_terminal",
-      "direction_hits": [
+        },
         {
           "direction_id": "ai_terminal",
           "score": 0.75,
           "matched_keywords": [
-            "iphone",
-            "iphone"
+            "鸿蒙",
+            "华为"
           ],
           "companies": [
-            "iphone"
+            "华为"
           ]
         }
       ],
       "companies": [
-        "iphone"
+        "anthropic",
+        "地平线",
+        "华为"
       ],
-      "title_original": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+      "title_original": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
       "title_en": null,
-      "title_zh": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-      "title_bilingual": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据"
+      "title_zh": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
+      "title_bilingual": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”..."
+    },
+    {
+      "id": "92d5c98dbfd73559ace6b3fff31fdd01e989028d",
+      "site_id": "sector_sources",
+      "site_name": "Sector Sources",
+      "source": "IT Home",
+      "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "url": "https://www.ithome.com/1/047/995.htm",
+      "published_at": "2026-12-26T23:00:28Z",
+      "first_seen_at": "2026-12-26T23:56:56.981688Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
+      "ai_is_related": true,
+      "ai_score": 0.6,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "deepseek"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.6,
+      "tech_label": "ai_model",
+      "source_tier": "other",
+      "source_tier_label": "其他来源",
+      "source_tier_rank": 9,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.75,
+          "matched_keywords": [
+            "deepseek",
+            "deepseek"
+          ],
+          "companies": [
+            "deepseek"
+          ]
+        }
+      ],
+      "companies": [
+        "deepseek"
+      ],
+      "title_original": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "title_en": null,
+      "title_zh": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "title_bilingual": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能"
     },
     {
       "id": "49218ef230cfa352c95b418c600b923e7ea15b4c",
@@ -11360,7 +11493,7 @@
       "url": "https://www.ithome.com/1/047/976.htm",
       "published_at": "2026-12-26T12:46:16Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_product",
@@ -11412,7 +11545,7 @@
       "url": "https://www.ithome.com/1/047/975.htm",
       "published_at": "2026-12-26T12:35:39Z",
       "first_seen_at": "2026-12-26T14:04:25.794313Z",
-      "last_seen_at": "2026-12-26T20:24:14.075265Z",
+      "last_seen_at": "2026-12-26T23:56:56.981688Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "robotics",
@@ -11814,323 +11947,6 @@
       "title_en": null,
       "title_zh": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
       "title_bilingual": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞"
-    },
-    {
-      "id": "09ee86fa4dffc31062ab8ac855fb715958f2c90a",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
-      "url": "https://www.ithome.com/1/047/776.htm",
-      "published_at": "2026-12-25T23:54:37Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "chip_semi",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "芯片"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "chip_semi",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "semiconductor",
-      "direction_hits": [
-        {
-          "direction_id": "semiconductor",
-          "score": 0.75,
-          "matched_keywords": [
-            "芯片",
-            "co"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
-      "title_en": null,
-      "title_zh": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼",
-      "title_bilingual": "“全球最大、最快商用 AI 芯片”陷入寿命争议，Cerebras 遭投资者集体诉讼"
-    },
-    {
-      "id": "b7968154423d976f11a417e5cc71ebd9c4a3640a",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
-      "url": "https://www.ithome.com/1/047/775.htm",
-      "published_at": "2026-12-25T23:45:18Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.72,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "代码",
-        "开源",
-        "智能体",
-        "英伟达"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.72,
-      "tech_label": "ai_model",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "semiconductor",
-      "direction_hits": [
-        {
-          "direction_id": "semiconductor",
-          "score": 1.5,
-          "matched_keywords": [
-            "co",
-            "3d",
-            "英伟达"
-          ],
-          "companies": [
-            "英伟达"
-          ]
-        },
-        {
-          "direction_id": "compute_dc",
-          "score": 0.75,
-          "matched_keywords": [
-            "英伟达"
-          ],
-          "companies": [
-            "英伟达"
-          ]
-        },
-        {
-          "direction_id": "autonomous_hardware",
-          "score": 0.75,
-          "matched_keywords": [
-            "英伟达"
-          ],
-          "companies": [
-            "英伟达"
-          ]
-        }
-      ],
-      "companies": [
-        "英伟达"
-      ],
-      "title_original": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
-      "title_en": null,
-      "title_zh": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
-      "title_bilingual": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景"
-    },
-    {
-      "id": "9c921c47f8b9599d3c2b9fe653f68283c4dc237e",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
-      "url": "https://www.ithome.com/1/047/773.htm",
-      "published_at": "2026-12-25T23:28:10Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "consumer_hw",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "iphone"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "consumer_hw",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.55,
-          "matched_keywords": [
-            "iphone",
-            "小米",
-            "iphone",
-            "苹果",
-            "小米"
-          ],
-          "companies": [
-            "iphone",
-            "苹果",
-            "小米"
-          ]
-        },
-        {
-          "direction_id": "robotics",
-          "score": 0.75,
-          "matched_keywords": [
-            "小米",
-            "小米"
-          ],
-          "companies": [
-            "小米"
-          ]
-        }
-      ],
-      "companies": [
-        "iphone",
-        "苹果",
-        "小米"
-      ],
-      "title_original": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
-      "title_en": null,
-      "title_zh": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
-      "title_bilingual": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑..."
-    },
-    {
-      "id": "6c4e62377d6f864bd25d3babea29e0a222a5a33b",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
-      "url": "https://www.ithome.com/1/047/771.htm",
-      "published_at": "2026-12-25T23:24:27Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "ai_product",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "ai",
-        "openai"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "ai_product",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_models_apps",
-      "direction_hits": [
-        {
-          "direction_id": "ai_models_apps",
-          "score": 0.75,
-          "matched_keywords": [
-            "openai",
-            "openai"
-          ],
-          "companies": [
-            "openai"
-          ]
-        }
-      ],
-      "companies": [
-        "openai"
-      ],
-      "title_original": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
-      "title_en": null,
-      "title_zh": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地",
-      "title_bilingual": "OpenAI AI 额度二次重置最迟北京时间明日 8 时落地"
-    },
-    {
-      "id": "25563a091f4f191cb0bc71ef9cfaadf4f3201364",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
-      "url": "https://www.ithome.com/1/047/770.htm",
-      "published_at": "2026-12-25T23:20:57Z",
-      "first_seen_at": "2026-12-26T01:01:44.449012Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "robotics",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "humanoid",
-        "人形",
-        "机器人"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.7,
-      "tech_label": "robotics",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "robotics",
-      "direction_hits": [
-        {
-          "direction_id": "robotics",
-          "score": 1.62,
-          "matched_keywords": [
-            "humanoid",
-            "人形"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
-      "title_en": null,
-      "title_zh": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
-      "title_bilingual": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”"
-    },
-    {
-      "id": "8ecbed0036dc5da57d173cd59ed5c7787eaed249",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
-      "url": "https://www.ithome.com/1/047/765.htm",
-      "published_at": "2026-12-25T22:46:04Z",
-      "first_seen_at": "2026-12-25T23:09:50.227877Z",
-      "last_seen_at": "2026-12-26T01:01:44.449012Z",
-      "ai_is_related": true,
-      "ai_score": 0.6,
-      "ai_label": "consumer_hw",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "galaxy"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.6,
-      "tech_label": "consumer_hw",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.25,
-          "matched_keywords": [
-            "galaxy",
-            "三星",
-            "三星"
-          ],
-          "companies": [
-            "三星"
-          ]
-        }
-      ],
-      "companies": [
-        "三星"
-      ],
-      "title_original": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
-      "title_en": null,
-      "title_zh": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池",
-      "title_bilingual": "三星 Galaxy Fit4 健康手环渲染图再曝：1.7 英寸屏幕、237mAh 电池"
     }
   ],
   "all_mode_data_url": "data/latest-24h-all.json",
