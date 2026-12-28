@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-27T22:36:26.367289Z",
+  "generated_at": "2026-12-28T00:52:12.070273Z",
   "window_hours": 24,
-  "total_items": 157,
-  "total_items_ai_raw": 183,
-  "total_items_raw": 820,
-  "total_items_all_mode": 300,
+  "total_items": 158,
+  "total_items_ai_raw": 184,
+  "total_items_raw": 832,
+  "total_items_all_mode": 303,
   "topic_filter": "tech_broad_scoring_v1_0",
   "ai_relevance_threshold": 0.65,
   "tech_relevance_mode": "broad",
-  "archive_total": 25669,
+  "archive_total": 25577,
   "site_count": 17,
-  "source_count": 40,
+  "source_count": 38,
   "site_stats": [
     {
       "site_id": "curated_media",
       "site_name": "Curated Media",
-      "count": 72,
-      "raw_count": 131
+      "count": 76,
+      "raw_count": 137
     },
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
-      "count": 24,
-      "raw_count": 225
+      "count": 25,
+      "raw_count": 227
     },
     {
       "site_id": "newsnow",
       "site_name": "NewsNow",
-      "count": 19,
-      "raw_count": 121
+      "count": 18,
+      "raw_count": 123
     },
     {
       "site_id": "sector_sources",
       "site_name": "Sector Sources",
-      "count": 16,
-      "raw_count": 123
-    },
-    {
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "count": 8,
-      "raw_count": 11
+      "count": 13,
+      "raw_count": 130
     },
     {
       "site_id": "buzzing",
       "site_name": "Buzzing",
-      "count": 6,
-      "raw_count": 123
+      "count": 7,
+      "raw_count": 122
+    },
+    {
+      "site_id": "followbuilders",
+      "site_name": "Follow Builders",
+      "count": 5,
+      "raw_count": 7
     },
     {
       "site_id": "opmlrss",
@@ -57,20 +57,20 @@
     {
       "site_id": "zeli",
       "site_name": "Zeli",
+      "count": 4,
+      "raw_count": 64
+    },
+    {
+      "site_id": "hackernews",
+      "site_name": "Hacker News",
       "count": 3,
-      "raw_count": 66
+      "raw_count": 4
     },
     {
       "site_id": "waytoagi",
       "site_name": "WaytoAGI",
       "count": 2,
       "raw_count": 6
-    },
-    {
-      "site_id": "hackernews",
-      "site_name": "Hacker News",
-      "count": 2,
-      "raw_count": 2
     },
     {
       "site_id": "official_ai",
@@ -129,7 +129,7 @@
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "published_at": "2026-12-27T14:50:31Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.98,
       "ai_label": "ai_model",
@@ -171,6 +171,210 @@
       "title_bilingual": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini"
     },
     {
+      "id": "938c045e47edf94ab678366e2917f5b9ece9190f",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+      "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone",
+      "published_at": "2026-12-28T00:30:00Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.81,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ios",
+        "iphone"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.81,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 2.31,
+          "matched_keywords": [
+            "iphone",
+            "ios",
+            "iphone"
+          ],
+          "companies": [
+            "iphone"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone"
+      ],
+      "title_original": "5 creative ways to use iOS Shortcuts on your iPhone",
+      "title_en": "5 creative ways to use iOS Shortcuts on your iPhone",
+      "title_zh": null,
+      "title_bilingual": "5 creative ways to use iOS Shortcuts on your iPhone"
+    },
+    {
+      "id": "1db0bb55c9895c9629ef676015d927268fcbf685",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+      "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind",
+      "published_at": "2026-12-28T00:00:00Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.75,
+          "matched_keywords": [
+            "ar",
+            "apple"
+          ],
+          "companies": [
+            "apple"
+          ]
+        }
+      ],
+      "companies": [
+        "apple"
+      ],
+      "title_original": "Your Apple AirPods can warn you when you leave them behind – here's how",
+      "title_en": "Your Apple AirPods can warn you when you leave them behind – here's how",
+      "title_zh": null,
+      "title_bilingual": "Your Apple AirPods can warn you when you leave them behind – here's how"
+    },
+    {
+      "id": "234f2d60ab9120066c8eb5c7da6b97b1f6acdd1e",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Bloomberg Tech",
+      "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027",
+      "published_at": "2026-12-27T23:44:26Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "tech_general",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+      "title_en": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+      "title_zh": null,
+      "title_bilingual": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027"
+    },
+    {
+      "id": "43b053bedaa928ebb132ea0ab041a81a585ec1db",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Tom's Hardware",
+      "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+      "published_at": "2026-12-27T23:20:28Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "ai_label": "chip_semi",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai",
+        "chip"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.59,
+      "tech_label": "chip_semi",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+      "title_en": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+      "title_zh": null,
+      "title_bilingual": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III"
+    },
+    {
+      "id": "c5b8b8122ba30e43e05b3a0490474761c4befc24",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "4 cool ways to use your Android phone with your Googlebook laptop",
+      "url": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop",
+      "published_at": "2026-12-27T23:00:00Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "android"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.75,
+          "matched_keywords": [
+            "google"
+          ],
+          "companies": [
+            "google"
+          ]
+        }
+      ],
+      "companies": [
+        "google"
+      ],
+      "title_original": "4 cool ways to use your Android phone with your Googlebook laptop",
+      "title_en": "4 cool ways to use your Android phone with your Googlebook laptop",
+      "title_zh": null,
+      "title_bilingual": "4 cool ways to use your Android phone with your Googlebook laptop"
+    },
+    {
       "id": "6068067b679186e548b24cc73a68f6558008bc3a",
       "site_id": "curated_media",
       "site_name": "Curated Media",
@@ -179,7 +383,7 @@
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
       "published_at": "2026-12-27T22:15:00Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "chip_semi",
@@ -212,7 +416,7 @@
       "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026",
       "published_at": "2026-12-27T21:30:22Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -244,7 +448,7 @@
       "url": "https://www.engadget.com/2354118/how-to-format-usb-drive-macbook",
       "published_at": "2026-12-27T21:30:00Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "consumer_hw",
@@ -286,7 +490,7 @@
       "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
       "published_at": "2026-12-27T21:24:28Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -318,7 +522,7 @@
       "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027",
       "published_at": "2026-12-27T21:15:00Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "consumer_hw",
@@ -388,6 +592,48 @@
       "title_bilingual": "如何通过在任意位置滑动来访问 Galaxy 手机通知 / How to access your Galaxy phone notifications by swiping anywhere"
     },
     {
+      "id": "9c2cdf9170fc3337adab3d1acc8b630bd6fec01a",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Bloomberg Tech",
+      "title": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+      "published_at": "2026-12-27T19:46:03Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "tech_general",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "security_governance",
+      "direction_hits": [
+        {
+          "direction_id": "security_governance",
+          "score": 1.44,
+          "matched_keywords": [
+            "ai",
+            "cyber"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+      "title_en": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+      "title_zh": null,
+      "title_bilingual": "France’s Mistral AI Says It Was Hit by Cyberattack in November"
+    },
+    {
       "id": "26e1e0986d22a44f5eea499fcb71deee55b70c98",
       "site_id": "curated_media",
       "site_name": "Curated Media",
@@ -438,7 +684,7 @@
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
       "published_at": "2026-12-27T19:32:22Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -488,7 +734,7 @@
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "published_at": "2026-12-27T19:28:49Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -628,7 +874,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
       "published_at": "2026-12-27T18:46:34Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -712,7 +958,7 @@
       "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
       "published_at": "2026-12-27T18:35:03Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -827,7 +1073,7 @@
       "url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
       "published_at": "2026-12-27T17:58:07Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -869,7 +1115,7 @@
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
       "published_at": "2026-12-27T17:10:13Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -911,7 +1157,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/Ich1wOyjCifhtvk3WX7cG0Pxn1b?from=from_copylink",
       "published_at": "2026-12-27T17:04:11.468179Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "summary": "让 AI 连续干了几个小时的活，结果一次上下文压缩，它又把你早就否决的方案提了出来。为什么 AI 会忘记关键信息，甚至意识不到自己忘了什么？比起让 AI 记住一切，如何让它找回遗忘的信息，或许更值得关注。",
       "ai_is_related": true,
       "ai_score": 0.73,
@@ -957,7 +1203,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/OGNywyKrIiduoDkymH0c4yfZnmc?from=from_copylink",
       "published_at": "2026-12-27T17:04:11.468179Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "summary": "同一个 AI 应用里，日常闲聊、写代码、分析复杂数据，都用最贵的模型来处理，多少有点浪费。那能不能让 AI 自己判断，每个任务该交给哪个模型？这篇文章系统拆解了 5 种模型路由策略，正在开发 AI 应用，或被高昂调用成本困扰的朋友，可以看看如何在回答质量、响应速度和使用成本之间找到平衡。",
       "ai_is_related": true,
       "ai_score": 0.73,
@@ -1039,7 +1285,7 @@
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
       "published_at": "2026-12-27T17:00:00Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1081,7 +1327,7 @@
       "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked",
       "published_at": "2026-12-27T16:58:30Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1113,7 +1359,7 @@
       "url": "http://chunkofcoal.com/posts/gpu-json",
       "published_at": "2026-12-27T16:51:00Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "chip_semi",
@@ -1187,7 +1433,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
       "published_at": "2026-12-27T16:40:59Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1229,7 +1475,7 @@
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
       "published_at": "2026-12-27T16:21:19Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1375,7 +1621,7 @@
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
       "published_at": "2026-12-27T16:05:00Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1487,7 +1733,7 @@
       "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
       "published_at": "2026-12-27T16:00:00Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "consumer_hw",
@@ -1650,7 +1896,7 @@
       "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont",
       "published_at": "2026-12-27T15:09:44Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -1823,7 +2069,7 @@
       "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
       "published_at": "2026-12-27T14:28:00Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T19:35:15.845012Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -1908,7 +2154,7 @@
       "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
       "published_at": "2026-12-27T14:19:17Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "ai_model",
@@ -2134,7 +2380,7 @@
       "url": "https://tinyapps.org",
       "published_at": "2026-12-27T13:45:12Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -2251,7 +2497,7 @@
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "published_at": "2026-12-27T13:29:24Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.9,
       "ai_label": "chip_semi",
@@ -2562,7 +2808,7 @@
       "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
       "published_at": "2026-12-27T11:41:00Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T19:35:15.845012Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -2627,7 +2873,7 @@
       "url": "https://www.wired.com/story/best-air-quality-monitors",
       "published_at": "2026-12-27T11:05:00Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -2703,7 +2949,7 @@
       "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release",
       "published_at": "2026-12-27T10:47:20Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -2759,7 +3005,7 @@
       "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
       "published_at": "2026-12-27T10:45:24Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_product",
@@ -2807,7 +3053,7 @@
       "url": "https://asahilinux.org/2026/12/progress-report-7-4",
       "published_at": "2026-12-27T10:13:54Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -2839,7 +3085,7 @@
       "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds",
       "published_at": "2026-12-27T09:54:10Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -2881,7 +3127,7 @@
       "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows",
       "published_at": "2026-12-27T09:50:42Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -2945,7 +3191,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
       "published_at": "2026-12-27T09:13:02Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "chip_semi",
@@ -3082,7 +3328,7 @@
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "published_at": "2026-12-27T03:47:52Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_product",
@@ -3138,7 +3384,7 @@
       "url": "https://x.com/thsottiaux/status/2137032230476333092",
       "published_at": "2026-12-27T03:46:02Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "chip_semi",
@@ -3180,7 +3426,7 @@
       "url": "https://x.com/petergyang/status/2137030602838958093",
       "published_at": "2026-12-27T03:39:34Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.85,
       "ai_label": "ai_model",
@@ -3212,7 +3458,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
       "published_at": "2026-12-27T03:32:46Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -3244,7 +3490,7 @@
       "url": "https://x.com/nikunj/status/2137027994065731837",
       "published_at": "2026-12-27T03:29:12Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "dev_tool",
@@ -3276,7 +3522,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
       "published_at": "2026-12-27T02:16:55Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "chip_semi",
@@ -3335,7 +3581,7 @@
       "url": "https://x.com/petergyang/status/2136993938712174894",
       "published_at": "2026-12-27T01:13:53Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.9,
       "ai_label": "ai_model",
@@ -3383,7 +3629,7 @@
       "url": "https://x.com/zarazhangrui/status/2136992046368121249",
       "published_at": "2026-12-27T01:06:21Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "tech_general",
@@ -3439,183 +3685,6 @@
       "title_bilingual": "如何阻止应用程序使用 Android 手机上的移动数据 / How to block apps from using mobile data on your Android phone"
     },
     {
-      "id": "e0d6f1d110fd83ab7c0efbf299777c7b0d33292b",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · X · Boris Cherny",
-      "title": "A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW",
-      "url": "https://x.com/bcherny/status/2136982002243101156",
-      "published_at": "2026-12-27T00:26:27Z",
-      "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "tech_general",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "prompt"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "tech_general",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW",
-      "title_en": "A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW",
-      "title_zh": "尝试大型棕地代码库的有趣提示 https://t.co/CpayFN10kW",
-      "title_bilingual": "尝试大型棕地代码库的有趣提示 https://t.co/CpayFN10kW / A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW"
-    },
-    {
-      "id": "ed6e16aa8e7ddd77d41c62dc99d17f8d7892b9d9",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · Podcast · Latent Space",
-      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "url": "https://www.youtube.com/@LatentSpacePod",
-      "published_at": "2026-12-26T23:44:20Z",
-      "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "ai_model",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "title_en": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "title_zh": "人工智能模型知道自己何时作弊吗？ — Daniel Balsam，Goodfire 首席技术官",
-      "title_bilingual": "人工智能模型知道自己何时作弊吗？ — Daniel Balsam，Goodfire 首席技术官 / Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO"
-    },
-    {
-      "id": "769a79133403ea2358446bb3c79ebfebb1964344",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Engadget",
-      "title": "The QR code iPhone and Android feature most people probably overlook",
-      "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone",
-      "published_at": "2026-12-26T23:30:00Z",
-      "first_seen_at": "2026-12-26T23:56:56.981688Z",
-      "last_seen_at": "2026-12-27T09:19:44.949804Z",
-      "ai_is_related": true,
-      "ai_score": 0.81,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "android",
-        "iphone"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.81,
-      "tech_label": "software_saas",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.69,
-          "matched_keywords": [
-            "iphone",
-            "ar",
-            "android",
-            "iphone"
-          ],
-          "companies": [
-            "iphone"
-          ]
-        }
-      ],
-      "companies": [
-        "iphone"
-      ],
-      "title_original": "The QR code iPhone and Android feature most people probably overlook",
-      "title_en": "The QR code iPhone and Android feature most people probably overlook",
-      "title_zh": "大多数人可能忽略的 iPhone 和 Android 二维码功能",
-      "title_bilingual": "大多数人可能忽略的 iPhone 和 Android 二维码功能 / The QR code iPhone and Android feature most people probably overlook"
-    },
-    {
-      "id": "ee2fdb4f10eb8bbd0340076db5084c7a0cad04b4",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · X · Thariq",
-      "title": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just would...",
-      "url": "https://x.com/trq212/status/2136965333894443166",
-      "published_at": "2026-12-26T23:20:13Z",
-      "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "prompt"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "ai_model",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just would...",
-      "title_en": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just would...",
-      "title_zh": null,
-      "title_bilingual": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just would..."
-    },
-    {
-      "id": "db256b022619117a98ec1ca25f954e8cf502eb76",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Hacker News front page",
-      "title": "Can AI Do Your Taxes? Not Quite Yet",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-      "published_at": "2026-12-26T22:49:13Z",
-      "first_seen_at": "2026-12-27T00:32:14.687539Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "tech_general",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "tech_general",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-      "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-      "title_zh": "人工智能可以帮你报税吗？还没有完全",
-      "title_bilingual": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet"
-    },
-    {
       "id": "fa508139da6004848af32e265ab12b0e745f5fcd",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -3624,7 +3693,7 @@
       "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq",
       "published_at": "2026-12-27T20:26:01Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.84,
       "ai_label": "ai_model",
@@ -3674,7 +3743,7 @@
       "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb",
       "published_at": "2026-12-27T20:21:43Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -3723,7 +3792,7 @@
       "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4",
       "published_at": "2026-12-27T11:00:00Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "ai_model",
@@ -3757,7 +3826,7 @@
       "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
       "published_at": "2026-12-27T10:00:00Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -3810,6 +3879,315 @@
       "title_en": null,
       "title_zh": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
       "title_bilingual": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险"
+    },
+    {
+      "id": "6ee33c6953a3419dfbfab1079d1ec56e151f5d91",
+      "site_id": "hackernews",
+      "site_name": "Hacker News",
+      "source": "HN Algolia · AI 24h",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "published_at": "2026-12-28T00:07:54Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.83,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "anthropic",
+        "claude"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.83,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 2.62,
+          "matched_keywords": [
+            "claude",
+            "anthropic",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "title_en": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "title_zh": null,
+      "title_bilingual": "Anthropic engineer argues Claude should have conditional lethal authority"
+    },
+    {
+      "id": "0973996d5955f1a237aab10c06b2a7b2e9eb2dca",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Android Police",
+      "title": "I stopped wasting 10 hours a week thanks to this overlooked Pixel feature",
+      "url": "https://www.androidpolice.com/i-stopped-wasting-10-hours-a-week-thanks-to-overlooked-pixel-feature",
+      "published_at": "2026-12-28T00:00:10Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.73,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "android",
+        "pixel"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.73,
+      "tech_label": "software_saas",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 1.19,
+          "matched_keywords": [
+            "pixel",
+            "android"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "I stopped wasting 10 hours a week thanks to this overlooked Pixel feature",
+      "title_en": "I stopped wasting 10 hours a week thanks to this overlooked Pixel feature",
+      "title_zh": null,
+      "title_bilingual": "I stopped wasting 10 hours a week thanks to this overlooked Pixel feature"
+    },
+    {
+      "id": "aa4fce0f5324a55495b03e8b384cf57eaa915065",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.keyspace.blog",
+      "title": "阻止机器人访问网站的动漫女孩",
+      "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+      "published_at": "2026-12-27T23:43:30.442000Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "robotics",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "机器人"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.7,
+      "tech_label": "robotics",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "robotics_hardware",
+      "direction_hits": [
+        {
+          "direction_id": "robotics_hardware",
+          "score": 0.81,
+          "matched_keywords": [
+            "im",
+            "机器人"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "阻止机器人访问网站的动漫女孩",
+      "title_en": null,
+      "title_zh": "阻止机器人访问网站的动漫女孩",
+      "title_bilingual": "阻止机器人访问网站的动漫女孩"
+    },
+    {
+      "id": "3da38409be295fdae6feb3091ddbb520aa344f56",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+      "published_at": "2026-12-27T23:05:55Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "anthropic",
+        "claude"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.7,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 2.62,
+          "matched_keywords": [
+            "claude",
+            "anthropic",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "title_en": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "title_zh": null,
+      "title_bilingual": "Anthropic engineer argues Claude should have conditional lethal authority"
+    },
+    {
+      "id": "dd05e938f6e4cd0bc909aa619f0de5e4d4fd9565",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "TechRadar",
+      "title": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
+      "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
+      "published_at": "2026-12-27T23:05:00Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.84,
+      "ai_label": "chip_semi",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "chip",
+        "chips",
+        "gpu",
+        "intel",
+        "nvidia"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.84,
+      "tech_label": "chip_semi",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "compute_dc",
+      "direction_hits": [
+        {
+          "direction_id": "compute_dc",
+          "score": 2.46,
+          "matched_keywords": [
+            "gpu",
+            "nvidia",
+            "nvidia",
+            "intel"
+          ],
+          "companies": [
+            "nvidia",
+            "intel"
+          ]
+        },
+        {
+          "direction_id": "semiconductor",
+          "score": 2.21,
+          "matched_keywords": [
+            "gpu",
+            "co",
+            "nvidia",
+            "intel"
+          ],
+          "companies": [
+            "nvidia",
+            "intel"
+          ]
+        },
+        {
+          "direction_id": "autonomous_hardware",
+          "score": 0.75,
+          "matched_keywords": [
+            "nvidia"
+          ],
+          "companies": [
+            "nvidia"
+          ]
+        }
+      ],
+      "companies": [
+        "nvidia",
+        "intel"
+      ],
+      "title_original": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
+      "title_en": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
+      "title_zh": null,
+      "title_bilingual": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion"
+    },
+    {
+      "id": "7a28ad9d4554f06b973cc3dcbc2fd75ca2e8590c",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Mac Rumors",
+      "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera",
+      "published_at": "2026-12-27T22:40:13Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "iphone"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.7,
+      "tech_label": "consumer_hw",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 2.77,
+          "matched_keywords": [
+            "iphone",
+            "mac",
+            "camera",
+            "iphone"
+          ],
+          "companies": [
+            "iphone"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone"
+      ],
+      "title_original": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+      "title_en": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+      "title_zh": null,
+      "title_bilingual": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera"
     },
     {
       "id": "22f40f0374636d018619162938967dc8bcc589de",
@@ -3874,7 +4252,7 @@
       "url": "https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context",
       "published_at": "2026-12-27T22:00:10Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.83,
       "ai_label": "ai_model",
@@ -3925,7 +4303,7 @@
       "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery",
       "published_at": "2026-12-27T21:24:10Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -3972,7 +4350,7 @@
       "url": "https://www.techmeme.com/261227/p11",
       "published_at": "2026-12-27T20:15:00Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "chip_semi",
@@ -4062,7 +4440,7 @@
       "url": "https://thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes",
       "published_at": "2026-12-27T20:10:27Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -4105,7 +4483,7 @@
       "url": "https://juejin.cn/post/7723180993548779556",
       "published_at": "2026-12-27T19:37:56.043000Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T19:35:15.845012Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -4162,7 +4540,7 @@
       "url": "https://juejin.cn/post/7723151542144696355",
       "published_at": "2026-12-27T19:37:56.043000Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -4194,7 +4572,7 @@
       "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
       "published_at": "2026-12-27T19:34:25Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.83,
       "ai_label": "ai_model",
@@ -4254,7 +4632,7 @@
       "url": "https://www.androidpolice.com/claude-obsidian-personal-knowledge-note-taking",
       "published_at": "2026-12-27T18:45:10Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -4288,7 +4666,7 @@
       "url": "https://news.ycombinator.com/item?id=51076754",
       "published_at": "2026-12-27T18:33:48Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -4365,7 +4743,7 @@
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "published_at": "2026-12-27T17:36:01.156000Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -4414,7 +4792,7 @@
       "url": "https://juejin.cn/post/7723117772741738536",
       "published_at": "2026-12-27T17:06:58.785000Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.71,
       "ai_label": "dev_tool",
@@ -4464,7 +4842,7 @@
       "url": "https://juejin.cn/post/7723052722010964008",
       "published_at": "2026-12-27T17:06:58.785000Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -4513,7 +4891,7 @@
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "published_at": "2026-12-27T16:32:12.588000Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "chip_semi",
@@ -4592,7 +4970,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "published_at": "2026-12-27T16:32:12.463000Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.79,
       "ai_label": "ai_model",
@@ -4653,7 +5031,7 @@
       "url": "https://www.techmeme.com/261227/p9",
       "published_at": "2026-12-27T16:15:01Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -4702,7 +5080,7 @@
       "url": "https://www.androidpolice.com/samsungs-lock-screen-protection-beats-googles-new-pixel-version",
       "published_at": "2026-12-27T16:00:10Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "software_saas",
@@ -4763,7 +5141,7 @@
       "url": "https://www.techradar.com/computing/cpu/intel-vs-amd-in-2027-could-shape-the-future-of-computing-but-will-team-blues-ultra-series-4-be-enough",
       "published_at": "2026-12-27T16:00:00Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "chip_semi",
@@ -4871,7 +5249,7 @@
       "url": "https://www.techradar.com/computing/gpu/nvidias-rollercoaster-2026-almost-went-off-the-rails-and-i-think-pc-gamers-will-continue-to-pay-the-price-in-2027",
       "published_at": "2026-12-27T15:00:00Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "chip_semi",
@@ -4950,7 +5328,7 @@
       "url": "https://www.androidpolice.com/i-asked-chatgpt-gemini-and-claude-what-they-know-about-me-one-answer-made-me-change-my-settings",
       "published_at": "2026-12-27T14:30:10Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.83,
       "ai_label": "ai_model",
@@ -5033,7 +5411,7 @@
       "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
       "published_at": "2026-12-27T14:29:52Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -5065,7 +5443,7 @@
       "url": "https://github.com/NVIDIA/warp",
       "published_at": "2026-12-27T14:25:25.186000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "chip_semi",
@@ -5132,7 +5510,7 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "published_at": "2026-12-27T14:25:25.186000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -5172,7 +5550,7 @@
       "url": "https://github.com/openai/whisper",
       "published_at": "2026-12-27T14:25:25.186000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "dev_tool",
@@ -5220,7 +5598,7 @@
       "url": "https://juejin.cn/post/7723143070866243611",
       "published_at": "2026-12-27T14:05:17.124000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -5266,7 +5644,7 @@
       "url": "https://juejin.cn/post/7722831957391179817",
       "published_at": "2026-12-27T14:05:17.124000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -5310,7 +5688,7 @@
       "url": "https://juejin.cn/post/7723033911994892351",
       "published_at": "2026-12-27T14:05:17.124000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -5342,7 +5720,7 @@
       "url": "https://juejin.cn/post/7722741374047567887",
       "published_at": "2026-12-27T14:05:17.124000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -5372,7 +5750,7 @@
       "url": "https://www.androidpolice.com/one-prompt-gemini-plan-my-week-never-doing-it-manually-again",
       "published_at": "2026-12-27T13:45:10Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -5469,7 +5847,7 @@
       "url": "https://news.ycombinator.com/item?id=51073598",
       "published_at": "2026-12-27T13:29:24Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.77,
       "ai_label": "chip_semi",
@@ -5572,7 +5950,7 @@
       "url": "https://twitter.com/danintheory/status/2137083755848438014",
       "published_at": "2026-12-27T12:07:35Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_product",
@@ -5619,7 +5997,7 @@
       "url": "https://www.androidpolice.com/claude-built-android-launcher-sorts-apps-better-than-android",
       "published_at": "2026-12-27T11:30:10Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -5652,7 +6030,7 @@
       "url": "https://www.nippon.com/en/articles/-/58275",
       "published_at": "2026-12-27T11:27:44.809000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "tech_general",
@@ -5684,7 +6062,7 @@
       "url": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions-2026-12",
       "published_at": "2026-12-27T11:14:01Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "ai_model",
@@ -5732,7 +6110,7 @@
       "url": "https://joinandika.com",
       "published_at": "2026-12-27T09:16:02Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "ai_model",
@@ -5774,7 +6152,7 @@
       "url": "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
       "published_at": "2026-12-27T09:07:53Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_product",
@@ -5820,7 +6198,7 @@
       "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago",
       "published_at": "2026-12-27T09:00:12Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "consumer_hw",
@@ -5868,7 +6246,7 @@
       "url": "https://mashable.com/tech/dec-27-chatplayground-ai-unlimited-plan-lifetime-subscriptions",
       "published_at": "2026-12-27T09:00:00Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -5917,7 +6295,7 @@
       "url": "https://juejin.cn/post/7722800244233240576",
       "published_at": "2026-12-27T08:52:41.671000Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -6106,7 +6484,7 @@
       "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
       "published_at": "2026-12-27T07:32:47Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "dev_tool",
@@ -6154,7 +6532,7 @@
       "url": "https://www.techmeme.com/261227/p6",
       "published_at": "2026-12-27T07:01:41Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -6187,7 +6565,7 @@
       "url": "https://www.techmeme.com/261227/p2",
       "published_at": "2026-12-27T06:15:44Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "robotics",
@@ -6300,7 +6678,7 @@
       "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai",
       "published_at": "2026-12-27T02:36:47Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_model",
@@ -6361,155 +6739,167 @@
       "title_bilingual": "Nvidia GPU 和基础模型已经过时 / Nvidia GPUs and foundation models are obsolete"
     },
     {
-      "id": "423d37d694d38dd5e1127ff410a8a5613bd9ff7c",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "TechRadar",
-      "title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
-      "url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
-      "published_at": "2026-12-27T00:20:00Z",
-      "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T14:22:43.131032Z",
+      "id": "b6b059f4e2958889ef117b840291bd9fd72b2437",
+      "site_id": "sector_sources",
+      "site_name": "Sector Sources",
+      "source": "IT Home",
+      "title": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片",
+      "url": "https://www.ithome.com/1/048/280.htm",
+      "published_at": "2026-12-27T23:54:02Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "chip_semi",
+      "ai_score": 0.68,
+      "ai_label": "ai_model",
       "ai_relevance_reason": "matched_strong_tech_signal",
       "ai_signals": [
-        "nvidia"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.7,
-      "tech_label": "chip_semi",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "compute_dc",
-      "direction_hits": [
-        {
-          "direction_id": "compute_dc",
-          "score": 0.75,
-          "matched_keywords": [
-            "nvidia",
-            "nvidia"
-          ],
-          "companies": [
-            "nvidia"
-          ]
-        },
-        {
-          "direction_id": "semiconductor",
-          "score": 0.75,
-          "matched_keywords": [
-            "co",
-            "nvidia"
-          ],
-          "companies": [
-            "nvidia"
-          ]
-        },
-        {
-          "direction_id": "autonomous_hardware",
-          "score": 0.75,
-          "matched_keywords": [
-            "nvidia"
-          ],
-          "companies": [
-            "nvidia"
-          ]
-        }
-      ],
-      "companies": [
-        "nvidia"
-      ],
-      "title_original": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
-      "title_en": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
-      "title_zh": null,
-      "title_bilingual": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027"
-    },
-    {
-      "id": "9c8df4a01d9f08e44981cdaa7fea16f108cd086e",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Android Police",
-      "title": "Gboard beat Samsung Keyboard on my Galaxy; I'm not switching back",
-      "url": "https://www.androidpolice.com/gboard-beat-samsung-keyboard-on-my-galaxy-im-not-switching-back",
-      "published_at": "2026-12-27T00:00:10Z",
-      "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
-      "ai_is_related": true,
-      "ai_score": 0.79,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "android",
         "galaxy",
-        "samsung",
-        "switch"
+        "手机",
+        "芯片"
       ],
       "ai_noise": [],
       "tech_is_related": true,
-      "tech_score": 0.79,
-      "tech_label": "software_saas",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
+      "tech_score": 0.68,
+      "tech_label": "ai_model",
+      "source_tier": "other",
+      "source_tier_label": "其他来源",
+      "source_tier_rank": 9,
       "direction": "ai_terminal",
       "direction_hits": [
         {
           "direction_id": "ai_terminal",
-          "score": 3.56,
+          "score": 3.5,
           "matched_keywords": [
             "galaxy",
-            "samsung",
-            "ar",
-            "android",
-            "samsung"
+            "骁龙",
+            "三星",
+            "手机",
+            "三星"
           ],
           "companies": [
-            "samsung"
+            "三星"
+          ]
+        },
+        {
+          "direction_id": "semiconductor",
+          "score": 2.0,
+          "matched_keywords": [
+            "芯片",
+            "co",
+            "高通"
+          ],
+          "companies": [
+            "高通"
           ]
         }
       ],
       "companies": [
-        "samsung"
+        "高通",
+        "三星"
       ],
-      "title_original": "Gboard beat Samsung Keyboard on my Galaxy; I'm not switching back",
-      "title_en": "Gboard beat Samsung Keyboard on my Galaxy; I'm not switching back",
-      "title_zh": "Gboard 在我的 Galaxy 上击败了三星键盘；我不会切换回去",
-      "title_bilingual": "Gboard 在我的 Galaxy 上击败了三星键盘；我不会切换回去 / Gboard beat Samsung Keyboard on my Galaxy; I'm not switching back"
+      "title_original": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片",
+      "title_en": null,
+      "title_zh": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片",
+      "title_bilingual": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片"
     },
     {
-      "id": "98467591bf811c59fed3c1d4353f96979ac52ac1",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "juejin",
-      "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
-      "url": "https://juejin.cn/post/7722734622572003362",
-      "published_at": "2026-12-26T23:36:42.793000Z",
-      "first_seen_at": "2026-12-26T23:56:56.981688Z",
-      "last_seen_at": "2026-12-27T14:22:43.131032Z",
+      "id": "f44718f204a26df1a03797bd1cbaaa4e06f82818",
+      "site_id": "sector_sources",
+      "site_name": "Sector Sources",
+      "source": "IT Home",
+      "title": "苹果 iPhone Air 2 镜头玻璃曝光：升级双摄，长焦依旧缺席",
+      "url": "https://www.ithome.com/1/048/279.htm",
+      "published_at": "2026-12-27T23:52:57Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
-      "ai_score": 0.65,
-      "ai_label": "ai_model",
+      "ai_score": 0.63,
+      "ai_label": "consumer_hw",
       "ai_relevance_reason": "matched_strong_tech_signal",
       "ai_signals": [
-        "claude"
+        "ai",
+        "iphone"
       ],
       "ai_noise": [],
       "tech_is_related": true,
-      "tech_score": 0.65,
-      "tech_label": "ai_model",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+      "tech_score": 0.63,
+      "tech_label": "consumer_hw",
+      "source_tier": "other",
+      "source_tier_label": "其他来源",
+      "source_tier_rank": 9,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.9,
+          "matched_keywords": [
+            "iphone",
+            "iphone",
+            "苹果"
+          ],
+          "companies": [
+            "iphone",
+            "苹果"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone",
+        "苹果"
+      ],
+      "title_original": "苹果 iPhone Air 2 镜头玻璃曝光：升级双摄，长焦依旧缺席",
       "title_en": null,
-      "title_zh": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
-      "title_bilingual": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测"
+      "title_zh": "苹果 iPhone Air 2 镜头玻璃曝光：升级双摄，长焦依旧缺席",
+      "title_bilingual": "苹果 iPhone Air 2 镜头玻璃曝光：升级双摄，长焦依旧缺席"
+    },
+    {
+      "id": "4ebd0ab63329eca0011ff09577b4f93864ce5c9a",
+      "site_id": "sector_sources",
+      "site_name": "Sector Sources",
+      "source": "IT Home",
+      "title": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+      "url": "https://www.ithome.com/1/048/268.htm",
+      "published_at": "2026-12-27T22:47:55Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.63,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "galaxy",
+        "手机"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.63,
+      "tech_label": "consumer_hw",
+      "source_tier": "other",
+      "source_tier_label": "其他来源",
+      "source_tier_rank": 9,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 2.88,
+          "matched_keywords": [
+            "galaxy",
+            "三星",
+            "手机",
+            "三星"
+          ],
+          "companies": [
+            "三星"
+          ]
+        }
+      ],
+      "companies": [
+        "三星"
+      ],
+      "title_original": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+      "title_en": null,
+      "title_zh": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+      "title_bilingual": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔"
     },
     {
       "id": "d81e63cb92e1a4e4473352328970989459a13d14",
@@ -6520,7 +6910,7 @@
       "url": "https://www.ithome.com/1/048/262.htm",
       "published_at": "2026-12-27T15:05:29Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "ai_model",
@@ -6567,7 +6957,7 @@
       "url": "https://www.ithome.com/1/048/260.htm",
       "published_at": "2026-12-27T14:42:08Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "ai_model",
@@ -7005,359 +7395,6 @@
       "title_en": null,
       "title_zh": "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude",
       "title_bilingual": "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude"
-    },
-    {
-      "id": "1164c36532682b0244a22fbf4cd69a2f3329dae4",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
-      "url": "https://www.ithome.com/1/048/007.htm",
-      "published_at": "2026-12-27T00:05:51Z",
-      "first_seen_at": "2026-12-27T00:32:14.687539Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "chip_semi",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "开源",
-        "芯片"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "chip_semi",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "semiconductor",
-      "direction_hits": [
-        {
-          "direction_id": "semiconductor",
-          "score": 0.75,
-          "matched_keywords": [
-            "芯片",
-            "co"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
-      "title_en": null,
-      "title_zh": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
-      "title_bilingual": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗"
-    },
-    {
-      "id": "6a4db84003f7d6fb777c04346e0e1467719192e9",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后",
-      "url": "https://www.ithome.com/1/048/006.htm",
-      "published_at": "2026-12-27T00:04:19Z",
-      "first_seen_at": "2026-12-27T00:32:14.687539Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.6,
-      "ai_label": "consumer_hw",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "macbook"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.6,
-      "tech_label": "consumer_hw",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.38,
-          "matched_keywords": [
-            "mac",
-            "macbook",
-            "苹果"
-          ],
-          "companies": [
-            "苹果"
-          ]
-        }
-      ],
-      "companies": [
-        "苹果"
-      ],
-      "title_original": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后",
-      "title_en": null,
-      "title_zh": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后",
-      "title_bilingual": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后"
-    },
-    {
-      "id": "83124fe0ff56271030f9a4ee9c9e9982b1669127",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
-      "url": "https://www.ithome.com/1/048/005.htm",
-      "published_at": "2026-12-27T00:02:14Z",
-      "first_seen_at": "2026-12-27T00:32:14.687539Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "consumer_hw",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "galaxy",
-        "手机"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "consumer_hw",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.88,
-          "matched_keywords": [
-            "galaxy",
-            "三星",
-            "手机",
-            "三星"
-          ],
-          "companies": [
-            "三星"
-          ]
-        }
-      ],
-      "companies": [
-        "三星"
-      ],
-      "title_original": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
-      "title_en": null,
-      "title_zh": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
-      "title_bilingual": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选"
-    },
-    {
-      "id": "b241ac283ed52c01d03e7b3464ba246bd70a7ad3",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "url": "https://www.ithome.com/1/048/001.htm",
-      "published_at": "2026-12-26T23:26:19Z",
-      "first_seen_at": "2026-12-26T23:56:56.981688Z",
-      "last_seen_at": "2026-12-26T23:56:56.981688Z",
-      "ai_is_related": true,
-      "ai_score": 0.6,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "anthropic"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.6,
-      "tech_label": "software_saas",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "autonomous_hardware",
-      "direction_hits": [
-        {
-          "direction_id": "autonomous_hardware",
-          "score": 0.9,
-          "matched_keywords": [
-            "地平线",
-            "华为"
-          ],
-          "companies": [
-            "地平线",
-            "华为"
-          ]
-        },
-        {
-          "direction_id": "autonomous_vehicle",
-          "score": 0.9,
-          "matched_keywords": [
-            "华为",
-            "地平线",
-            "华为"
-          ],
-          "companies": [
-            "地平线",
-            "华为"
-          ]
-        },
-        {
-          "direction_id": "ai_models_apps",
-          "score": 0.75,
-          "matched_keywords": [
-            "anthropic",
-            "anthropic"
-          ],
-          "companies": [
-            "anthropic"
-          ]
-        },
-        {
-          "direction_id": "ai_terminal",
-          "score": 0.75,
-          "matched_keywords": [
-            "鸿蒙",
-            "华为"
-          ],
-          "companies": [
-            "华为"
-          ]
-        }
-      ],
-      "companies": [
-        "anthropic",
-        "地平线",
-        "华为"
-      ],
-      "title_original": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "title_en": null,
-      "title_zh": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "title_bilingual": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”..."
-    },
-    {
-      "id": "b188f4c4d426e38ab7a9490553fcd58f16fa7772",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "url": "https://www.ithome.com/1/048/001.htm",
-      "published_at": "2026-12-26T23:26:19Z",
-      "first_seen_at": "2026-12-27T00:32:14.687539Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.6,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "anthropic"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.6,
-      "tech_label": "software_saas",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "autonomous_hardware",
-      "direction_hits": [
-        {
-          "direction_id": "autonomous_hardware",
-          "score": 0.9,
-          "matched_keywords": [
-            "地平线",
-            "华为"
-          ],
-          "companies": [
-            "地平线",
-            "华为"
-          ]
-        },
-        {
-          "direction_id": "autonomous_vehicle",
-          "score": 0.9,
-          "matched_keywords": [
-            "华为",
-            "地平线",
-            "华为"
-          ],
-          "companies": [
-            "地平线",
-            "华为"
-          ]
-        },
-        {
-          "direction_id": "ai_models_apps",
-          "score": 0.75,
-          "matched_keywords": [
-            "anthropic",
-            "anthropic"
-          ],
-          "companies": [
-            "anthropic"
-          ]
-        },
-        {
-          "direction_id": "ai_terminal",
-          "score": 0.75,
-          "matched_keywords": [
-            "鸿蒙",
-            "华为"
-          ],
-          "companies": [
-            "华为"
-          ]
-        }
-      ],
-      "companies": [
-        "anthropic",
-        "地平线",
-        "华为"
-      ],
-      "title_original": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "title_en": null,
-      "title_zh": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "title_bilingual": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”..."
-    },
-    {
-      "id": "92d5c98dbfd73559ace6b3fff31fdd01e989028d",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
-      "url": "https://www.ithome.com/1/047/995.htm",
-      "published_at": "2026-12-26T23:00:28Z",
-      "first_seen_at": "2026-12-26T23:56:56.981688Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.6,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "deepseek"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.6,
-      "tech_label": "ai_model",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_models_apps",
-      "direction_hits": [
-        {
-          "direction_id": "ai_models_apps",
-          "score": 0.75,
-          "matched_keywords": [
-            "deepseek",
-            "deepseek"
-          ],
-          "companies": [
-            "deepseek"
-          ]
-        }
-      ],
-      "companies": [
-        "deepseek"
-      ],
-      "title_original": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
-      "title_en": null,
-      "title_zh": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
-      "title_bilingual": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能"
     }
   ],
   "items_ai": [
@@ -7370,7 +7407,7 @@
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "published_at": "2026-12-27T14:50:31Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.98,
       "ai_label": "ai_model",
@@ -7412,6 +7449,210 @@
       "title_bilingual": "Gemini 专用密码分析防护措施 / Dedicated cryptanalysis safeguards for Gemini"
     },
     {
+      "id": "938c045e47edf94ab678366e2917f5b9ece9190f",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+      "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone",
+      "published_at": "2026-12-28T00:30:00Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.81,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ios",
+        "iphone"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.81,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 2.31,
+          "matched_keywords": [
+            "iphone",
+            "ios",
+            "iphone"
+          ],
+          "companies": [
+            "iphone"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone"
+      ],
+      "title_original": "5 creative ways to use iOS Shortcuts on your iPhone",
+      "title_en": "5 creative ways to use iOS Shortcuts on your iPhone",
+      "title_zh": null,
+      "title_bilingual": "5 creative ways to use iOS Shortcuts on your iPhone"
+    },
+    {
+      "id": "1db0bb55c9895c9629ef676015d927268fcbf685",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+      "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind",
+      "published_at": "2026-12-28T00:00:00Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.75,
+          "matched_keywords": [
+            "ar",
+            "apple"
+          ],
+          "companies": [
+            "apple"
+          ]
+        }
+      ],
+      "companies": [
+        "apple"
+      ],
+      "title_original": "Your Apple AirPods can warn you when you leave them behind – here's how",
+      "title_en": "Your Apple AirPods can warn you when you leave them behind – here's how",
+      "title_zh": null,
+      "title_bilingual": "Your Apple AirPods can warn you when you leave them behind – here's how"
+    },
+    {
+      "id": "234f2d60ab9120066c8eb5c7da6b97b1f6acdd1e",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Bloomberg Tech",
+      "title": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/policy-support-easing-yields-to-lift-japan-stocks-again-in-2027",
+      "published_at": "2026-12-27T23:44:26Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "tech_general",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+      "title_en": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027",
+      "title_zh": null,
+      "title_bilingual": "Policy Support, Easing Yields to Lift Japan Stocks Again in 2027"
+    },
+    {
+      "id": "43b053bedaa928ebb132ea0ab041a81a585ec1db",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Tom's Hardware",
+      "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+      "published_at": "2026-12-27T23:20:28Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.59,
+      "ai_label": "chip_semi",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai",
+        "chip"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.59,
+      "tech_label": "chip_semi",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "",
+      "direction_hits": [],
+      "companies": [],
+      "title_original": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+      "title_en": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+      "title_zh": null,
+      "title_bilingual": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III"
+    },
+    {
+      "id": "c5b8b8122ba30e43e05b3a0490474761c4befc24",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Engadget",
+      "title": "4 cool ways to use your Android phone with your Googlebook laptop",
+      "url": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop",
+      "published_at": "2026-12-27T23:00:00Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "android"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "software_saas",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 0.75,
+          "matched_keywords": [
+            "google"
+          ],
+          "companies": [
+            "google"
+          ]
+        }
+      ],
+      "companies": [
+        "google"
+      ],
+      "title_original": "4 cool ways to use your Android phone with your Googlebook laptop",
+      "title_en": "4 cool ways to use your Android phone with your Googlebook laptop",
+      "title_zh": null,
+      "title_bilingual": "4 cool ways to use your Android phone with your Googlebook laptop"
+    },
+    {
       "id": "6068067b679186e548b24cc73a68f6558008bc3a",
       "site_id": "curated_media",
       "site_name": "Curated Media",
@@ -7420,7 +7661,7 @@
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
       "published_at": "2026-12-27T22:15:00Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "chip_semi",
@@ -7453,7 +7694,7 @@
       "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026",
       "published_at": "2026-12-27T21:30:22Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_model",
@@ -7485,7 +7726,7 @@
       "url": "https://www.engadget.com/2354118/how-to-format-usb-drive-macbook",
       "published_at": "2026-12-27T21:30:00Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "consumer_hw",
@@ -7527,7 +7768,7 @@
       "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
       "published_at": "2026-12-27T21:24:28Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -7559,7 +7800,7 @@
       "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027",
       "published_at": "2026-12-27T21:15:00Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "consumer_hw",
@@ -7629,6 +7870,48 @@
       "title_bilingual": "如何通过在任意位置滑动来访问 Galaxy 手机通知 / How to access your Galaxy phone notifications by swiping anywhere"
     },
     {
+      "id": "9c2cdf9170fc3337adab3d1acc8b630bd6fec01a",
+      "site_id": "curated_media",
+      "site_name": "Curated Media",
+      "source": "Bloomberg Tech",
+      "title": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+      "published_at": "2026-12-27T19:46:03Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.56,
+      "ai_label": "tech_general",
+      "ai_relevance_reason": "matched_tech_signal",
+      "ai_signals": [
+        "ai"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.56,
+      "tech_label": "tech_general",
+      "source_tier": "ai_media",
+      "source_tier_label": "精选AI媒体",
+      "source_tier_rank": 2,
+      "direction": "security_governance",
+      "direction_hits": [
+        {
+          "direction_id": "security_governance",
+          "score": 1.44,
+          "matched_keywords": [
+            "ai",
+            "cyber"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+      "title_en": "France’s Mistral AI Says It Was Hit by Cyberattack in November",
+      "title_zh": null,
+      "title_bilingual": "France’s Mistral AI Says It Was Hit by Cyberattack in November"
+    },
+    {
       "id": "26e1e0986d22a44f5eea499fcb71deee55b70c98",
       "site_id": "curated_media",
       "site_name": "Curated Media",
@@ -7679,7 +7962,7 @@
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
       "published_at": "2026-12-27T19:32:22Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -7729,7 +8012,7 @@
       "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
       "published_at": "2026-12-27T19:28:49Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -7869,7 +8152,7 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
       "published_at": "2026-12-27T18:46:34Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -7953,7 +8236,7 @@
       "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
       "published_at": "2026-12-27T18:35:03Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -8068,7 +8351,7 @@
       "url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
       "published_at": "2026-12-27T17:58:07Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -8110,7 +8393,7 @@
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
       "published_at": "2026-12-27T17:10:13Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8152,7 +8435,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/Ich1wOyjCifhtvk3WX7cG0Pxn1b?from=from_copylink",
       "published_at": "2026-12-27T17:04:11.468179Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "summary": "让 AI 连续干了几个小时的活，结果一次上下文压缩，它又把你早就否决的方案提了出来。为什么 AI 会忘记关键信息，甚至意识不到自己忘了什么？比起让 AI 记住一切，如何让它找回遗忘的信息，或许更值得关注。",
       "ai_is_related": true,
       "ai_score": 0.73,
@@ -8198,7 +8481,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/OGNywyKrIiduoDkymH0c4yfZnmc?from=from_copylink",
       "published_at": "2026-12-27T17:04:11.468179Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "summary": "同一个 AI 应用里，日常闲聊、写代码、分析复杂数据，都用最贵的模型来处理，多少有点浪费。那能不能让 AI 自己判断，每个任务该交给哪个模型？这篇文章系统拆解了 5 种模型路由策略，正在开发 AI 应用，或被高昂调用成本困扰的朋友，可以看看如何在回答质量、响应速度和使用成本之间找到平衡。",
       "ai_is_related": true,
       "ai_score": 0.73,
@@ -8280,7 +8563,7 @@
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
       "published_at": "2026-12-27T17:00:00Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8322,7 +8605,7 @@
       "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked",
       "published_at": "2026-12-27T16:58:30Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8354,7 +8637,7 @@
       "url": "http://chunkofcoal.com/posts/gpu-json",
       "published_at": "2026-12-27T16:51:00Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "chip_semi",
@@ -8428,7 +8711,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
       "published_at": "2026-12-27T16:40:59Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8470,7 +8753,7 @@
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
       "published_at": "2026-12-27T16:21:19Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8616,7 +8899,7 @@
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
       "published_at": "2026-12-27T16:05:00Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -8728,7 +9011,7 @@
       "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
       "published_at": "2026-12-27T16:00:00Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "consumer_hw",
@@ -8891,7 +9174,7 @@
       "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont",
       "published_at": "2026-12-27T15:09:44Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -9064,7 +9347,7 @@
       "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
       "published_at": "2026-12-27T14:28:00Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T19:35:15.845012Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -9149,7 +9432,7 @@
       "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
       "published_at": "2026-12-27T14:19:17Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "ai_model",
@@ -9375,7 +9658,7 @@
       "url": "https://tinyapps.org",
       "published_at": "2026-12-27T13:45:12Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -9492,7 +9775,7 @@
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "published_at": "2026-12-27T13:29:24Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.9,
       "ai_label": "chip_semi",
@@ -9803,7 +10086,7 @@
       "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
       "published_at": "2026-12-27T11:41:00Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T19:35:15.845012Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -9868,7 +10151,7 @@
       "url": "https://www.wired.com/story/best-air-quality-monitors",
       "published_at": "2026-12-27T11:05:00Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -9944,7 +10227,7 @@
       "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release",
       "published_at": "2026-12-27T10:47:20Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -10000,7 +10283,7 @@
       "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
       "published_at": "2026-12-27T10:45:24Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_product",
@@ -10048,7 +10331,7 @@
       "url": "https://asahilinux.org/2026/12/progress-report-7-4",
       "published_at": "2026-12-27T10:13:54Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "software_saas",
@@ -10080,7 +10363,7 @@
       "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds",
       "published_at": "2026-12-27T09:54:10Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -10122,7 +10405,7 @@
       "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows",
       "published_at": "2026-12-27T09:50:42Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -10186,7 +10469,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early",
       "published_at": "2026-12-27T09:13:02Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "chip_semi",
@@ -10323,7 +10606,7 @@
       "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
       "published_at": "2026-12-27T03:47:52Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "ai_product",
@@ -10379,7 +10662,7 @@
       "url": "https://x.com/thsottiaux/status/2137032230476333092",
       "published_at": "2026-12-27T03:46:02Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "chip_semi",
@@ -10421,7 +10704,7 @@
       "url": "https://x.com/petergyang/status/2137030602838958093",
       "published_at": "2026-12-27T03:39:34Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.85,
       "ai_label": "ai_model",
@@ -10453,7 +10736,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
       "published_at": "2026-12-27T03:32:46Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.56,
       "ai_label": "tech_general",
@@ -10485,7 +10768,7 @@
       "url": "https://x.com/nikunj/status/2137027994065731837",
       "published_at": "2026-12-27T03:29:12Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "dev_tool",
@@ -10517,7 +10800,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
       "published_at": "2026-12-27T02:16:55Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "chip_semi",
@@ -10576,7 +10859,7 @@
       "url": "https://x.com/petergyang/status/2136993938712174894",
       "published_at": "2026-12-27T01:13:53Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.9,
       "ai_label": "ai_model",
@@ -10624,7 +10907,7 @@
       "url": "https://x.com/zarazhangrui/status/2136992046368121249",
       "published_at": "2026-12-27T01:06:21Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "tech_general",
@@ -10680,183 +10963,6 @@
       "title_bilingual": "如何阻止应用程序使用 Android 手机上的移动数据 / How to block apps from using mobile data on your Android phone"
     },
     {
-      "id": "e0d6f1d110fd83ab7c0efbf299777c7b0d33292b",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · X · Boris Cherny",
-      "title": "A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW",
-      "url": "https://x.com/bcherny/status/2136982002243101156",
-      "published_at": "2026-12-27T00:26:27Z",
-      "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "tech_general",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "prompt"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "tech_general",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW",
-      "title_en": "A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW",
-      "title_zh": "尝试大型棕地代码库的有趣提示 https://t.co/CpayFN10kW",
-      "title_bilingual": "尝试大型棕地代码库的有趣提示 https://t.co/CpayFN10kW / A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW"
-    },
-    {
-      "id": "ed6e16aa8e7ddd77d41c62dc99d17f8d7892b9d9",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · Podcast · Latent Space",
-      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "url": "https://www.youtube.com/@LatentSpacePod",
-      "published_at": "2026-12-26T23:44:20Z",
-      "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "ai_model",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "title_en": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "title_zh": "人工智能模型知道自己何时作弊吗？ — Daniel Balsam，Goodfire 首席技术官",
-      "title_bilingual": "人工智能模型知道自己何时作弊吗？ — Daniel Balsam，Goodfire 首席技术官 / Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO"
-    },
-    {
-      "id": "769a79133403ea2358446bb3c79ebfebb1964344",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Engadget",
-      "title": "The QR code iPhone and Android feature most people probably overlook",
-      "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone",
-      "published_at": "2026-12-26T23:30:00Z",
-      "first_seen_at": "2026-12-26T23:56:56.981688Z",
-      "last_seen_at": "2026-12-27T09:19:44.949804Z",
-      "ai_is_related": true,
-      "ai_score": 0.81,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "android",
-        "iphone"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.81,
-      "tech_label": "software_saas",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.69,
-          "matched_keywords": [
-            "iphone",
-            "ar",
-            "android",
-            "iphone"
-          ],
-          "companies": [
-            "iphone"
-          ]
-        }
-      ],
-      "companies": [
-        "iphone"
-      ],
-      "title_original": "The QR code iPhone and Android feature most people probably overlook",
-      "title_en": "The QR code iPhone and Android feature most people probably overlook",
-      "title_zh": "大多数人可能忽略的 iPhone 和 Android 二维码功能",
-      "title_bilingual": "大多数人可能忽略的 iPhone 和 Android 二维码功能 / The QR code iPhone and Android feature most people probably overlook"
-    },
-    {
-      "id": "ee2fdb4f10eb8bbd0340076db5084c7a0cad04b4",
-      "site_id": "followbuilders",
-      "site_name": "Follow Builders",
-      "source": "Follow Builders · X · Thariq",
-      "title": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just would...",
-      "url": "https://x.com/trq212/status/2136965333894443166",
-      "published_at": "2026-12-26T23:20:13Z",
-      "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "prompt"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "ai_model",
-      "source_tier": "builders",
-      "source_tier_label": "Builders/X源",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just would...",
-      "title_en": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just would...",
-      "title_zh": null,
-      "title_bilingual": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just would..."
-    },
-    {
-      "id": "db256b022619117a98ec1ca25f954e8cf502eb76",
-      "site_id": "curated_media",
-      "site_name": "Curated Media",
-      "source": "Hacker News front page",
-      "title": "Can AI Do Your Taxes? Not Quite Yet",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-      "published_at": "2026-12-26T22:49:13Z",
-      "first_seen_at": "2026-12-27T00:32:14.687539Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.56,
-      "ai_label": "tech_general",
-      "ai_relevance_reason": "matched_tech_signal",
-      "ai_signals": [
-        "ai"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.56,
-      "tech_label": "tech_general",
-      "source_tier": "ai_media",
-      "source_tier_label": "精选AI媒体",
-      "source_tier_rank": 2,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-      "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-      "title_zh": "人工智能可以帮你报税吗？还没有完全",
-      "title_bilingual": "人工智能可以帮你报税吗？还没有完全 / Can AI Do Your Taxes? Not Quite Yet"
-    },
-    {
       "id": "fa508139da6004848af32e265ab12b0e745f5fcd",
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
@@ -10865,7 +10971,7 @@
       "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq",
       "published_at": "2026-12-27T20:26:01Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.84,
       "ai_label": "ai_model",
@@ -10915,7 +11021,7 @@
       "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb",
       "published_at": "2026-12-27T20:21:43Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -10964,7 +11070,7 @@
       "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4",
       "published_at": "2026-12-27T11:00:00Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.59,
       "ai_label": "ai_model",
@@ -10998,7 +11104,7 @@
       "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
       "published_at": "2026-12-27T10:00:00Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -11051,6 +11157,315 @@
       "title_en": null,
       "title_zh": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
       "title_bilingual": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险"
+    },
+    {
+      "id": "6ee33c6953a3419dfbfab1079d1ec56e151f5d91",
+      "site_id": "hackernews",
+      "site_name": "Hacker News",
+      "source": "HN Algolia · AI 24h",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "published_at": "2026-12-28T00:07:54Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.83,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "anthropic",
+        "claude"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.83,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 2.62,
+          "matched_keywords": [
+            "claude",
+            "anthropic",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "title_en": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "title_zh": null,
+      "title_bilingual": "Anthropic engineer argues Claude should have conditional lethal authority"
+    },
+    {
+      "id": "0973996d5955f1a237aab10c06b2a7b2e9eb2dca",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Android Police",
+      "title": "I stopped wasting 10 hours a week thanks to this overlooked Pixel feature",
+      "url": "https://www.androidpolice.com/i-stopped-wasting-10-hours-a-week-thanks-to-overlooked-pixel-feature",
+      "published_at": "2026-12-28T00:00:10Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.73,
+      "ai_label": "software_saas",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "android",
+        "pixel"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.73,
+      "tech_label": "software_saas",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 1.19,
+          "matched_keywords": [
+            "pixel",
+            "android"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "I stopped wasting 10 hours a week thanks to this overlooked Pixel feature",
+      "title_en": "I stopped wasting 10 hours a week thanks to this overlooked Pixel feature",
+      "title_zh": null,
+      "title_bilingual": "I stopped wasting 10 hours a week thanks to this overlooked Pixel feature"
+    },
+    {
+      "id": "aa4fce0f5324a55495b03e8b384cf57eaa915065",
+      "site_id": "buzzing",
+      "site_name": "Buzzing",
+      "source": "www.keyspace.blog",
+      "title": "阻止机器人访问网站的动漫女孩",
+      "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+      "published_at": "2026-12-27T23:43:30.442000Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "robotics",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "机器人"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.7,
+      "tech_label": "robotics",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "robotics_hardware",
+      "direction_hits": [
+        {
+          "direction_id": "robotics_hardware",
+          "score": 0.81,
+          "matched_keywords": [
+            "im",
+            "机器人"
+          ],
+          "companies": []
+        }
+      ],
+      "companies": [],
+      "title_original": "阻止机器人访问网站的动漫女孩",
+      "title_en": null,
+      "title_zh": "阻止机器人访问网站的动漫女孩",
+      "title_bilingual": "阻止机器人访问网站的动漫女孩"
+    },
+    {
+      "id": "3da38409be295fdae6feb3091ddbb520aa344f56",
+      "site_id": "zeli",
+      "site_name": "Zeli",
+      "source": "Hacker News · 24h最热",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+      "published_at": "2026-12-27T23:05:55Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "ai_model",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "anthropic",
+        "claude"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.7,
+      "tech_label": "ai_model",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_models_apps",
+      "direction_hits": [
+        {
+          "direction_id": "ai_models_apps",
+          "score": 2.62,
+          "matched_keywords": [
+            "claude",
+            "anthropic",
+            "anthropic"
+          ],
+          "companies": [
+            "anthropic"
+          ]
+        }
+      ],
+      "companies": [
+        "anthropic"
+      ],
+      "title_original": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "title_en": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "title_zh": null,
+      "title_bilingual": "Anthropic engineer argues Claude should have conditional lethal authority"
+    },
+    {
+      "id": "dd05e938f6e4cd0bc909aa619f0de5e4d4fd9565",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "TechRadar",
+      "title": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
+      "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
+      "published_at": "2026-12-27T23:05:00Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.84,
+      "ai_label": "chip_semi",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "ai",
+        "chip",
+        "chips",
+        "gpu",
+        "intel",
+        "nvidia"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.84,
+      "tech_label": "chip_semi",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "compute_dc",
+      "direction_hits": [
+        {
+          "direction_id": "compute_dc",
+          "score": 2.46,
+          "matched_keywords": [
+            "gpu",
+            "nvidia",
+            "nvidia",
+            "intel"
+          ],
+          "companies": [
+            "nvidia",
+            "intel"
+          ]
+        },
+        {
+          "direction_id": "semiconductor",
+          "score": 2.21,
+          "matched_keywords": [
+            "gpu",
+            "co",
+            "nvidia",
+            "intel"
+          ],
+          "companies": [
+            "nvidia",
+            "intel"
+          ]
+        },
+        {
+          "direction_id": "autonomous_hardware",
+          "score": 0.75,
+          "matched_keywords": [
+            "nvidia"
+          ],
+          "companies": [
+            "nvidia"
+          ]
+        }
+      ],
+      "companies": [
+        "nvidia",
+        "intel"
+      ],
+      "title_original": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
+      "title_en": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion",
+      "title_zh": null,
+      "title_bilingual": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China — two million \"Crescent Island\" D270 GPUs could be worth $20 billion"
+    },
+    {
+      "id": "7a28ad9d4554f06b973cc3dcbc2fd75ca2e8590c",
+      "site_id": "techurls",
+      "site_name": "TechURLs",
+      "source": "Mac Rumors",
+      "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+      "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera",
+      "published_at": "2026-12-27T22:40:13Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.7,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "iphone"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.7,
+      "tech_label": "consumer_hw",
+      "source_tier": "discussion",
+      "source_tier_label": "热议参考",
+      "source_tier_rank": 5,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 2.77,
+          "matched_keywords": [
+            "iphone",
+            "mac",
+            "camera",
+            "iphone"
+          ],
+          "companies": [
+            "iphone"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone"
+      ],
+      "title_original": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+      "title_en": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
+      "title_zh": null,
+      "title_bilingual": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera"
     },
     {
       "id": "22f40f0374636d018619162938967dc8bcc589de",
@@ -11115,7 +11530,7 @@
       "url": "https://www.androidpolice.com/how-i-work-between-claude-chatgpt-and-gemini-without-losing-context",
       "published_at": "2026-12-27T22:00:10Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.83,
       "ai_label": "ai_model",
@@ -11166,7 +11581,7 @@
       "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery",
       "published_at": "2026-12-27T21:24:10Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -11213,7 +11628,7 @@
       "url": "https://www.techmeme.com/261227/p11",
       "published_at": "2026-12-27T20:15:00Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "chip_semi",
@@ -11303,7 +11718,7 @@
       "url": "https://thenextweb.com/news/claude-code-creator-boris-cherny-tips-code-changes",
       "published_at": "2026-12-27T20:10:27Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -11346,7 +11761,7 @@
       "url": "https://juejin.cn/post/7723180993548779556",
       "published_at": "2026-12-27T19:37:56.043000Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T19:35:15.845012Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -11403,7 +11818,7 @@
       "url": "https://juejin.cn/post/7723151542144696355",
       "published_at": "2026-12-27T19:37:56.043000Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -11435,7 +11850,7 @@
       "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
       "published_at": "2026-12-27T19:34:25Z",
       "first_seen_at": "2026-12-27T22:36:26.367289Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.83,
       "ai_label": "ai_model",
@@ -11495,7 +11910,7 @@
       "url": "https://www.androidpolice.com/claude-obsidian-personal-knowledge-note-taking",
       "published_at": "2026-12-27T18:45:10Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -11529,7 +11944,7 @@
       "url": "https://news.ycombinator.com/item?id=51076754",
       "published_at": "2026-12-27T18:33:48Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "ai_model",
@@ -11606,7 +12021,7 @@
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "published_at": "2026-12-27T17:36:01.156000Z",
       "first_seen_at": "2026-12-27T19:35:15.845012Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -11655,7 +12070,7 @@
       "url": "https://juejin.cn/post/7723117772741738536",
       "published_at": "2026-12-27T17:06:58.785000Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.71,
       "ai_label": "dev_tool",
@@ -11705,7 +12120,7 @@
       "url": "https://juejin.cn/post/7723052722010964008",
       "published_at": "2026-12-27T17:06:58.785000Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -11754,7 +12169,7 @@
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "published_at": "2026-12-27T16:32:12.588000Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.81,
       "ai_label": "chip_semi",
@@ -11833,7 +12248,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "published_at": "2026-12-27T16:32:12.463000Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.79,
       "ai_label": "ai_model",
@@ -11894,7 +12309,7 @@
       "url": "https://www.techmeme.com/261227/p9",
       "published_at": "2026-12-27T16:15:01Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -11943,7 +12358,7 @@
       "url": "https://www.androidpolice.com/samsungs-lock-screen-protection-beats-googles-new-pixel-version",
       "published_at": "2026-12-27T16:00:10Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "software_saas",
@@ -12004,7 +12419,7 @@
       "url": "https://www.techradar.com/computing/cpu/intel-vs-amd-in-2027-could-shape-the-future-of-computing-but-will-team-blues-ultra-series-4-be-enough",
       "published_at": "2026-12-27T16:00:00Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "chip_semi",
@@ -12112,7 +12527,7 @@
       "url": "https://www.techradar.com/computing/gpu/nvidias-rollercoaster-2026-almost-went-off-the-rails-and-i-think-pc-gamers-will-continue-to-pay-the-price-in-2027",
       "published_at": "2026-12-27T15:00:00Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "chip_semi",
@@ -12191,7 +12606,7 @@
       "url": "https://www.androidpolice.com/i-asked-chatgpt-gemini-and-claude-what-they-know-about-me-one-answer-made-me-change-my-settings",
       "published_at": "2026-12-27T14:30:10Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.83,
       "ai_label": "ai_model",
@@ -12274,7 +12689,7 @@
       "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
       "published_at": "2026-12-27T14:29:52Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -12306,7 +12721,7 @@
       "url": "https://github.com/NVIDIA/warp",
       "published_at": "2026-12-27T14:25:25.186000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "chip_semi",
@@ -12373,7 +12788,7 @@
       "url": "https://github.com/Panniantong/Agent-Reach",
       "published_at": "2026-12-27T14:25:25.186000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -12413,7 +12828,7 @@
       "url": "https://github.com/openai/whisper",
       "published_at": "2026-12-27T14:25:25.186000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "dev_tool",
@@ -12461,7 +12876,7 @@
       "url": "https://juejin.cn/post/7723143070866243611",
       "published_at": "2026-12-27T14:05:17.124000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -12507,7 +12922,7 @@
       "url": "https://juejin.cn/post/7722831957391179817",
       "published_at": "2026-12-27T14:05:17.124000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_model",
@@ -12551,7 +12966,7 @@
       "url": "https://juejin.cn/post/7723033911994892351",
       "published_at": "2026-12-27T14:05:17.124000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -12583,7 +12998,7 @@
       "url": "https://juejin.cn/post/7722741374047567887",
       "published_at": "2026-12-27T14:05:17.124000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.62,
       "ai_label": "ai_model",
@@ -12613,7 +13028,7 @@
       "url": "https://www.androidpolice.com/one-prompt-gemini-plan-my-week-never-doing-it-manually-again",
       "published_at": "2026-12-27T13:45:10Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "ai_model",
@@ -12710,7 +13125,7 @@
       "url": "https://news.ycombinator.com/item?id=51073598",
       "published_at": "2026-12-27T13:29:24Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.77,
       "ai_label": "chip_semi",
@@ -12813,7 +13228,7 @@
       "url": "https://twitter.com/danintheory/status/2137083755848438014",
       "published_at": "2026-12-27T12:07:35Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_product",
@@ -12860,7 +13275,7 @@
       "url": "https://www.androidpolice.com/claude-built-android-launcher-sorts-apps-better-than-android",
       "published_at": "2026-12-27T11:30:10Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -12893,7 +13308,7 @@
       "url": "https://www.nippon.com/en/articles/-/58275",
       "published_at": "2026-12-27T11:27:44.809000Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "tech_general",
@@ -12925,7 +13340,7 @@
       "url": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions-2026-12",
       "published_at": "2026-12-27T11:14:01Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "ai_model",
@@ -12973,7 +13388,7 @@
       "url": "https://joinandika.com",
       "published_at": "2026-12-27T09:16:02Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.75,
       "ai_label": "ai_model",
@@ -13015,7 +13430,7 @@
       "url": "https://thenextweb.com/news/nscale-data-centre-collapse-anthropic-monarch",
       "published_at": "2026-12-27T09:07:53Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "ai_product",
@@ -13061,7 +13476,7 @@
       "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago",
       "published_at": "2026-12-27T09:00:12Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.7,
       "ai_label": "consumer_hw",
@@ -13109,7 +13524,7 @@
       "url": "https://mashable.com/tech/dec-27-chatplayground-ai-unlimited-plan-lifetime-subscriptions",
       "published_at": "2026-12-27T09:00:00Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.78,
       "ai_label": "ai_model",
@@ -13158,7 +13573,7 @@
       "url": "https://juejin.cn/post/7722800244233240576",
       "published_at": "2026-12-27T08:52:41.671000Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.65,
       "ai_label": "ai_model",
@@ -13347,7 +13762,7 @@
       "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
       "published_at": "2026-12-27T07:32:47Z",
       "first_seen_at": "2026-12-27T14:22:43.131032Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "dev_tool",
@@ -13395,7 +13810,7 @@
       "url": "https://www.techmeme.com/261227/p6",
       "published_at": "2026-12-27T07:01:41Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.73,
       "ai_label": "ai_model",
@@ -13428,7 +13843,7 @@
       "url": "https://www.techmeme.com/261227/p2",
       "published_at": "2026-12-27T06:15:44Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.76,
       "ai_label": "robotics",
@@ -13541,7 +13956,7 @@
       "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai",
       "published_at": "2026-12-27T02:36:47Z",
       "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.68,
       "ai_label": "ai_model",
@@ -13602,155 +14017,167 @@
       "title_bilingual": "Nvidia GPU 和基础模型已经过时 / Nvidia GPUs and foundation models are obsolete"
     },
     {
-      "id": "423d37d694d38dd5e1127ff410a8a5613bd9ff7c",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "TechRadar",
-      "title": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
-      "url": "https://www.techradar.com/pro/the-last-several-weeks-have-been-incredibly-difficult-for-you-and-humbling-for-me-i-let-you-down-nvidia-ceo-jensen-huang-tells-employees-he-will-work-tirelessly-to-rebuild-trust-in-2027",
-      "published_at": "2026-12-27T00:20:00Z",
-      "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T14:22:43.131032Z",
+      "id": "b6b059f4e2958889ef117b840291bd9fd72b2437",
+      "site_id": "sector_sources",
+      "site_name": "Sector Sources",
+      "source": "IT Home",
+      "title": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片",
+      "url": "https://www.ithome.com/1/048/280.htm",
+      "published_at": "2026-12-27T23:54:02Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
-      "ai_score": 0.7,
-      "ai_label": "chip_semi",
+      "ai_score": 0.68,
+      "ai_label": "ai_model",
       "ai_relevance_reason": "matched_strong_tech_signal",
       "ai_signals": [
-        "nvidia"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.7,
-      "tech_label": "chip_semi",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "compute_dc",
-      "direction_hits": [
-        {
-          "direction_id": "compute_dc",
-          "score": 0.75,
-          "matched_keywords": [
-            "nvidia",
-            "nvidia"
-          ],
-          "companies": [
-            "nvidia"
-          ]
-        },
-        {
-          "direction_id": "semiconductor",
-          "score": 0.75,
-          "matched_keywords": [
-            "co",
-            "nvidia"
-          ],
-          "companies": [
-            "nvidia"
-          ]
-        },
-        {
-          "direction_id": "autonomous_hardware",
-          "score": 0.75,
-          "matched_keywords": [
-            "nvidia"
-          ],
-          "companies": [
-            "nvidia"
-          ]
-        }
-      ],
-      "companies": [
-        "nvidia"
-      ],
-      "title_original": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
-      "title_en": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027",
-      "title_zh": null,
-      "title_bilingual": "'The last several weeks have been incredibly difficult for you and humbling for me. I let you down': Nvidia CEO Jensen Huang tells employees he will work \"tirelessly\" to rebuild trust in 2027"
-    },
-    {
-      "id": "9c8df4a01d9f08e44981cdaa7fea16f108cd086e",
-      "site_id": "techurls",
-      "site_name": "TechURLs",
-      "source": "Android Police",
-      "title": "Gboard beat Samsung Keyboard on my Galaxy; I'm not switching back",
-      "url": "https://www.androidpolice.com/gboard-beat-samsung-keyboard-on-my-galaxy-im-not-switching-back",
-      "published_at": "2026-12-27T00:00:10Z",
-      "first_seen_at": "2026-12-27T09:19:44.949804Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
-      "ai_is_related": true,
-      "ai_score": 0.79,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "android",
         "galaxy",
-        "samsung",
-        "switch"
+        "手机",
+        "芯片"
       ],
       "ai_noise": [],
       "tech_is_related": true,
-      "tech_score": 0.79,
-      "tech_label": "software_saas",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
+      "tech_score": 0.68,
+      "tech_label": "ai_model",
+      "source_tier": "other",
+      "source_tier_label": "其他来源",
+      "source_tier_rank": 9,
       "direction": "ai_terminal",
       "direction_hits": [
         {
           "direction_id": "ai_terminal",
-          "score": 3.56,
+          "score": 3.5,
           "matched_keywords": [
             "galaxy",
-            "samsung",
-            "ar",
-            "android",
-            "samsung"
+            "骁龙",
+            "三星",
+            "手机",
+            "三星"
           ],
           "companies": [
-            "samsung"
+            "三星"
+          ]
+        },
+        {
+          "direction_id": "semiconductor",
+          "score": 2.0,
+          "matched_keywords": [
+            "芯片",
+            "co",
+            "高通"
+          ],
+          "companies": [
+            "高通"
           ]
         }
       ],
       "companies": [
-        "samsung"
+        "高通",
+        "三星"
       ],
-      "title_original": "Gboard beat Samsung Keyboard on my Galaxy; I'm not switching back",
-      "title_en": "Gboard beat Samsung Keyboard on my Galaxy; I'm not switching back",
-      "title_zh": "Gboard 在我的 Galaxy 上击败了三星键盘；我不会切换回去",
-      "title_bilingual": "Gboard 在我的 Galaxy 上击败了三星键盘；我不会切换回去 / Gboard beat Samsung Keyboard on my Galaxy; I'm not switching back"
+      "title_original": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片",
+      "title_en": null,
+      "title_zh": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片",
+      "title_bilingual": "消息称三星 Galaxy XCover 8 三防手机标准版将搭载高通尚未发布的骁龙 4 Gen 6 芯片"
     },
     {
-      "id": "98467591bf811c59fed3c1d4353f96979ac52ac1",
-      "site_id": "newsnow",
-      "site_name": "NewsNow",
-      "source": "juejin",
-      "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
-      "url": "https://juejin.cn/post/7722734622572003362",
-      "published_at": "2026-12-26T23:36:42.793000Z",
-      "first_seen_at": "2026-12-26T23:56:56.981688Z",
-      "last_seen_at": "2026-12-27T14:22:43.131032Z",
+      "id": "f44718f204a26df1a03797bd1cbaaa4e06f82818",
+      "site_id": "sector_sources",
+      "site_name": "Sector Sources",
+      "source": "IT Home",
+      "title": "苹果 iPhone Air 2 镜头玻璃曝光：升级双摄，长焦依旧缺席",
+      "url": "https://www.ithome.com/1/048/279.htm",
+      "published_at": "2026-12-27T23:52:57Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
-      "ai_score": 0.65,
-      "ai_label": "ai_model",
+      "ai_score": 0.63,
+      "ai_label": "consumer_hw",
       "ai_relevance_reason": "matched_strong_tech_signal",
       "ai_signals": [
-        "claude"
+        "ai",
+        "iphone"
       ],
       "ai_noise": [],
       "tech_is_related": true,
-      "tech_score": 0.65,
-      "tech_label": "ai_model",
-      "source_tier": "discussion",
-      "source_tier_label": "热议参考",
-      "source_tier_rank": 5,
-      "direction": "",
-      "direction_hits": [],
-      "companies": [],
-      "title_original": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+      "tech_score": 0.63,
+      "tech_label": "consumer_hw",
+      "source_tier": "other",
+      "source_tier_label": "其他来源",
+      "source_tier_rank": 9,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 0.9,
+          "matched_keywords": [
+            "iphone",
+            "iphone",
+            "苹果"
+          ],
+          "companies": [
+            "iphone",
+            "苹果"
+          ]
+        }
+      ],
+      "companies": [
+        "iphone",
+        "苹果"
+      ],
+      "title_original": "苹果 iPhone Air 2 镜头玻璃曝光：升级双摄，长焦依旧缺席",
       "title_en": null,
-      "title_zh": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
-      "title_bilingual": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测"
+      "title_zh": "苹果 iPhone Air 2 镜头玻璃曝光：升级双摄，长焦依旧缺席",
+      "title_bilingual": "苹果 iPhone Air 2 镜头玻璃曝光：升级双摄，长焦依旧缺席"
+    },
+    {
+      "id": "4ebd0ab63329eca0011ff09577b4f93864ce5c9a",
+      "site_id": "sector_sources",
+      "site_name": "Sector Sources",
+      "source": "IT Home",
+      "title": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+      "url": "https://www.ithome.com/1/048/268.htm",
+      "published_at": "2026-12-27T22:47:55Z",
+      "first_seen_at": "2026-12-28T00:52:12.070273Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
+      "ai_is_related": true,
+      "ai_score": 0.63,
+      "ai_label": "consumer_hw",
+      "ai_relevance_reason": "matched_strong_tech_signal",
+      "ai_signals": [
+        "galaxy",
+        "手机"
+      ],
+      "ai_noise": [],
+      "tech_is_related": true,
+      "tech_score": 0.63,
+      "tech_label": "consumer_hw",
+      "source_tier": "other",
+      "source_tier_label": "其他来源",
+      "source_tier_rank": 9,
+      "direction": "ai_terminal",
+      "direction_hits": [
+        {
+          "direction_id": "ai_terminal",
+          "score": 2.88,
+          "matched_keywords": [
+            "galaxy",
+            "三星",
+            "手机",
+            "三星"
+          ],
+          "companies": [
+            "三星"
+          ]
+        }
+      ],
+      "companies": [
+        "三星"
+      ],
+      "title_original": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+      "title_en": null,
+      "title_zh": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔",
+      "title_bilingual": "消息称三星 Galaxy Z Fold 9 系列折叠屏手机将重新支持 S Pen 手写笔"
     },
     {
       "id": "d81e63cb92e1a4e4473352328970989459a13d14",
@@ -13761,7 +14188,7 @@
       "url": "https://www.ithome.com/1/048/262.htm",
       "published_at": "2026-12-27T15:05:29Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "ai_model",
@@ -13808,7 +14235,7 @@
       "url": "https://www.ithome.com/1/048/260.htm",
       "published_at": "2026-12-27T14:42:08Z",
       "first_seen_at": "2026-12-27T17:04:11.468179Z",
-      "last_seen_at": "2026-12-27T22:36:26.367289Z",
+      "last_seen_at": "2026-12-28T00:52:12.070273Z",
       "ai_is_related": true,
       "ai_score": 0.63,
       "ai_label": "ai_model",
@@ -14246,359 +14673,6 @@
       "title_en": null,
       "title_zh": "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude",
       "title_bilingual": "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude"
-    },
-    {
-      "id": "1164c36532682b0244a22fbf4cd69a2f3329dae4",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
-      "url": "https://www.ithome.com/1/048/007.htm",
-      "published_at": "2026-12-27T00:05:51Z",
-      "first_seen_at": "2026-12-27T00:32:14.687539Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "chip_semi",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "开源",
-        "芯片"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "chip_semi",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "semiconductor",
-      "direction_hits": [
-        {
-          "direction_id": "semiconductor",
-          "score": 0.75,
-          "matched_keywords": [
-            "芯片",
-            "co"
-          ],
-          "companies": []
-        }
-      ],
-      "companies": [],
-      "title_original": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
-      "title_en": null,
-      "title_zh": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗",
-      "title_bilingual": "基于开源鸿蒙的智能硬件正式突破 13.5 亿台，星闪芯片累计出货超 3.8 亿颗"
-    },
-    {
-      "id": "6a4db84003f7d6fb777c04346e0e1467719192e9",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后",
-      "url": "https://www.ithome.com/1/048/006.htm",
-      "published_at": "2026-12-27T00:04:19Z",
-      "first_seen_at": "2026-12-27T00:32:14.687539Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.6,
-      "ai_label": "consumer_hw",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "macbook"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.6,
-      "tech_label": "consumer_hw",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.38,
-          "matched_keywords": [
-            "mac",
-            "macbook",
-            "苹果"
-          ],
-          "companies": [
-            "苹果"
-          ]
-        }
-      ],
-      "companies": [
-        "苹果"
-      ],
-      "title_original": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后",
-      "title_en": null,
-      "title_zh": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后",
-      "title_bilingual": "苹果 MacBook 全机型更换触屏时间预测：14 英寸入门 Pro 机型先行，Neo 最晚 2029 年后"
-    },
-    {
-      "id": "83124fe0ff56271030f9a4ee9c9e9982b1669127",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
-      "url": "https://www.ithome.com/1/048/005.htm",
-      "published_at": "2026-12-27T00:02:14Z",
-      "first_seen_at": "2026-12-27T00:32:14.687539Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.63,
-      "ai_label": "consumer_hw",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "galaxy",
-        "手机"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.63,
-      "tech_label": "consumer_hw",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_terminal",
-      "direction_hits": [
-        {
-          "direction_id": "ai_terminal",
-          "score": 2.88,
-          "matched_keywords": [
-            "galaxy",
-            "三星",
-            "手机",
-            "三星"
-          ],
-          "companies": [
-            "三星"
-          ]
-        }
-      ],
-      "companies": [
-        "三星"
-      ],
-      "title_original": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
-      "title_en": null,
-      "title_zh": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选",
-      "title_bilingual": "三星 Galaxy S27 Ultra 手机配色曝光：提供蓝黑、奶油、覆盆子红等五款风格可选"
-    },
-    {
-      "id": "b241ac283ed52c01d03e7b3464ba246bd70a7ad3",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "url": "https://www.ithome.com/1/048/001.htm",
-      "published_at": "2026-12-26T23:26:19Z",
-      "first_seen_at": "2026-12-26T23:56:56.981688Z",
-      "last_seen_at": "2026-12-26T23:56:56.981688Z",
-      "ai_is_related": true,
-      "ai_score": 0.6,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "anthropic"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.6,
-      "tech_label": "software_saas",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "autonomous_hardware",
-      "direction_hits": [
-        {
-          "direction_id": "autonomous_hardware",
-          "score": 0.9,
-          "matched_keywords": [
-            "地平线",
-            "华为"
-          ],
-          "companies": [
-            "地平线",
-            "华为"
-          ]
-        },
-        {
-          "direction_id": "autonomous_vehicle",
-          "score": 0.9,
-          "matched_keywords": [
-            "华为",
-            "地平线",
-            "华为"
-          ],
-          "companies": [
-            "地平线",
-            "华为"
-          ]
-        },
-        {
-          "direction_id": "ai_models_apps",
-          "score": 0.75,
-          "matched_keywords": [
-            "anthropic",
-            "anthropic"
-          ],
-          "companies": [
-            "anthropic"
-          ]
-        },
-        {
-          "direction_id": "ai_terminal",
-          "score": 0.75,
-          "matched_keywords": [
-            "鸿蒙",
-            "华为"
-          ],
-          "companies": [
-            "华为"
-          ]
-        }
-      ],
-      "companies": [
-        "anthropic",
-        "地平线",
-        "华为"
-      ],
-      "title_original": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "title_en": null,
-      "title_zh": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "title_bilingual": "IT早报 1227：华为何刚称余承东临时宣布只做鸿蒙未与团队商量；多家中国企业反制 Anthropic；地平线余凯回应不造车；个人所得税 App 更名“个人税费”..."
-    },
-    {
-      "id": "b188f4c4d426e38ab7a9490553fcd58f16fa7772",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "url": "https://www.ithome.com/1/048/001.htm",
-      "published_at": "2026-12-26T23:26:19Z",
-      "first_seen_at": "2026-12-27T00:32:14.687539Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.6,
-      "ai_label": "software_saas",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "anthropic"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.6,
-      "tech_label": "software_saas",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "autonomous_hardware",
-      "direction_hits": [
-        {
-          "direction_id": "autonomous_hardware",
-          "score": 0.9,
-          "matched_keywords": [
-            "地平线",
-            "华为"
-          ],
-          "companies": [
-            "地平线",
-            "华为"
-          ]
-        },
-        {
-          "direction_id": "autonomous_vehicle",
-          "score": 0.9,
-          "matched_keywords": [
-            "华为",
-            "地平线",
-            "华为"
-          ],
-          "companies": [
-            "地平线",
-            "华为"
-          ]
-        },
-        {
-          "direction_id": "ai_models_apps",
-          "score": 0.75,
-          "matched_keywords": [
-            "anthropic",
-            "anthropic"
-          ],
-          "companies": [
-            "anthropic"
-          ]
-        },
-        {
-          "direction_id": "ai_terminal",
-          "score": 0.75,
-          "matched_keywords": [
-            "鸿蒙",
-            "华为"
-          ],
-          "companies": [
-            "华为"
-          ]
-        }
-      ],
-      "companies": [
-        "anthropic",
-        "地平线",
-        "华为"
-      ],
-      "title_original": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "title_en": null,
-      "title_zh": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”...",
-      "title_bilingual": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未与团队商量；地平线余凯回应不造车；个人所得税 App 更名“个人税费”..."
-    },
-    {
-      "id": "92d5c98dbfd73559ace6b3fff31fdd01e989028d",
-      "site_id": "sector_sources",
-      "site_name": "Sector Sources",
-      "source": "IT Home",
-      "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
-      "url": "https://www.ithome.com/1/047/995.htm",
-      "published_at": "2026-12-26T23:00:28Z",
-      "first_seen_at": "2026-12-26T23:56:56.981688Z",
-      "last_seen_at": "2026-12-27T00:32:14.687539Z",
-      "ai_is_related": true,
-      "ai_score": 0.6,
-      "ai_label": "ai_model",
-      "ai_relevance_reason": "matched_strong_tech_signal",
-      "ai_signals": [
-        "deepseek"
-      ],
-      "ai_noise": [],
-      "tech_is_related": true,
-      "tech_score": 0.6,
-      "tech_label": "ai_model",
-      "source_tier": "other",
-      "source_tier_label": "其他来源",
-      "source_tier_rank": 9,
-      "direction": "ai_models_apps",
-      "direction_hits": [
-        {
-          "direction_id": "ai_models_apps",
-          "score": 0.75,
-          "matched_keywords": [
-            "deepseek",
-            "deepseek"
-          ],
-          "companies": [
-            "deepseek"
-          ]
-        }
-      ],
-      "companies": [
-        "deepseek"
-      ],
-      "title_original": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
-      "title_en": null,
-      "title_zh": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
-      "title_bilingual": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能"
     }
   ],
   "all_mode_data_url": "data/latest-24h-all.json",
