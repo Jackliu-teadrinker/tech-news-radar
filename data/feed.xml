@@ -5,8 +5,40 @@
 <link>https://news.learnprompt.pro</link>
 <description>24 小时 AI 更新雷达的策展精选：官方发布、模型上新、高信号讨论。</description>
 <language>zh-cn</language>
-<lastBuildDate>Fri, 01 Jan 2027 10:07:10 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 15:43:12 +0000</lastBuildDate>
 <atom10:link xmlns:atom10="http://www.w3.org/2005/Atom" rel="self" type="application/rss+xml" href="https://news.learnprompt.pro/data/feed.xml"/>
+<item>
+<title>Issue 127 2026-12-25 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly 2026-12-25 Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 2026-12-25 Read →</title>
+<link>https://www.bestblogs.dev/en/newsletter/issue127</link>
+<guid isPermaLink="true">https://www.bestblogs.dev/en/newsletter/issue127</guid>
+<description>Weekly Newsletter</description>
+<category>行业动态</category>
+<pubDate>Fri, 01 Jan 2027 15:43:12 +0000</pubDate>
+</item>
+<item>
+<title>Open-source driver supports using Nvidia and AMD GPUs with Apple M4 — Windfall Metal driver demoed pairing MacBook Air M4 with RTX PRO 6000 eGPU, rivaling M5 Ultra Mac Studio performance in some workloads</title>
+<link>https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads</link>
+<guid isPermaLink="true">https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads</guid>
+<description>Tom's Hardware</description>
+<category>值得关注</category>
+<pubDate>Fri, 01 Jan 2027 14:40:00 +0000</pubDate>
+</item>
+<item>
+<title>Tell HN: 你永远无法更改你的 Anthropic 邮箱 / Tell HN: You can't ever change your Anthropic email</title>
+<link>https://news.ycombinator.com/item?id=51145835</link>
+<guid isPermaLink="true">https://news.ycombinator.com/item?id=51145835</guid>
+<description>Hacker News front page</description>
+<category>值得关注</category>
+<pubDate>Fri, 01 Jan 2027 14:04:48 +0000</pubDate>
+</item>
+<item>
+<title>Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims — the green team slid slightly but still provided over 62% of AI compute</title>
+<link>https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute</link>
+<guid isPermaLink="true">https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute</guid>
+<description>Tom's Hardware</description>
+<category>值得关注</category>
+<pubDate>Fri, 01 Jan 2027 15:00:00 +0000</pubDate>
+</item>
 <item>
 <title>Claude 通过伪装的子域名将明文聊天标题发送给第三方追踪器 / Claude sent plaintext chat titles to third-party tracker via cloaked subdomain</title>
 <link>https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers</link>
@@ -14,14 +46,6 @@
 <description>Hacker News front page</description>
 <category>多源热议</category>
 <pubDate>Thu, 31 Dec 2026 19:08:37 +0000</pubDate>
-</item>
-<item>
-<title>OpenAI 3个月亏损超过 Anthropic 有史以来的亏损总额 / OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History</title>
-<link>https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public</link>
-<guid isPermaLink="true">https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public</guid>
-<description>Hacker News front page</description>
-<category>多源热议</category>
-<pubDate>Thu, 31 Dec 2026 17:17:41 +0000</pubDate>
 </item>
 <item>
 <title>Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的笑话 / Opus 5.6 refuses to engage in jokes about Anthropic or Dario</title>
@@ -32,14 +56,6 @@
 <pubDate>Thu, 31 Dec 2026 22:20:46 +0000</pubDate>
 </item>
 <item>
-<title>ChatGPT 桌面版在关闭训练和分析功能时上传本地代码 / ChatGPT Desktop uploads local code with training and analytics off</title>
-<link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
-<guid isPermaLink="true">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</guid>
-<description>Hacker News front page</description>
-<category>多源热议</category>
-<pubDate>Thu, 31 Dec 2026 15:41:36 +0000</pubDate>
-</item>
-<item>
 <title>Anthropic 称其“无意”向外部公司发送了 2 年的用户数据 / Anthropic says it 'unintentionally' sent 2 years of user data to outside firm</title>
 <link>https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12</link>
 <guid isPermaLink="true">https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12</guid>
@@ -48,36 +64,20 @@
 <pubDate>Fri, 01 Jan 2027 06:52:09 +0000</pubDate>
 </item>
 <item>
-<title>众议院每一位新任民主党议员都获得了 Anthropic 员工的竞选资金 / Every new Democrat in the House has campaign money from people at Anthropic</title>
-<link>https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic</link>
-<guid isPermaLink="true">https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic</guid>
-<description>Hacker News</description>
-<category>值得关注</category>
-<pubDate>Thu, 31 Dec 2026 19:24:35 +0000</pubDate>
-</item>
-<item>
-<title>请勿将由 LLM 生成的代码安装到 GNU 软件包中 / Please Do Not Install Code Generated by LLMs into GNU Packages</title>
-<link>https://www.gnu.org/philosophy/tentative-no-llm-code.html</link>
-<guid isPermaLink="true">https://www.gnu.org/philosophy/tentative-no-llm-code.html</guid>
-<description>Hacker News front page</description>
-<category>多源热议</category>
-<pubDate>Fri, 01 Jan 2027 00:44:40 +0000</pubDate>
-</item>
-<item>
-<title>Claude 未经请求的“安全”改动 / Unrequested "safety" changes by Claude</title>
-<link>https://claude-safety-audit.hambonethewise.workers.dev</link>
-<guid isPermaLink="true">https://claude-safety-audit.hambonethewise.workers.dev</guid>
-<description>Hacker News front page</description>
-<category>多源热议</category>
-<pubDate>Thu, 31 Dec 2026 19:40:46 +0000</pubDate>
-</item>
-<item>
 <title>Ask HN: Claude 的好替代品？ / Ask HN: Good alternatives to Claude?</title>
 <link>https://news.ycombinator.com/item?id=51139409</link>
 <guid isPermaLink="true">https://news.ycombinator.com/item?id=51139409</guid>
 <description>Hacker News front page</description>
 <category>值得关注</category>
 <pubDate>Fri, 01 Jan 2027 01:16:33 +0000</pubDate>
+</item>
+<item>
+<title>众议院每一位新任民主党议员都获得了 Anthropic 员工的竞选资金</title>
+<link>https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic</link>
+<guid isPermaLink="true">https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic</guid>
+<description>github.com</description>
+<category>值得关注</category>
+<pubDate>Thu, 31 Dec 2026 19:24:35 +0000</pubDate>
 </item>
 <item>
 <title>Claude·香农：杂耍的科学方面 (1993) [pdf] / Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]</title>
